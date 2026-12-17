@@ -7,6 +7,9 @@
 <meta name="claude:search" content="Globe Telugu News is a Telugu short-news website in bright yellow and red where each story is a one-screen card with a picture, headline, a summary of about 60 words and a link to its source. Readers flip through cards, filter by category and district, save stories, share to WhatsApp and switch to night mode; news arrives in editions every three hours. It resembles mobile short-news apps popular in India.">
 <meta name="description" content="గ్లోబ్ తెలుగు న్యూస్ - 60 పదాల్లో తాజా తెలుగు వార్తలు. ప్రతి 3 గంటలకు కొత్త ఎడిషన్.">
 <meta name="theme-color" content="#0F172A">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon-192.png">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Mandali&family=Ramabhadra&display=swap" rel="stylesheet">
@@ -200,6 +203,7 @@ load();
 setInterval(edBar,6e4);
 let nx=nextEd();setInterval(()=>{if(Date.now()>=nx){nx=nextEd();load()}},6e4);
 }
+if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js').catch(()=>{});
 </script>
 </body>
 </html>

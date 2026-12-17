@@ -7,6 +7,9 @@
 <meta name="claude:search" content="Landing page for Globe Telugu News, a Telugu short-news service where every story fits in 60 words and new editions arrive every three hours. It has a sticky navbar, a hero with a live phone preview of the news app, a grid of latest stories, feature highlights and a footer, in deep slate navy with electric cyan accents. It resembles a modern app landing page.">
 <meta name="description" content="గ్లోబ్ తెలుగు న్యూస్ - 60 పదాల్లో తాజా తెలుగు వార్తలు. ప్రతి 3 గంటలకు కొత్త ఎడిషన్.">
 <meta name="theme-color" content="#0F172A">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon-192.png">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Mandali&family=Ramabhadra&display=swap" rel="stylesheet">
@@ -169,6 +172,7 @@ fetch('news.json?t='+Date.now()).then(r=>r.json()).then(d=>{
  $('grid').innerHTML=top.map(a=>`<a class="tile" href="app.html#a-${esc(a.id)}"><div class="m">${ok(a.img)?`<img src="${esc(a.img)}" alt="" loading="lazy">`:art(String(a.id))}<span>${esc(CAT[a.cat]||'')}</span></div><div class="t"><h3>${esc(a.title)}</h3><small>${esc(a.src||'గ్లోబ్ తెలుగు న్యూస్')}</small></div></a>`).join('');
 }).catch(()=>{$('edl').textContent='వార్తలు లోడ్ కాలేదు.'});
 }
+if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js').catch(()=>{});
 </script>
 </body>
 </html>
