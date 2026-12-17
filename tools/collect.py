@@ -152,7 +152,7 @@ def main():
                  and not (it["date"] and it["date"] < since)]
         queues.append((src, fresh[:a.per_source]))
     # take one story from each source in turn, so every source gets a share
-    order = [(src, it) for i in range(a.per_source) for src, q in queues if i < len(q)]
+    order = [(src, q[i]) for i in range(a.per_source) for src, q in queues if i < len(q)]
     new, fails = [], 0
     for src, it in order:
         if len(new) >= a.max or fails >= 5:
