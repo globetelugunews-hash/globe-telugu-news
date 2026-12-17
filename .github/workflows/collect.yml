@@ -17,7 +17,7 @@ jobs:
       - name: Collect drafts
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python3 tools/collect.py --hours 3 --max 16
+        run: python3 tools/collect.py --hours 3 --max 20
       - name: Save drafts
         run: |
           git config user.name "news-collector"

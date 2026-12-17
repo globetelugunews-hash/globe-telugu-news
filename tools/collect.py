@@ -14,7 +14,7 @@ from datetime import datetime, timedelta, timezone
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(HERE)
 CATS = ["ap", "ts", "national", "world", "sports", "cinema", "business", "tech"]
-DISTS = ["hyd", "wgl", "krn", "kmm", "vsp", "vja", "gnt", "nlr", "tpt", "knl"]
+DISTS = ["hyd", "wgl", "krn", "kmm", "nzb", "adb", "nlg", "mbnr", "mdk", "vsp", "sklm", "vzm", "rjy", "kkd", "elr", "vja", "gnt", "ong", "nlr", "tpt", "kdp", "atp", "knl"]
 MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-lite-latest")
 UA = "Mozilla/5.0 (compatible; GlobeTeluguNewsCollector/1.0)"
 
@@ -86,7 +86,7 @@ Return JSON only: {"title": "...", "summary": "...", "cat": "...", "dist": "..."
 - title: a Telugu headline, at most 12 words.
 - summary: Telugu, 40 to 60 words, only facts stated in the source; no opinions, no invented details.
 - cat: one of %s (best fit).
-- dist: one of %s if the story is clearly about that district/city, else "".
+- dist: one of %s if the story is clearly about that district/city or a town/mandal in it (e.g. Kothagudem -> kmm, Sangareddy -> mdk, Ongole -> ong), else "".
 Source name: %s
 Headline: %s
 Text: %s"""
