@@ -124,7 +124,7 @@ header{height:var(--hh);background:var(--bg);display:flex;align-items:center;gap
 {
 const CATS=[['ap','ఆంధ్రప్రదేశ్','#d7141a'],['ts','తెలంగాణ','#e8590c'],['national','జాతీయం','#c2255c'],['world','అంతర్జాతీయం','#b8860b'],
  ['sports','క్రీడలు','#e03131'],['cinema','సినిమా','#a61e4d'],['business','బిజినెస్','#d9480f'],['tech','టెక్నాలజీ','#9c3610']];
-const DIST=[['hyd','హైదరాబాద్'],['wgl','వరంగల్'],['krn','కరీంనగర్'],['kmm','ఖమ్మం'],['vsp','విశాఖపట్నం'],['vja','విజయవాడ'],['gnt','గుంటూరు'],['nlr','నెల్లూరు'],['tpt','తిరుపతి'],['knl','కర్నూలు']];
+const DIST=[['hyd','హైదరాబాద్'],['wgl','వరంగల్'],['krn','కరీంనగర్'],['kmm','ఖమ్మం'],['nzb','నిజామాబాద్'],['adb','ఆదిలాబాద్'],['nlg','నల్గొండ'],['mbnr','మహబూబ్‌నగర్'],['mdk','మెదక్'],['vsp','విశాఖపట్నం'],['sklm','శ్రీకాకుళం'],['vzm','విజయనగరం'],['rjy','రాజమహేంద్రవరం'],['kkd','కాకినాడ'],['elr','ఏలూరు'],['vja','విజయవాడ'],['gnt','గుంటూరు'],['ong','ఒంగోలు'],['nlr','నెల్లూరు'],['tpt','తిరుపతి'],['kdp','కడప'],['atp','అనంతపురం'],['knl','కర్నూలు']];
 const cat=Object.fromEntries(CATS.map(([id,n,c])=>[id,{n,c}])),dn=Object.fromEntries(DIST);
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
