@@ -9,8 +9,8 @@ android {
         applicationId 'com.globetelugunews.app'
         minSdk 21
         targetSdk 36
-        versionCode (System.getenv('VERSION_CODE') ?: '1').toInteger()
-        versionName '1.0.' + (System.getenv('VERSION_CODE') ?: '1')
+        versionCode = (System.getenv('VERSION_CODE') ?: '1').toInteger()
+        versionName = '1.0.' + (System.getenv('VERSION_CODE') ?: '1')
         manifestPlaceholders = [
             hostName: host,
             defaultUrl: "https://${host}/app.html?src=android",
@@ -19,18 +19,9 @@ android {
             backgroundColor: '#0A1628'
         ]
     }
-    signingConfigs {
-        upload {
-            storeFile file(System.getenv('KEYSTORE_PATH') ?: 'upload.jks')
-            storePassword System.getenv('KEYSTORE_PASSWORD')
-            keyAlias 'upload'
-            keyPassword System.getenv('KEYSTORE_PASSWORD')
-        }
-    }
     buildTypes {
         release {
             minifyEnabled false
-            signingConfig System.getenv('KEYSTORE_PASSWORD') ? signingConfigs.upload : null
         }
     }
     compileOptions {
