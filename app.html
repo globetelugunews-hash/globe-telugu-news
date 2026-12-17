@@ -2,6 +2,7 @@
 <html lang="te">
 <head>
 <meta charset="utf-8">
+<meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Globe Telugu News</title>
 <meta name="claude:search" content="Globe Telugu News is a Telugu short-news website in deep navy and gold with a gradient G globe logo where each story is a one-screen card with a picture, headline, a summary of about 60 words and a link to its source. Readers flip through cards, filter by category and district, save stories, share to WhatsApp and switch to night mode; news arrives in hourly editions from 6 AM to midnight. It resembles mobile short-news apps popular in India.">
@@ -99,34 +100,39 @@ header{height:var(--hh);background:var(--bg);display:flex;align-items:center;gap
 </head>
 <body>
 <header>
- <a class="logo" href="index.html" aria-label="గ్లోబ్ తెలుగు న్యూస్ హోమ్">
+ <a class="logo" href="index.html" aria-label="గ్లోబ్ తెలుగు న్యూస్ హోమ్" data-ia>
   <img src="icons/logo-g.png" alt="" width="40" height="40">
-  <span><b>గ్లోబ్ తెలుగు న్యూస్</b><small>60 పదాల్లో ప్రపంచం</small></span>
+  <span><b data-i>గ్లోబ్ తెలుగు న్యూస్</b><small data-i>60 పదాల్లో ప్రపంచం</small></span>
  </a>
- <a class="ib" href="cricket.html" aria-label="క్రికెట్ లైవ్ స్కోర్" title="క్రికెట్"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="17" cy="17" r="3"/><path d="M4 4l9 9M3 6l3-3 9 9-3 3z"/></svg></a>
- <select id="dist" aria-label="జిల్లా ఎంచుకోండి"></select>
- <button class="ib" id="sv" aria-label="సేవ్ చేసిన వార్తలు" title="సేవ్ చేసినవి"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
+ <a class="ib" href="cricket.html" aria-label="క్రికెట్ లైవ్ స్కోర్" title="క్రికెట్" data-ia data-it><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="17" cy="17" r="3"/><path d="M4 4l9 9M3 6l3-3 9 9-3 3z"/></svg></a>
+ <select id="dist" aria-label="జిల్లా ఎంచుకోండి" data-ia></select>
+ <button class="ib" id="sv" aria-label="సేవ్ చేసిన వార్తలు" title="సేవ్ చేసినవి" data-ia data-it><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
 </header>
-<div class="ed" id="ed">వార్తలు లోడ్ అవుతున్నాయి…</div>
+<div class="ed" id="ed" data-i>వార్తలు లోడ్ అవుతున్నాయి…</div>
 <div class="chips" id="chips"></div>
 <div class="app">
- <aside class="left"><h4>విభాగాలు</h4><div class="cats" id="cats"></div>
-  <div class="nav"><button id="up" aria-label="మునుపటి వార్త"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 15l6-6 6 6"/></svg></button><button id="dn" aria-label="తదుపరి వార్త"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></button></div>
+ <aside class="left"><h4 data-i>విభాగాలు</h4><div class="cats" id="cats"></div>
+  <div class="nav"><button id="up" aria-label="మునుపటి వార్త" data-ia><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 15l6-6 6 6"/></svg></button><button id="dn" aria-label="తదుపరి వార్త" data-ia><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></button></div>
   </aside>
- <main class="feed" id="feed" tabindex="0" aria-label="వార్తలు"></main>
+ <main class="feed" id="feed" tabindex="0" aria-label="వార్తలు" data-ia></main>
  <aside class="right">
-  <div class="box trend"><h4>ముఖ్య వార్తలు</h4><div id="trend"></div></div>
-  <div class="box"><h4>ప్రతి గంటకు కొత్త ఎడిషన్</h4><p style="margin:0;font-size:16px">ఉదయం 6 నుంచి రాత్రి 11 వరకు ప్రతి గంటకు తాజా వార్తలు.</p></div>
-  <div class="box"><h4>మా గురించి</h4><p style="margin:0;font-size:15px">వివిధ వార్తా సంస్థల నుంచి సేకరించిన వార్తలను 60 పదాల్లో అందిస్తాం. ప్రతి వార్త కింద అసలు మూలం లింక్ ఉంటుంది.</p><p class="note">© <span id="yr"></span> Globe Telugu News</p></div>
+  <div class="box trend"><h4 data-i>ముఖ్య వార్తలు</h4><div id="trend"></div></div>
+  <div class="box"><h4 data-i>ప్రతి గంటకు కొత్త ఎడిషన్</h4><p style="margin:0;font-size:16px" data-i>ఉదయం 6 నుంచి రాత్రి 11 వరకు ప్రతి గంటకు తాజా వార్తలు.</p></div>
+  <div class="box"><h4 data-i>మా గురించి</h4><p style="margin:0;font-size:15px" data-i>వివిధ వార్తా సంస్థల నుంచి సేకరించిన వార్తలను 60 పదాల్లో అందిస్తాం. ప్రతి వార్త కింద అసలు మూలం లింక్ ఉంటుంది.</p><p class="note">© <span id="yr"></span> Globe Telugu News</p></div>
  </aside>
 </div>
 <div class="toast" id="toast" role="status"></div>
 <script>
 {
+// Language: chosen on the home page for this visit (sessionStorage); Telugu is the default and the original.
+// UI strings: i18n/app.json {lang: {telugu text: translation}}; stories: i18n/news-<lang>.json.
+const LANG=sessionStorage.getItem('gtn_lang')||'te';
+let TR={};
+const T=(k,v)=>{let s=TR[k]||k;for(const x in v||{})s=s.split('{'+x+'}').join(v[x]);return s};
 const CATS=[['ap','ఆంధ్రప్రదేశ్','#d7141a'],['ts','తెలంగాణ','#e8590c'],['national','జాతీయం','#c2255c'],['world','అంతర్జాతీయం','#b8860b'],
  ['sports','క్రీడలు','#e03131'],['cinema','సినిమా','#a61e4d'],['business','బిజినెస్','#d9480f'],['tech','టెక్నాలజీ','#9c3610']];
 const DIST=[['hyd','హైదరాబాద్'],['wgl','వరంగల్'],['krn','కరీంనగర్'],['kmm','ఖమ్మం'],['nzb','నిజామాబాద్'],['adb','ఆదిలాబాద్'],['nlg','నల్గొండ'],['mbnr','మహబూబ్‌నగర్'],['mdk','మెదక్'],['vsp','విశాఖపట్నం'],['sklm','శ్రీకాకుళం'],['vzm','విజయనగరం'],['rjy','రాజమహేంద్రవరం'],['kkd','కాకినాడ'],['elr','ఏలూరు'],['vja','విజయవాడ'],['gnt','గుంటూరు'],['ong','ఒంగోలు'],['nlr','నెల్లూరు'],['tpt','తిరుపతి'],['kdp','కడప'],['atp','అనంతపురం'],['knl','కర్నూలు']];
-const cat=Object.fromEntries(CATS.map(([id,n,c])=>[id,{n,c}])),dn=Object.fromEntries(DIST);
+let cat={},dn={};const names=()=>{cat=Object.fromEntries(CATS.map(([id,n,c])=>[id,{n:T(n),c}]));dn=Object.fromEntries(DIST.map(([k,n])=>[k,T(n)]))};names();
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k,d){try{return JSON.parse(localStorage.getItem('gtn-'+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem('gtn-'+k,JSON.stringify(v))}catch(e){}}};
@@ -136,11 +142,13 @@ let saved=new Set(store.get('saved',[])),dist=store.get('dist',''),view='home',N
 const IST=5.5*36e5;
 const slot=h=>{const x=h%12||12;return (h===0?'అర్ధరాత్రి':h<6?'తెల్లవారుజామున':h<12?'ఉదయం':h<16?'మధ్యాహ్నం':h<19?'సాయంత్రం':'రాత్రి')+' '+x};
 const istH=d=>new Date(d.getTime()+IST).getUTCHours();
-const fmtDate=d=>new Intl.DateTimeFormat('te-IN',{day:'numeric',month:'long',timeZone:'Asia/Kolkata'}).format(d);
+const LOC=(()=>{try{new Intl.DateTimeFormat(LANG+'-IN');return LANG+'-IN'}catch(e){return 'en-IN'}})();
+const tm=d=>LANG==='te'?slot(istH(d)):new Intl.DateTimeFormat(LOC,{hour:'numeric',timeZone:'Asia/Kolkata'}).format(d);
+const fmtDate=d=>new Intl.DateTimeFormat(LOC,{day:'numeric',month:'long',timeZone:'Asia/Kolkata'}).format(d);
 const nextEd=()=>{const t=new Date(Date.now()+IST);t.setUTCMinutes(0,0,0);const H=t.getUTCHours();t.setUTCHours(H<6?6:H>=23?30:H+1);return new Date(t-IST)};
 const edBar=()=>{if(!upd)return;const n=nextEd(),left=Math.max(0,n-Date.now()),h=Math.floor(left/36e5),m=Math.floor(left%36e5/6e4);
- $('ed').innerHTML=`<span>${esc(fmtDate(upd))} · <b>${slot(istH(upd))} గంటల ఎడిషన్</b></span><span>తదుపరి అప్‌డేట్ ${slot(istH(n))} గంటలకు (${h} గం ${m} ని)</span>`};
-const ago=t=>{if(!t)return'';const m=Math.round((Date.now()-new Date(t))/6e4);return m<1?'ఇప్పుడే':m<60?`${m} నిమిషాల క్రితం`:m<1440?`${Math.round(m/60)} గంటల క్రితం`:fmtDate(new Date(t))};
+ $('ed').innerHTML=`<span>${esc(fmtDate(upd))} · <b>${esc(T('{t} గంటల ఎడిషన్',{t:tm(upd)}))}</b></span><span>${esc(T('తదుపరి అప్‌డేట్ {t} గంటలకు ({h} గం {m} ని)',{t:tm(n),h,m}))}</span>`};
+const ago=t=>{if(!t)return'';const m=Math.round((Date.now()-new Date(t))/6e4);return m<1?T('ఇప్పుడే'):m<60?T('{n} నిమిషాల క్రితం',{n:m}):m<1440?T('{n} గంటల క్రితం',{n:Math.round(m/60)}):fmtDate(new Date(t))};
 
 const art=a=>{const k=[...a.id].reduce((s,ch)=>s+ch.charCodeAt(0),0);return `<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
 <rect width="320" height="180" fill="#0A1628"/><circle cx="${50+k*19%220}" cy="${45+k*7%35}" r="30" fill="#E7C26A"/>
@@ -153,26 +161,26 @@ const I={wa:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0
 const safeImg=u=>/^(data:image\/(png|jpe?g|webp|gif);base64,|https:\/\/|img\/)/i.test(u||'')?u:'';
 const safeUrl=u=>/^https:\/\//i.test(u||'')?u:'';
 const card=(a,i,n)=>{const on=saved.has(a.id),img=safeImg(a.img),lk=safeUrl(a.link);return `<section class="slot" id="a-${esc(a.id)}"><article class="c">
- <div class="pic">${img?`<img src="${esc(img)}" alt="" loading="lazy">`:art(a)}<span class="tag">${esc(cat[a.cat]?.n||'')}</span>${a.credit?`<span class="cr">ఫోటో: ${esc(a.credit)}</span>`:''}</div>
+ <div class="pic">${img?`<img src="${esc(img)}" alt="" loading="lazy">`:art(a)}<span class="tag">${esc(cat[a.cat]?.n||'')}</span>${a.credit?`<span class="cr">${esc(T('ఫోటో'))}: ${esc(a.credit)}</span>`:''}</div>
  <div class="txt"><h2>${esc(a.title)}</h2><p>${esc(a.summary)}</p>
- <div class="meta">${a.src?'మూలం: '+esc(a.src):'గ్లోబ్ తెలుగు న్యూస్'} · ${ago(a.time||upd)}${a.dist&&dn[a.dist]?' · '+esc(dn[a.dist]):''}${lk?` · <a href="${esc(lk)}" target="_blank" rel="noopener">పూర్తి వార్త ›</a>`:''}</div></div>
- <div class="bar"><a class="wa" href="https://wa.me/?text=${encodeURIComponent(a.title+'\n\n'+a.summary+'\n\n- గ్లోబ్ తెలుగు న్యూస్')}" target="_blank" rel="noopener">${I.wa}షేర్</a>
- <button class="sv${on?' on':''}" data-s="${esc(a.id)}" aria-pressed="${on}">${I.sv}<span>${on?'సేవ్ అయింది':'సేవ్'}</span></button>
- <button data-l="${esc(a.id)}" aria-label="లింక్ కాపీ">${I.ln}</button><span class="cnt">${i+1}/${n}</span></div></article></section>`};
+ <div class="meta">${a.src?esc(T('మూలం'))+': '+esc(a.src):esc(T('గ్లోబ్ తెలుగు న్యూస్'))} · ${ago(a.time||upd)}${a.dist&&dn[a.dist]?' · '+esc(dn[a.dist]):''}${lk?` · <a href="${esc(lk)}" target="_blank" rel="noopener">${esc(T('పూర్తి వార్త ›'))}</a>`:''}</div></div>
+ <div class="bar"><a class="wa" href="https://wa.me/?text=${encodeURIComponent(a.title+'\n\n'+a.summary+'\n\n- '+T('గ్లోబ్ తెలుగు న్యూస్'))}" target="_blank" rel="noopener">${I.wa}${esc(T('షేర్'))}</a>
+ <button class="sv${on?' on':''}" data-s="${esc(a.id)}" aria-pressed="${on}">${I.sv}<span>${esc(on?T('సేవ్ అయింది'):T('సేవ్'))}</span></button>
+ <button data-l="${esc(a.id)}" aria-label="${esc(T('లింక్ కాపీ'))}">${I.ln}</button><span class="cnt">${i+1}/${n}</span></div></article></section>`};
 
-const NAV=[['home','అన్నీ',''],...CATS.map(([id,n,c])=>['c-'+id,n,c])];
+const nav=()=>{const NAV=[['home',T('అన్నీ'),''],...CATS.map(([id,n,c])=>['c-'+id,T(n),c])];
 $('cats').innerHTML=NAV.map(([k,n,c])=>`<a href="#${k}" data-k="${k}"><i style="background:${c}"></i>${esc(n)}</a>`).join('');
 $('chips').innerHTML=NAV.map(([k,n])=>`<a href="#${k}" data-k="${k}">${esc(n)}</a>`).join('');
-$('dist').innerHTML=`<option value="">అన్ని జిల్లాలు</option>`+DIST.map(([k,n])=>`<option value="${k}">${n}</option>`).join('');
-$('dist').value=dist;$('yr').textContent=new Date().getFullYear();
+$('dist').innerHTML=`<option value="">${esc(T('అన్ని జిల్లాలు'))}</option>`+DIST.map(([k,n])=>`<option value="${k}">${esc(T(n))}</option>`).join('');
+$('dist').value=dist};nav();$('yr').textContent=new Date().getFullYear();
 
 const render=()=>{
  let l=N.slice();
  if(view.startsWith('c-'))l=l.filter(a=>a.cat===view.slice(2));
  if(view==='saved')l=l.filter(a=>saved.has(a.id));
  if(dist)l.sort((a,b)=>(b.dist===dist)-(a.dist===dist));
- const end=l.length?`<section class="slot"><div class="c end"><div><h2>మీరు అన్నీ చదివేశారు!</h2><p>తదుపరి ఎడిషన్ ${slot(istH(nextEd()))} గంటలకు వస్తుంది.</p></div></div></section>`:'';
- $('feed').innerHTML=l.map((a,i)=>card(a,i,l.length)).join('')+end||`<div class="end"><p>${view==='saved'?'మీరు ఇంకా ఏ వార్తనూ సేవ్ చేయలేదు.<br>వార్త కింద ఉన్న "సేవ్" నొక్కండి.':'ఈ విభాగంలో ఈ ఎడిషన్‌లో వార్తలు లేవు.'}</p></div>`;
+ const end=l.length?`<section class="slot"><div class="c end"><div><h2>${esc(T('మీరు అన్నీ చదివేశారు!'))}</h2><p>${esc(T('తదుపరి ఎడిషన్ {t} గంటలకు వస్తుంది.',{t:tm(nextEd())}))}</p></div></div></section>`:'';
+ $('feed').innerHTML=l.map((a,i)=>card(a,i,l.length)).join('')+end||`<div class="end"><p>${view==='saved'?esc(T('మీరు ఇంకా ఏ వార్తనూ సేవ్ చేయలేదు.'))+'<br>'+esc(T('వార్త కింద ఉన్న "సేవ్" నొక్కండి.')):esc(T('ఈ విభాగంలో ఈ ఎడిషన్‌లో వార్తలు లేవు.'))}</p></div>`;
  document.querySelectorAll('[data-k]').forEach(x=>x.classList.toggle('on',x.dataset.k===view));
  $('sv').classList.toggle('on',view==='saved');
  const on=document.querySelector('.chips .on');if(on)on.scrollIntoView({inline:'center',block:'nearest'});
@@ -186,24 +194,32 @@ const toast=t=>{const e=$('toast');e.textContent=t;e.classList.add('show');clear
 $('feed').addEventListener('click',e=>{
  const s=e.target.closest('[data-s]'),l=e.target.closest('[data-l]');
  if(s){const id=s.dataset.s;saved.has(id)?saved.delete(id):saved.add(id);store.set('saved',[...saved]);const on=saved.has(id);
-  s.classList.toggle('on',on);s.setAttribute('aria-pressed',on);s.querySelector('span').textContent=on?'సేవ్ అయింది':'సేవ్';toast(on?'సేవ్ చేయబడింది':'తీసివేయబడింది');if(view==='saved'&&!on)render()}
- if(l){const u=location.href.split('#')[0]+'#a-'+l.dataset.l;navigator.clipboard?.writeText(u).then(()=>toast('లింక్ కాపీ అయింది'),()=>toast(u))}
+  s.classList.toggle('on',on);s.setAttribute('aria-pressed',on);s.querySelector('span').textContent=on?T('సేవ్ అయింది'):T('సేవ్');toast(on?T('సేవ్ చేయబడింది'):T('తీసివేయబడింది'));if(view==='saved'&&!on)render()}
+ if(l){const u=location.href.split('#')[0]+'#a-'+l.dataset.l;navigator.clipboard?.writeText(u).then(()=>toast(T('లింక్ కాపీ అయింది')),()=>toast(u))}
 });
-$('dist').addEventListener('change',e=>{dist=e.target.value;store.set('dist',dist);render();$('feed').scrollTop=0;if(dist)toast(dn[dist]+' వార్తలు ముందుగా')});
+$('dist').addEventListener('change',e=>{dist=e.target.value;store.set('dist',dist);render();$('feed').scrollTop=0;if(dist)toast(T('{d} వార్తలు ముందుగా',{d:dn[dist]}))});
 $('sv').addEventListener('click',()=>{location.hash=view==='saved'?'home':'saved'});
 const step=d=>{const f=$('feed');f.scrollBy({top:d*f.clientHeight,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
 $('up').onclick=()=>step(-1);$('dn').onclick=()=>step(1);
 addEventListener('keydown',e=>{if(e.target.matches('input,select,textarea'))return;if(e.key==='ArrowDown'){e.preventDefault();step(1)}if(e.key==='ArrowUp'){e.preventDefault();step(-1)}});
 
-// Language chosen on the home page: overlay translated title/summary (i18n/news-<code>.json), Telugu if missing.
-const LANG=localStorage.getItem('gtn_lang')||'te';
+// Non-Telugu: show only stories that are already translated (all of them in Telugu if none are yet).
 const tr=()=>LANG==='te'?Promise.resolve({}):fetch('i18n/news-'+encodeURIComponent(LANG)+'.json?t='+Date.now()).then(r=>r.json()).then(j=>Object.fromEntries((j.items||[]).map(x=>[String(x.id),x]))).catch(()=>({}));
-const load=()=>Promise.all([fetch('news.json?t='+Date.now()).then(r=>r.json()),tr()]).then(([d,T])=>{
- N=(d.items||[]).filter(a=>a&&a.id&&a.title).map(a=>{const x=T[String(a.id)];return {...a,id:String(a.id),...(x?{title:x.title,summary:x.summary}:{})}});upd=new Date(d.updated||Date.now());
+const load=()=>Promise.all([fetch('news.json?t='+Date.now()).then(r=>r.json()),tr()]).then(([d,X])=>{
+ const all=(d.items||[]).filter(a=>a&&a.id&&a.title).map(a=>({...a,id:String(a.id)})),done=all.filter(a=>X[a.id]);
+ N=(LANG==='te'||!done.length)?all:done.map(a=>({...a,title:X[a.id].title,summary:X[a.id].summary}));upd=new Date(d.updated||Date.now());
  $('trend').innerHTML=N.filter(a=>a.top).slice(0,5).map((a,i)=>`<a href="#a-${esc(a.id)}"><i>${i+1}</i><span>${esc(a.title)}</span></a>`).join('');
  edBar();route();
-}).catch(()=>{$('ed').textContent='వార్తలు లోడ్ కాలేదు. కొద్దిసేపటి తర్వాత ప్రయత్నించండి.'});
-load();
+}).catch(()=>{$('ed').textContent=T('వార్తలు లోడ్ కాలేదు. కొద్దిసేపటి తర్వాత ప్రయత్నించండి.')});
+function langFont(L){if(!L||!L.font||document.getElementById('lf'))return;const k=document.createElement('link');k.id='lf';k.rel='stylesheet';k.href='https://fonts.googleapis.com/css2?family='+encodeURIComponent(L.font)+':wght@400;600;700&display=swap';document.head.appendChild(k);
+ const s=document.createElement('style');s.textContent=`body,h1,h2,h3,h4,.logo,.logo b,button,select,input{font-family:Inter,"${L.font}",system-ui,sans-serif!important}h1,h2,h3,h4,.logo b{font-weight:700}`;document.head.appendChild(s)}
+const ui=()=>LANG==='te'?Promise.resolve():fetch('i18n/app.json').then(r=>r.json()).then(j=>{TR=j[LANG]||{};
+ document.querySelectorAll('[data-i]').forEach(e=>{e.textContent=T(e.textContent.trim())});
+ document.querySelectorAll('[data-ia]').forEach(e=>e.setAttribute('aria-label',T(e.getAttribute('aria-label'))));
+ document.querySelectorAll('[data-it]').forEach(e=>e.title=T(e.title));
+ fetch('i18n/languages.json').then(r=>r.json()).then(L=>{const l=L.find(x=>x.code===LANG);if(l&&l.rtl)document.documentElement.dir='rtl';langFont(l)}).catch(()=>{});
+ document.documentElement.lang=LANG;names();nav()}).catch(()=>{});
+ui().then(load);
 setInterval(edBar,6e4);
 let nx=nextEd();setInterval(()=>{if(Date.now()>=nx){nx=nextEd();load()}},6e4);
 }

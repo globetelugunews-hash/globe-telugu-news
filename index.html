@@ -2,6 +2,7 @@
 <html lang="te">
 <head>
 <meta charset="utf-8">
+<meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Globe Telugu News</title>
 <meta name="claude:search" content="Landing page for Globe Telugu News, a Telugu short-news service where every story fits in 60 words and new editions arrive every three hours. It has a sticky navbar, a hero with a live phone preview of the news app, a grid of latest stories, feature highlights and a footer, in deep navy with gold accents and a gradient G globe logo, with follow links to the YouTube, Instagram and Facebook channels. It resembles a modern app landing page.">
@@ -170,7 +171,7 @@ const ok=u=>/^(data:image\/(png|jpe?g|webp|gif);base64,|https:\/\/|img\/)/i.test
 $('yr').textContent=new Date().getFullYear();
 
 // Language: Telugu is the original; other languages are translated by tools/translate.py into i18n/.
-let LANGS=[{code:'te',name:'తెలుగు'}],UI={},NEWS=null,lang=localStorage.getItem('gtn_lang')||'te';
+let LANGS=[{code:'te',name:'తెలుగు'}],UI={},NEWS=null,lang=sessionStorage.getItem('gtn_lang')||'te';
 const TE={};document.querySelectorAll('[data-t]').forEach(e=>{TE[e.dataset.t]=TE[e.dataset.t]||e.textContent});
 const t=k=>(UI[lang]&&UI[lang][k])||(UI.te&&UI.te[k])||TE[k]||'';
 const IST=5.5*36e5,cur=Math.floor(new Date(Date.now()+IST).getUTCHours()/3);
@@ -186,8 +187,8 @@ function paint(){
 }
 function news(){
  const d=NEWS.d,tr=NEWS[lang]||{};
- const L=(d.items||[]).filter(a=>a&&a.id&&a.title),top=[...L.filter(a=>a.top),...L.filter(a=>!a.top)].slice(0,7);
- $('nst').textContent=L.length;
+ const A=(d.items||[]).filter(a=>a&&a.id&&a.title),D=A.filter(a=>tr[a.id]),L=(lang==='te'||!D.length)?A:D,top=[...L.filter(a=>a.top),...L.filter(a=>!a.top)].slice(0,7);
+ $('nst').textContent=A.length;
  let loc=lang+'-IN';try{new Intl.DateTimeFormat(loc)}catch(e){loc='en-IN'}
  $('edl').textContent=t('edition')+': '+new Intl.DateTimeFormat(loc,{dateStyle:'long',timeStyle:'short',timeZone:'Asia/Kolkata'}).format(new Date(d.updated||Date.now()));
  $('auto').hidden=lang==='te';
@@ -198,10 +199,12 @@ function loadLang(){
  if(!UI[lang])jobs.push(fetch('i18n/ui.json').then(r=>r.json()).then(u=>{UI=u}).catch(()=>{}));
  if(NEWS&&lang!=='te'&&!NEWS[lang])jobs.push(fetch('i18n/news-'+lang+'.json?t='+Date.now()).then(r=>r.json()).then(j=>{NEWS[lang]=Object.fromEntries((j.items||[]).map(x=>[x.id,x]))}).catch(()=>{NEWS[lang]={}}));
  const L=LANGS.find(l=>l.code===lang);
- if(L&&L.font&&!document.getElementById('f-'+lang)){const k=document.createElement('link');k.id='f-'+lang;k.rel='stylesheet';k.href='https://fonts.googleapis.com/css2?family='+encodeURIComponent(L.font)+'&display=swap';document.head.appendChild(k)}
+ document.getElementById('lf')?.remove();document.getElementById('lfs')?.remove();
+ if(L&&L.font){const k=document.createElement('link');k.id='lf';k.rel='stylesheet';k.href='https://fonts.googleapis.com/css2?family='+encodeURIComponent(L.font)+':wght@400;600;700&display=swap';document.head.appendChild(k);
+  const st=document.createElement('style');st.id='lfs';st.textContent=`body,h1,h2,h3,h4,.logo,button,select{font-family:Inter,"${L.font}",system-ui,sans-serif!important}h1,h2,h3,.logo{font-weight:700}`;document.head.appendChild(st)}
  return Promise.all(jobs).then(paint);
 }
-$('lng').addEventListener('change',e=>{lang=e.target.value;localStorage.setItem('gtn_lang',lang);loadLang();try{$('pv').contentWindow.location.reload()}catch(_){}});
+$('lng').addEventListener('change',e=>{lang=e.target.value;sessionStorage.setItem('gtn_lang',lang);loadLang();try{$('pv').contentWindow.location.reload()}catch(_){}});
 fetch('i18n/languages.json').then(r=>r.json()).then(L=>{LANGS=L;if(!L.some(l=>l.code===lang))lang='te';
  $('lng').innerHTML=L.map(l=>`<option value="${esc(l.code)}"${l.code===lang?' selected':''}>${esc(l.name)}${l.code==='te'||l.code==='en'?'':' · '+esc(l.en.split(' (')[0])}</option>`).join('');
  return loadLang()}).catch(()=>{});

@@ -4,8 +4,8 @@ on:
     branches: [main]
     paths: [news.json]
   schedule:
-    # catch up on languages that failed earlier (Gemini free tier is sometimes busy)
-    - cron: "45 * * * *"
+    # every 20 minutes: catch up on stories that failed earlier (Gemini free tier is often busy)
+    - cron: "5,25,45 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,6 +15,7 @@ concurrency:
 jobs:
   translate:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
