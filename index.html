@@ -36,7 +36,14 @@ h1,h2,h3{font-family:Ramabhadra,"Noto Sans Telugu",sans-serif;font-weight:400;co
 .nb nav{display:flex;gap:24px;font-size:16px}
 .nb nav a:hover{color:var(--ink)}
 .nb .btn{min-height:42px;padding:0 18px}
-@media(max-width:760px){.nb nav{display:none}}
+@media(max-width:760px){.nb nav{display:none}.nb .w{gap:10px}.nb .btn.p{display:none}}
+.lng{display:flex;align-items:center;gap:6px;height:42px;padding:0 6px 0 12px;border:1px solid var(--b);border-radius:12px;background:var(--s);color:var(--ink)}
+.lng:focus-within{border-color:var(--a)}
+.lng svg{width:18px;height:18px;color:var(--a);flex:none}
+.lng select{background:var(--s);color:var(--ink);border:0;font:inherit;font-size:15px;height:40px;max-width:150px;cursor:pointer;outline:0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.note{font-size:13px;margin:4px 0 0}
+[dir=rtl] .hero h1,[dir=rtl] .hd{text-align:right}
 
 /* hero */
 .hero .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center;padding-block:64px}
@@ -102,52 +109,53 @@ footer p{font-size:15px;margin:12px 0 0;max-width:30em}
 </head>
 <body>
 <header class="nb"><div class="w">
- <a class="logo" href="#top" aria-label="గ్లోబ్ తెలుగు న్యూస్"><img src="icons/logo-g.png" alt="" width="40" height="40">గ్లోబ్ తెలుగు న్యూస్</a>
- <nav><a href="#latest">తాజా వార్తలు</a><a href="#features">ఫీచర్లు</a><a href="#editions">ఎడిషన్లు</a><a href="cricket.html">క్రికెట్ లైవ్</a></nav>
- <a class="btn p" href="app.html">వార్తలు చదవండి</a>
+ <a class="logo" href="#top"><img src="icons/logo-g.png" alt="" width="40" height="40"><span data-t="brand">గ్లోబ్ తెలుగు న్యూస్</span></a>
+ <nav><a href="#latest" data-t="nav_latest">తాజా వార్తలు</a><a href="#features" data-t="nav_features">ఫీచర్లు</a><a href="#editions" data-t="nav_editions">ఎడిషన్లు</a><a href="cricket.html" data-t="nav_cricket">క్రికెట్ లైవ్</a></nav>
+ <label class="lng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span class="sr" data-t="lang_label">భాష</span><select id="lng"><option value="te">తెలుగు</option></select></label>
+ <a class="btn p" href="app.html" data-t="read_news">వార్తలు చదవండి</a>
 </div></header>
 
 <main id="top">
 <section class="hero"><div class="w">
  <div>
-  <h1>60 పదాల్లో<br><em>ప్రపంచం.</em></h1>
-  <p>మీ జిల్లా నుంచి ప్రపంచం దాకా, ప్రతి వార్త ఒక్క స్క్రీన్‌లో. ప్రతి గంటకు కొత్త ఎడిషన్, ప్రతి వార్తకు అసలు మూలం లింక్.</p>
+  <h1><span data-t="hero_1">60 పదాల్లో</span><br><em data-t="hero_2">ప్రపంచం.</em></h1>
+  <p data-t="hero_p">మీ జిల్లా నుంచి ప్రపంచం దాకా, ప్రతి వార్త ఒక్క స్క్రీన్‌లో. ప్రతి గంటకు కొత్త ఎడిషన్, ప్రతి వార్తకు అసలు మూలం లింక్.</p>
   <div class="cta">
-   <a class="btn p" href="app.html">ఇప్పుడే చదవండి <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-   <a class="btn" href="#features"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 9.5l1.8-3.1a.4.4 0 0 0-.7-.4l-1.8 3.1a11 11 0 0 0-9.8 0L5.3 6a.4.4 0 0 0-.7.4l1.8 3.1A10 10 0 0 0 1 18h22a10 10 0 0 0-5.4-8.5zM7 15.3a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm10 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"/></svg>Android యాప్ త్వరలో</a>
+   <a class="btn p" href="app.html"><span data-t="read_now">ఇప్పుడే చదవండి</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+   <a class="btn" href="#features"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 9.5l1.8-3.1a.4.4 0 0 0-.7-.4l-1.8 3.1a11 11 0 0 0-9.8 0L5.3 6a.4.4 0 0 0-.7.4l1.8 3.1A10 10 0 0 0 1 18h22a10 10 0 0 0-5.4-8.5zM7 15.3a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm10 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"/></svg><span data-t="android_soon">Android యాప్ త్వరలో</span></a>
   </div>
-  <div class="stats"><div><b>60</b><span>పదాల్లో ప్రతి వార్త</span></div><div><b>8×</b><span>రోజుకు ఎడిషన్లు</span></div><div><b id="nst">0</b><span>ఈ ఎడిషన్‌లో వార్తలు</span></div></div>
+  <div class="stats"><div><b>60</b><span data-t="stat_words">పదాల్లో ప్రతి వార్త</span></div><div><b>8×</b><span data-t="stat_editions">రోజుకు ఎడిషన్లు</span></div><div><b id="nst">0</b><span data-t="stat_stories">ఈ ఎడిషన్‌లో వార్తలు</span></div></div>
  </div>
- <div class="phone"><iframe src="app.html" title="గ్లోబ్ తెలుగు న్యూస్ యాప్ ప్రివ్యూ" loading="lazy"></iframe></div>
+ <div class="phone"><iframe id="pv" src="app.html" title="గ్లోబ్ తెలుగు న్యూస్ యాప్ ప్రివ్యూ" loading="lazy"></iframe></div>
 </div></section>
 
 <section class="sec" id="latest"><div class="w">
- <div class="hd"><div><h2>ఈ ఎడిషన్ ముఖ్యాంశాలు</h2><p id="edl">తాజా ఎడిషన్ నుంచి ఎంపిక చేసిన వార్తలు.</p></div><a href="app.html">అన్ని వార్తలు ›</a></div>
+ <div class="hd"><div><h2 data-t="latest_h">ఈ ఎడిషన్ ముఖ్యాంశాలు</h2><p id="edl" data-t="latest_p">తాజా ఎడిషన్ నుంచి ఎంపిక చేసిన వార్తలు.</p><p id="auto" class="note" hidden data-t="auto_note"></p></div><a href="app.html" data-t="all_news">అన్ని వార్తలు ›</a></div>
  <div class="grid" id="grid"></div>
 </div></section>
 
 <section class="sec" id="features"><div class="w">
- <div class="hd"><div><h2>చదవడం సులభం, నమ్మడం సులభం</h2></div></div>
+ <div class="hd"><div><h2 data-t="feat_h">చదవడం సులభం, నమ్మడం సులభం</h2></div></div>
  <div class="feat" id="feat"></div>
 </div></section>
 
 <section class="sec" id="editions"><div class="w"><div class="band">
- <div><h2>ప్రతి గంటకు కొత్త ఎడిషన్</h2><p style="margin:8px 0 0">మా ఎడిటర్లు వివిధ వార్తా సంస్థల నుంచి వార్తలు సేకరించి, చదివి, 60 పదాల్లో మీకు అందిస్తారు.</p>
+ <div><h2 data-t="ed_h">ప్రతి గంటకు కొత్త ఎడిషన్</h2><p style="margin:8px 0 0" data-t="ed_p">మా ఎడిటర్లు వివిధ వార్తా సంస్థల నుంచి వార్తలు సేకరించి, చదివి, 60 పదాల్లో మీకు అందిస్తారు.</p>
   <div class="slots" id="slots"></div></div>
- <a class="btn p" href="app.html">తాజా ఎడిషన్ చదవండి</a>
+ <a class="btn p" href="app.html" data-t="ed_btn">తాజా ఎడిషన్ చదవండి</a>
 </div></div></section>
 <section class="sec" id="follow"><div class="w"><div class="band">
- <div><h2>60 సెకన్ల వీడియో వార్తలు</h2><p style="margin:8px 0 0">రోజూ తెలుగులో Shorts, ప్రతి శనివారం వారం వార్తల పూర్తి వీడియో. YouTube, Instagram, Facebookలో గ్లోబ్ తెలుగు న్యూస్‌ను ఫాలో అవ్వండి.</p></div>
- <div class="cta"><a class="btn p" href="https://www.youtube.com/@globetelugunews?sub_confirmation=1">YouTube సబ్‌స్క్రైబ్</a><a class="btn" href="https://www.instagram.com/globetelugunews">Instagram</a><a class="btn" href="https://www.facebook.com/profile.php?id=61597660101396">Facebook</a></div>
+ <div><h2 data-t="vid_h">60 సెకన్ల వీడియో వార్తలు</h2><p style="margin:8px 0 0" data-t="vid_p">రోజూ తెలుగులో Shorts, ప్రతి శనివారం వారం వార్తల పూర్తి వీడియో. YouTube, Instagram, Facebookలో గ్లోబ్ తెలుగు న్యూస్‌ను ఫాలో అవ్వండి.</p></div>
+ <div class="cta"><a class="btn p" href="https://www.youtube.com/@globetelugunews?sub_confirmation=1" data-t="yt_sub">YouTube సబ్‌స్క్రైబ్</a><a class="btn" href="https://www.instagram.com/globetelugunews">Instagram</a><a class="btn" href="https://www.facebook.com/profile.php?id=61597660101396">Facebook</a></div>
 </div></div></section>
 </main>
 
 <footer>
  <div class="w">
-  <div><a class="logo" href="#top" style="display:flex">గ్లోబ్ తెలుగు న్యూస్</a><p>ప్రపంచవ్యాప్తంగా ఉన్న తెలుగు వారికి వేగవంతమైన, నమ్మకమైన వార్తలు.</p></div>
-  <div><h4>వార్తలు</h4><a href="app.html#c-ap">ఆంధ్రప్రదేశ్</a><a href="app.html#c-ts">తెలంగాణ</a><a href="app.html#c-national">జాతీయం</a><a href="app.html#c-world">అంతర్జాతీయం</a><a href="cricket.html">క్రికెట్ లైవ్ స్కోర్</a></div>
-  <div><h4>సంస్థ</h4><a href="#editions">ఎడిషన్లు</a><a href="#features">ఫీచర్లు</a><a href="app.html#saved">సేవ్ చేసినవి</a></div>
-  <div><h4>ఫాలో అవ్వండి</h4><a href="https://www.youtube.com/@globetelugunews">YouTube</a><a href="https://www.instagram.com/globetelugunews">Instagram</a><a href="https://www.facebook.com/profile.php?id=61597660101396">Facebook</a></div>
+  <div><a class="logo" href="#top" style="display:flex" data-t="brand">గ్లోబ్ తెలుగు న్యూస్</a><p data-t="foot_p">ప్రపంచవ్యాప్తంగా ఉన్న తెలుగు వారికి వేగవంతమైన, నమ్మకమైన వార్తలు.</p></div>
+  <div><h4 data-t="foot_news">వార్తలు</h4><a href="app.html#c-ap" data-t="c_ap">ఆంధ్రప్రదేశ్</a><a href="app.html#c-ts" data-t="c_ts">తెలంగాణ</a><a href="app.html#c-national" data-t="c_national">జాతీయం</a><a href="app.html#c-world" data-t="c_world">అంతర్జాతీయం</a><a href="cricket.html" data-t="cricket_score">క్రికెట్ లైవ్ స్కోర్</a></div>
+  <div><h4 data-t="foot_org">సంస్థ</h4><a href="#editions" data-t="nav_editions">ఎడిషన్లు</a><a href="#features" data-t="nav_features">ఫీచర్లు</a><a href="app.html#saved" data-t="saved">సేవ్ చేసినవి</a></div>
+  <div><h4 data-t="foot_follow">ఫాలో అవ్వండి</h4><a href="https://www.youtube.com/@globetelugunews">YouTube</a><a href="https://www.instagram.com/globetelugunews">Instagram</a><a href="https://www.facebook.com/profile.php?id=61597660101396">Facebook</a></div>
  </div>
  <div class="copy">© <span id="yr"></span> Globe Telugu News</div>
 </footer>
@@ -155,27 +163,50 @@ footer p{font-size:15px;margin:12px 0 0;max-width:30em}
 {
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const CAT={ap:'ఆంధ్రప్రదేశ్',ts:'తెలంగాణ',national:'జాతీయం',world:'అంతర్జాతీయం',sports:'క్రీడలు',cinema:'సినిమా',business:'బిజినెస్',tech:'టెక్నాలజీ'};
 const ic=d=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
-const F=[
- ['<path d="M4 6h16M4 12h16M4 18h10"/>','60 పదాల్లో వార్త','పొడవాటి కథనాలు అక్కర్లేదు. ముఖ్యమైన విషయం ఒక్క స్క్రీన్‌లో.'],
- ['<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>','ప్రతి గంటకు','ఉదయం 6 నుంచి రాత్రి 11 వరకు ప్రతి గంటకు కొత్త ఎడిషన్.'],
- ['<path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>','మీ జిల్లా వార్తలు','మీ జిల్లా ఎంచుకుంటే మీ ప్రాంత వార్తలు ముందుగా వస్తాయి.'],
- ['<path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/>','అసలు మూలం లింక్','ప్రతి వార్త కింద అది ఎక్కడి నుంచి వచ్చిందో చూపిస్తాం.'],
- ['<path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M16 6l-4-4-4 4M12 2v13"/>','WhatsApp లో షేర్','నచ్చిన వార్తను ఒక్క ట్యాప్‌తో కుటుంబానికి, స్నేహితులకు పంపండి.'],
- ['<path d="M6 3h12v18l-6-4-6 4z"/>','సేవ్ చేసుకోండి','తర్వాత చదవాలనుకున్న వార్తలను సేవ్ చేసి ఉంచుకోండి.']];
-$('feat').innerHTML=F.map(([d,h,p])=>`<div class="f"><i>${ic(d)}</i><h3>${h}</h3><p>${p}</p></div>`).join('');
-const IST=5.5*36e5,h=new Date(Date.now()+IST).getUTCHours(),cur=Math.floor(h/3);
-$('slots').innerHTML=['రాత్రి 12','తెల్లవారుజామున 3','ఉదయం 6','ఉదయం 9','మధ్యాహ్నం 12','మధ్యాహ్నం 3','సాయంత్రం 6','రాత్రి 9'].map((s,i)=>`<span class="${i===cur?'on':''}">${s}${i===cur?' · ఇప్పుడు':''}</span>`).join('');
-$('yr').textContent=new Date().getFullYear();
+const FI=['<path d="M4 6h16M4 12h16M4 18h10"/>','<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>','<path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>','<path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/>','<path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M16 6l-4-4-4 4M12 2v13"/>','<path d="M6 3h12v18l-6-4-6 4z"/>'];
 const art=id=>{const k=[...id].reduce((s,c)=>s+c.charCodeAt(0),0);return `<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="180" fill="#0A1628"/><circle cx="${50+k*19%220}" cy="${45+k*7%35}" r="30" fill="#E7C26A"/><path d="M0 ${130-k%3*8} Q80 ${90+k%4*6} 160 125 T320 ${110+k%3*6} V180H0Z" fill="#13233D"/><g fill="#263A5C">${[...Array(9)].map((_,j)=>{const hh=30+(k*13+j*29)%60;return `<rect x="${j*36+6}" y="${150-hh}" width="26" height="${hh+30}"/>`}).join('')}</g><path d="M0 158 Q160 140 320 160V180H0Z" fill="#13233D"/></svg>`};
 const ok=u=>/^(data:image\/(png|jpe?g|webp|gif);base64,|https:\/\/|img\/)/i.test(u||'');
-fetch('news.json?t='+Date.now()).then(r=>r.json()).then(d=>{
+$('yr').textContent=new Date().getFullYear();
+
+// Language: Telugu is the original; other languages are translated by tools/translate.py into i18n/.
+let LANGS=[{code:'te',name:'తెలుగు'}],UI={},NEWS=null,lang=localStorage.getItem('gtn_lang')||'te';
+const TE={};document.querySelectorAll('[data-t]').forEach(e=>{TE[e.dataset.t]=TE[e.dataset.t]||e.textContent});
+const t=k=>(UI[lang]&&UI[lang][k])||(UI.te&&UI.te[k])||TE[k]||'';
+const IST=5.5*36e5,cur=Math.floor(new Date(Date.now()+IST).getUTCHours()/3);
+function paint(){
+ const L=LANGS.find(l=>l.code===lang)||LANGS[0];
+ document.documentElement.lang=lang;document.documentElement.dir=L.rtl?'rtl':'ltr';
+ document.querySelectorAll('[data-t]').forEach(e=>{const v=t(e.dataset.t);if(v&&e.id!=='edl')e.textContent=v});
+ document.title=t('brand')+(lang==='te'?' - 60 పదాల్లో ప్రపంచం':' - '+t('hero_1')+' '+t('hero_2'));
+ $('feat').innerHTML=FI.map((d,i)=>`<div class="f"><i>${ic(d)}</i><h3>${esc(t('f'+(i+1)+'_h'))}</h3><p>${esc(t('f'+(i+1)+'_p'))}</p></div>`).join('');
+ $('slots').innerHTML=[0,1,2,3,4,5,6,7].map(i=>`<span class="${i===cur?'on':''}">${esc(t('s'+i))}${i===cur?' · '+esc(t('now')):''}</span>`).join('');
+ $('pv').title=t('preview_title');
+ if(NEWS)news();
+}
+function news(){
+ const d=NEWS.d,tr=NEWS[lang]||{};
  const L=(d.items||[]).filter(a=>a&&a.id&&a.title),top=[...L.filter(a=>a.top),...L.filter(a=>!a.top)].slice(0,7);
  $('nst').textContent=L.length;
- $('edl').textContent='ఎడిషన్: '+new Intl.DateTimeFormat('te-IN',{dateStyle:'long',timeStyle:'short',timeZone:'Asia/Kolkata'}).format(new Date(d.updated||Date.now()));
- $('grid').innerHTML=top.map(a=>`<a class="tile" href="app.html#a-${esc(a.id)}"><div class="m">${ok(a.img)?`<img src="${esc(a.img)}" alt="" loading="lazy">`:art(String(a.id))}<span>${esc(CAT[a.cat]||'')}</span></div><div class="t"><h3>${esc(a.title)}</h3><small>${esc(a.src||'గ్లోబ్ తెలుగు న్యూస్')}</small></div></a>`).join('');
-}).catch(()=>{$('edl').textContent='వార్తలు లోడ్ కాలేదు.'});
+ let loc=lang+'-IN';try{new Intl.DateTimeFormat(loc)}catch(e){loc='en-IN'}
+ $('edl').textContent=t('edition')+': '+new Intl.DateTimeFormat(loc,{dateStyle:'long',timeStyle:'short',timeZone:'Asia/Kolkata'}).format(new Date(d.updated||Date.now()));
+ $('auto').hidden=lang==='te';
+ $('grid').innerHTML=top.map(a=>{const x=tr[a.id];return `<a class="tile" href="app.html#a-${esc(a.id)}"><div class="m">${ok(a.img)?`<img src="${esc(a.img)}" alt="" loading="lazy">`:art(String(a.id))}<span>${esc(t('c_'+a.cat))}</span></div><div class="t"><h3${x?'':' lang="te" dir="ltr"'}>${esc(x?x.title:a.title)}</h3><small>${esc(a.src||t('brand'))}</small></div></a>`}).join('');
+}
+function loadLang(){
+ const jobs=[];
+ if(!UI[lang])jobs.push(fetch('i18n/ui.json').then(r=>r.json()).then(u=>{UI=u}).catch(()=>{}));
+ if(NEWS&&lang!=='te'&&!NEWS[lang])jobs.push(fetch('i18n/news-'+lang+'.json?t='+Date.now()).then(r=>r.json()).then(j=>{NEWS[lang]=Object.fromEntries((j.items||[]).map(x=>[x.id,x]))}).catch(()=>{NEWS[lang]={}}));
+ const L=LANGS.find(l=>l.code===lang);
+ if(L&&L.font&&!document.getElementById('f-'+lang)){const k=document.createElement('link');k.id='f-'+lang;k.rel='stylesheet';k.href='https://fonts.googleapis.com/css2?family='+encodeURIComponent(L.font)+'&display=swap';document.head.appendChild(k)}
+ return Promise.all(jobs).then(paint);
+}
+$('lng').addEventListener('change',e=>{lang=e.target.value;localStorage.setItem('gtn_lang',lang);loadLang();try{$('pv').contentWindow.location.reload()}catch(_){}});
+fetch('i18n/languages.json').then(r=>r.json()).then(L=>{LANGS=L;if(!L.some(l=>l.code===lang))lang='te';
+ $('lng').innerHTML=L.map(l=>`<option value="${esc(l.code)}"${l.code===lang?' selected':''}>${esc(l.name)}${l.code==='te'||l.code==='en'?'':' · '+esc(l.en.split(' (')[0])}</option>`).join('');
+ return loadLang()}).catch(()=>{});
+paint();
+fetch('news.json?t='+Date.now()).then(r=>r.json()).then(d=>{NEWS={d};return loadLang()}).catch(()=>{$('edl').textContent=t('load_fail')});
 }
 if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js').catch(()=>{});
 </script>
