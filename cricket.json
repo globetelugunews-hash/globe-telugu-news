@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-17T16:32:52+00:00",
+ "updated": "2026-12-17T17:01:37+00:00",
  "items": [
+  {
+   "id": "c17975269231940",
+   "title": "ససెక్స్ జట్టు టీవ్‌రైండ్ బ్లాస్ట్ కెప్టెన్‌గా డాని బ్రిగ్స్ నియామకం",
+   "summary": "ససెక్స్ జట్టు టీవ్‌రైండ్ బ్లాస్ట్ కెప్టెన్‌ బాధ్యతలను అనుభవజ్ఞుడైన స్పిన్నర్ డాని బ్రిగ్స్ చేపట్టనున్నారు. మునుపటి కెప్టెన్ టైమల్ మిల్స్ ఆ పదవిలో కొనసాగడానికి ఇష్టపడకపోవడంతో ఈ నియామకం జరిగింది.",
+   "fmt": [
+    "t20",
+    "domestic"
+   ],
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567489.html?ex_cid=OTC-RSS",
+   "time": "2026-12-17T16:51:30+00:00",
+   "orig_title": "Danny Briggs to captain Sussex in T20 Blast"
+  },
+  {
+   "id": "c17975269301581",
+   "title": "ఆన్‍రిచ్ నోర్ట్జే ఆరు వికెట్లతో చెలరేగడంతో ఇంగ్లండ్ భారీ ఆధిక్యాన్ని కోల్పోయింది",
+   "summary": "దక్షిణాఫ్రికా బౌలర్ ఆన్‍రిచ్ నోర్ట్జే అద్భుత బౌలింగ్ ప్రదర్శనతో ఆరు వికెట్లు పడగొట్టాడు. దీంతో ఇంగ్లాండ్ జట్టు ఒక్క వికెట్ కూడా కోల్పోకుండా సాధించిన మంచి ఆరంభాన్ని సద్వినియోగం చేసుకోలేకపోయింది.",
+   "fmt": [
+    "intl",
+    "test"
+   ],
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567457.html?ex_cid=OTC-RSS",
+   "time": "2026-12-17T16:16:37+00:00",
+   "orig_title": "Anrich Nortje busts a gut to turn opening day South Africa's way"
+  },
   {
    "id": "c17975251215670",
    "title": "నోర్జ్‌కు ఆరు వికెట్లు: తొలి రోజు దక్షిణాఫ్రికాదే పైచేయి",
@@ -26,6 +52,74 @@
    "link": "https://www.cricinfo.com/ci/content/story/1567480.html",
    "time": "2026-12-17T14:51:49+00:00",
    "orig_title": "PSL confident of financial sustainability after record deals for Marsh, Livingstone"
+  },
+  {
+   "id": "c17975270956322",
+   "title": "ఇషాన్ కిషన్ ప్రశంసలు: మహ్మద్ సిరాజ్ మానసిక దృఢత్వం అద్భుతం",
+   "summary": "శ్రీలంకతో జరిగిన రెండో వన్డే విజయం తర్వాత, మహ్మద్ సిరాజ్ ప్రదర్శించిన మానసిక దృఢత్వాన్ని ఇషాన్ కిషన్ కొనియాడారు. ఈ విషయాన్ని ది హిందూ క్రికెట్ వార్త వెల్లడించింది.",
+   "fmt": [
+    "intl",
+    "odi"
+   ],
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/ishan-kishan-praises-mohd-siraj-for-his-mental-fortitude-in-win-over-sri-lanka-in-second-odi/article71827505.ece",
+   "time": "2026-12-17T14:10:10+00:00",
+   "orig_title": "Ishan Kishan praises Mohd. Siraj for his mental fortitude in win over Sri Lanka in second ODI"
+  },
+  {
+   "id": "c17975271058413",
+   "title": "పంజాబ్ కింగ్స్ తరఫున రాణించాలని భావిస్తున్న దహియా",
+   "summary": "గత సీజన్లో సవాళ్లను ఎదుర్కొన్న దహియా, ఐపీఎల్ వేలం తర్వాత పంజాబ్ కింగ్స్ జట్టుకు అద్భుతమైన ప్రదర్శన అందించాలని ఉత్సాహంగా ఉన్నారు.",
+   "fmt": [
+    "ipl",
+    "t20",
+    "domestic"
+   ],
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/after-a-challenging-maiden-stint-dahiya-keen-to-deliver-for-pbks/article71827604.ece",
+   "time": "2026-12-17T14:06:40+00:00",
+   "orig_title": "IPL auction: After a challenging maiden stint, Dahiya keen to deliver for Punjab Kings"
+  },
+  {
+   "id": "c17975271287134",
+   "title": "రాజస్థాన్ రాయల్స్ జట్టులోకి యువ క్రికెటర్ వికల్ప్",
+   "summary": "రాజస్థాన్ ఫ్రాంచైజీ మినీ వేలంలో యువ సంచలనం వికల్ప్‌ను రెండు కోట్ల అరవై లక్షల రూపాయలకు కొనుగోలు చేసింది. ఈ ఆటగాడు ఐపీఎల్ సవాలును ఎదుర్కొనేందుకు సిద్ధమవుతున్నాడు.",
+   "fmt": [
+    "ipl",
+    "t20",
+    "domestic"
+   ],
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/teen-star-vikalp-looks-forward-to-ipl-challenge-in-rr-colours/article71827558.ece",
+   "time": "2026-12-17T14:04:04+00:00",
+   "orig_title": "Teen star Vikalp looks forward to IPL challenge in RR colours"
+  },
+  {
+   "id": "c17975271837725",
+   "title": "ఐపీఎల్ మినీ వేలంలో రికార్డు ధరలు, దేశవాళీ ఆటగాళ్లకు నిరాశ",
+   "summary": "లక్నో సూపర్ జెయింట్స్ తరఫున సీనియర్ దేశవాళీ క్రికెట్ ఆడకపోయినా ఒక ఆటగాడు భారీ ధరకు అమ్ముడయ్యారు. ఐపీఎల్ మినీ వేలంలో రికార్డు ధరలు పలికినప్పటికీ, దేశవాళీ ప్రదర్శన చేసిన కొందరికి మాత్రం కొనుగోలుదారులు దక్కలేదు.",
+   "fmt": [
+    "ipl",
+    "t20",
+    "domestic"
+   ],
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/ipl-mini-auction-record-bids-but-domestic-performers-dont-find-takers/article71827140.ece",
+   "time": "2026-12-17T14:01:05+00:00",
+   "orig_title": "IPL mini auction: record bids... but domestic performers don’t find takers"
+  },
+  {
+   "id": "c17975272061236",
+   "title": "మార్నస్ లాబుషేన్ అద్భుత ప్రదర్శన, హోబర్ట్ జట్టుపై గెలిచిన బ్రిస్బేన్",
+   "summary": "ఆల్ రౌండ్ ప్రతిభతో రాణించిన మార్నస్ లాబుషేన్ కారణంగా హోబర్ట్ హరికేన్స్ జట్టుపై బ్రిస్బేన్ హీట్ విజయం సాధించింది. ఈ మ్యాచ్‌లో హోబర్ట్ ఆటగాళ్లు గాయాలపాలయ్యారు.",
+   "fmt": [
+    "t20",
+    "domestic"
+   ],
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567473.html?ex_cid=OTC-RSS",
+   "time": "2026-12-17T13:25:07+00:00",
+   "orig_title": "All-round Labuschagne stars for Heat as wounded Hurricanes go down"
   },
   {
    "id": "c17975251466112",
