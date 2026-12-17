@@ -1,3 +1,6 @@
 __pycache__/
 .DS_Store
 *.zip
+android/.gradle/
+android/**/build/
+*.jks
