@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Globe Telugu News admin</title>
+<meta name="claude:search" content="Admin page for Globe Telugu News where an editor writes short Telugu news stories with a headline, a 60-word summary, category, district, source name and link, and a photo. Editors review collected drafts, reorder stories, start a new six-hour edition and export the news file for the website. It looks like a simple newsroom content editor in slate navy with cyan accents.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Mandali&family=Ramabhadra&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--y:#06B6D4;--r:#06B6D4;--bg:#0F172A;--card:#1E293B;--ink:#F8FAFC;--mute:#94A3B8;--line:#334155}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,Mandali,"Noto Sans Telugu",system-ui,sans-serif}
+h1,h2{font-family:Ramabhadra,sans-serif;font-weight:400;margin:0;line-height:1.3}
+header{background:var(--bg);border-bottom:1px solid var(--line);padding:12px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header h1{color:var(--ink);font-size:24px;margin-right:auto}
+main{max-width:1240px;margin:0 auto;padding:16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:20px}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}}
+section{background:var(--card);border-radius:14px;padding:16px;border:1px solid var(--line)}
+h2{font-size:20px;color:var(--ink);margin-bottom:10px}
+label{display:block;font-size:15px;margin:10px 0 4px;color:var(--mute)}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:10px 12px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-height:44px}
+textarea{min-height:150px;resize:vertical;line-height:1.7}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--r)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.btn{min-height:44px;padding:0 16px;border-radius:12px;border:0;background:var(--r);color:var(--bg);font:inherit;font-size:16px;cursor:pointer}
+.btn:hover{background:#0891B2}.btn.y{background:none;border:1px solid var(--a,#06B6D4);color:var(--ink)}.btn.y:hover{background:var(--bg)}
+.btn.g{background:none;border:1px solid var(--line);color:var(--ink)}.btn.g:hover{background:var(--bg)}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.wc{font-size:14px;color:var(--mute);text-align:end}
+.wc.bad{color:var(--r)}
+.prev{margin-top:10px;border-radius:10px;overflow:hidden;aspect-ratio:16/9;background:var(--line);display:grid;place-items:center;color:var(--mute);font-size:14px}
+.prev img{width:100%;height:100%;object-fit:cover}
+.chk{display:flex;align-items:center;gap:8px;margin-top:12px}
+.chk input{width:22px;min-height:22px;height:22px}
+.list{display:flex;flex-direction:column;gap:8px;max-height:70vh;overflow:auto}
+.it{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px;border:2px solid var(--line);border-radius:10px}
+.it.on{border-color:var(--r)}
+.it .th{width:64px;height:44px;border-radius:6px;background:var(--bg);overflow:hidden}
+.it .th img{width:100%;height:100%;object-fit:cover}
+.it b{display:block;font-weight:400;font-family:Ramabhadra,sans-serif;font-size:16px;line-height:1.4}
+.it small{color:var(--mute);font-size:13px}
+.it .ac{display:flex;gap:2px}
+.it .ac button{width:36px;height:36px;border:0;background:none;color:var(--ink);cursor:pointer;border-radius:50%;font-size:18px}
+.it .ac button:hover{background:var(--bg)}
+.it.draft{border-style:dashed}
+.tabs{display:flex;gap:6px;margin-bottom:10px}
+.tabs button{min-height:40px}
+.tabs .on{background:var(--r);color:var(--bg);border-color:var(--r)}
+.msg{font-size:14px;color:var(--mute);margin-top:8px}
+.out{width:100%;min-height:120px;font:13px/1.4 monospace;margin-top:8px;display:none}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--r);color:var(--bg);padding:8px 18px;border-radius:20px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.show{opacity:1}
+.note{font-size:13px;color:var(--mute)}
+</style>
+</head>
+<body>
+<header><h1>గ్లోబ్ తెలుగు న్యూస్ · అడ్మిన్</h1>
+ <span id="edn" class="note"></span>
+ <button class="btn y" id="newEd">కొత్త ఎడిషన్ ప్రారంభించు</button>
+ <button class="btn" id="exp">పబ్లిష్ ఫైల్ (news.json)</button>
+</header>
+<main>
+ <section>
+  <h2 id="ft">కొత్త వార్త రాయండి</h2>
+  <form id="f" autocomplete="off">
+   <label for="title">శీర్షిక</label><input id="title" required maxlength="120">
+   <label for="summary">వార్త (60 పదాలు మించకూడదు)</label><textarea id="summary" required></textarea><div class="wc" id="wc">0 / 60 పదాలు</div>
+   <div class="row"><div><label for="cat">విభాగం</label><select id="cat"></select></div><div><label for="dist">జిల్లా</label><select id="dist"></select></div></div>
+   <div class="row"><div><label for="src">మూలం (వార్తా సంస్థ పేరు)</label><input id="src" placeholder="ఉదా: మా విలేఖరి"></div><div><label for="link">మూలం లింక్ (https://…)</label><input id="link" type="url" inputmode="url"></div></div>
+   <label for="imgf">ఫోటో (అప్‌లోడ్ చేయండి లేదా లింక్ ఇవ్వండి)</label>
+   <div class="row"><input id="imgf" type="file" accept="image/*"><input id="imgu" type="url" placeholder="https://…/photo.jpg"></div>
+   <label for="credit">ఫోటో క్రెడిట్</label><input id="credit" placeholder="ఉదా: గ్లోబ్ తెలుగు న్యూస్">
+   <div class="prev" id="prev">ఫోటో లేదు</div>
+   <p class="note">ఇతర సంస్థల ఫోటోలు వాడాలంటే వారి అనుమతి లేదా లైసెన్స్ ఉండాలి. మీ సొంత ఫోటోలు లేదా లైసెన్స్ ఉన్నవి మాత్రమే వాడండి.</p>
+   <label class="chk"><input type="checkbox" id="top"> ముఖ్య వార్తగా చూపించు</label>
+   <div class="btns"><button class="btn" id="save">వార్త జోడించు</button><button class="btn g" type="button" id="clr">కొత్తది</button></div>
+  </form>
+ </section>
+ <section>
+  <div class="tabs"><button class="btn g on" data-t="live">ఈ ఎడిషన్ (<span id="nl">0</span>)</button><button class="btn g" data-t="draft">సేకరించిన డ్రాఫ్ట్‌లు (<span id="nd">0</span>)</button></div>
+  <div id="drafttools" hidden><p class="note" style="margin-top:0">కలెక్టర్ స్క్రిప్ట్ తయారు చేసిన drafts.json ఇక్కడ లోడ్ అవుతుంది. ప్రతి డ్రాఫ్ట్ చదివి, సరిచేసి, "ఎడిషన్‌లోకి" నొక్కండి.</p>
+   <div class="btns" style="margin:0 0 10px"><button class="btn g" id="ldd">drafts.json మళ్లీ లోడ్</button><label class="btn g" style="display:inline-flex;align-items:center;margin:0;color:var(--ink)">ఫైల్ నుంచి<input type="file" id="dfile" accept=".json,application/json" hidden></label></div></div>
+  <div class="list" id="list"></div>
+  <textarea class="out" id="out" readonly aria-label="news.json"></textarea>
+  <p class="msg" id="msg"></p>
+ </section>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<script>
+{
+const CATS=[['ap','ఆంధ్రప్రదేశ్'],['ts','తెలంగాణ'],['national','జాతీయం'],['world','అంతర్జాతీయం'],['sports','క్రీడలు'],['cinema','సినిమా'],['business','బిజినెస్'],['tech','టెక్నాలజీ']];
+const DIST=[['hyd','హైదరాబాద్'],['wgl','వరంగల్'],['krn','కరీంనగర్'],['kmm','ఖమ్మం'],['vsp','విశాఖపట్నం'],['vja','విజయవాడ'],['gnt','గుంటూరు'],['nlr','నెల్లూరు'],['tpt','తిరుపతి'],['knl','కర్నూలు']];
+const cn=Object.fromEntries(CATS);
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{return JSON.parse(localStorage.getItem('gtn-admin-'+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem('gtn-admin-'+k,JSON.stringify(v))}catch(e){toast('బ్రౌజర్‌లో సేవ్ కాలేదు (ఫోటోలు పెద్దవి కావచ్చు)')}}};
+const toast=t=>{const e=$('toast');e.textContent=t;e.classList.add('show');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('show'),2000)};
+$('cat').innerHTML=CATS.map(([k,n])=>`<option value="${k}">${n}</option>`).join('');
+$('dist').innerHTML='<option value="">(అన్ని జిల్లాలు)</option>'+DIST.map(([k,n])=>`<option value="${k}">${n}</option>`).join('');
+
+let D=store.get('doc',null),drafts=store.get('drafts',[]),tab='live',edit=null,img='';
+const words=s=>s.trim().split(/\s+/).filter(Boolean).length;
+const persist=()=>{store.set('doc',D);store.set('drafts',drafts);draw()};
+const fmt=d=>new Intl.DateTimeFormat('te-IN',{dateStyle:'medium',timeStyle:'short',timeZone:'Asia/Kolkata'}).format(new Date(d));
+
+const draw=()=>{
+ $('nl').textContent=D.items.length;$('nd').textContent=drafts.length;
+ $('edn').textContent='ఎడిషన్: '+fmt(D.updated)+' (IST)';
+ document.querySelectorAll('[data-t]').forEach(b=>b.classList.toggle('on',b.dataset.t===tab));
+ $('drafttools').hidden=tab!=='draft';
+ const L=tab==='live'?D.items:drafts;
+ $('list').innerHTML=L.map((a,i)=>`<div class="it${tab==='draft'?' draft':''}${edit&&edit.id===a.id?' on':''}">
+  <div class="th">${a.img?`<img src="${esc(a.img)}" alt="">`:''}</div>
+  <div><b>${esc(a.title)}</b><small>${esc(cn[a.cat]||'')}${a.src?' · '+esc(a.src):''}${a.top?' · ముఖ్య':''} · ${words(a.summary||'')} పదాలు</small></div>
+  <div class="ac">${tab==='live'?`<button data-a="up" data-i="${i}" aria-label="పైకి">↑</button><button data-a="dn" data-i="${i}" aria-label="కిందికి">↓</button>`:`<button data-a="pub" data-i="${i}" aria-label="ఎడిషన్‌లోకి" title="ఎడిషన్‌లోకి">✓</button>`}<button data-a="ed" data-i="${i}" aria-label="మార్చు" title="మార్చు">✎</button><button data-a="del" data-i="${i}" aria-label="తొలగించు" title="తొలగించు">✕</button></div></div>`).join('')
+  ||`<p class="note">${tab==='live'?'ఈ ఎడిషన్‌లో ఇంకా వార్తలు లేవు.':'డ్రాఫ్ట్‌లు లేవు. కలెక్టర్ స్క్రిప్ట్ నడిచిన తర్వాత ఇక్కడ వస్తాయి.'}</p>`;
+};
+const setImg=u=>{img=u||'';$('prev').innerHTML=img?`<img src="${esc(img)}" alt="">`:'ఫోటో లేదు'};
+const fill=a=>{['title','summary','src','link','credit'].forEach(k=>$(k).value=a?.[k]||'');$('cat').value=a?.cat||'ap';$('dist').value=a?.dist||'';$('top').checked=!!a?.top;
+ $('imgu').value=/^https:/.test(a?.img||'')?a.img:'';$('imgf').value='';setImg(a?.img);upWc();
+ $('ft').textContent=a?'వార్త మార్చండి':'కొత్త వార్త రాయండి';$('save').textContent=a?'మార్పులు సేవ్':'వార్త జోడించు'};
+const upWc=()=>{const n=words($('summary').value);$('wc').textContent=`${n} / 60 పదాలు`;$('wc').classList.toggle('bad',n>60)};
+$('summary').addEventListener('input',upWc);
+$('imgu').addEventListener('change',e=>setImg(/^https:\/\//.test(e.target.value)?e.target.value:''));
+$('imgf').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{
+ const w=Math.min(800,im.width),h=Math.round(im.height*w/im.width),c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d').drawImage(im,0,0,w,h);
+ setImg(c.toDataURL('image/jpeg',.72));$('imgu').value=''};im.src=r.result};r.readAsDataURL(f)});
+
+$('f').addEventListener('submit',e=>{e.preventDefault();
+ if(words($('summary').value)>60){toast('వార్త 60 పదాల్లోపు ఉండాలి');return}
+ const lk=$('link').value.trim();if(lk&&!/^https:\/\//.test(lk)){toast('లింక్ https:// తో మొదలవ్వాలి');return}
+ const a={id:edit?.id||'n'+Date.now().toString(36),title:$('title').value.trim(),summary:$('summary').value.trim().replace(/\s+/g,' '),cat:$('cat').value,dist:$('dist').value,
+  src:$('src').value.trim(),link:lk,img,credit:$('credit').value.trim(),top:$('top').checked,time:edit?.time||new Date().toISOString()};
+ const L=edit?.where==='draft'?drafts:D.items,i=L.findIndex(x=>x.id===a.id);
+ if(i>=0)L[i]=a;else D.items.unshift(a);
+ edit=null;fill(null);persist();toast('సేవ్ అయింది')});
+$('clr').onclick=()=>{edit=null;fill(null);draw()};
+$('list').addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const i=+b.dataset.i,L=tab==='live'?D.items:drafts,a=L[i];
+ if(b.dataset.a==='up'&&i>0)[L[i-1],L[i]]=[L[i],L[i-1]];
+ if(b.dataset.a==='dn'&&i<L.length-1)[L[i+1],L[i]]=[L[i],L[i+1]];
+ if(b.dataset.a==='del'){L.splice(i,1);toast('తొలగించబడింది')}
+ if(b.dataset.a==='pub'){if(words(a.summary)>60){edit={...a,where:'draft'};fill(a);toast('60 పదాలకు తగ్గించండి');draw();return}D.items.unshift({...a,time:new Date().toISOString()});drafts.splice(i,1);toast('ఎడిషన్‌లోకి చేరింది')}
+ if(b.dataset.a==='ed'){edit={...a,where:tab};fill(a);scrollTo({top:0})}
+ persist()});
+document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{tab=b.dataset.t;draw()});
+
+// editions: round to the current 6-hour slot (IST)
+const slotNow=()=>{const IST=5.5*36e5,t=new Date(Date.now()+IST);t.setUTCMinutes(0,0,0);t.setUTCHours(Math.floor(t.getUTCHours()/6)*6);return new Date(t-IST).toISOString()};
+$('newEd').onclick=()=>{D.updated=slotNow();const cut=Date.now()-48*36e5;const before=D.items.length;D.items=D.items.filter(a=>!a.time||new Date(a.time)>cut);persist();
+ toast(`కొత్త ఎడిషన్ · ${before-D.items.length} పాత వార్తలు (48 గంటలు దాటినవి) తీసివేయబడ్డాయి`)};
+$('exp').onclick=()=>{const s=JSON.stringify(D,null,1);const o=$('out');o.value=s;o.style.display='block';
+ navigator.clipboard?.writeText(s).then(()=>$('msg').textContent='news.json కాపీ అయింది. వెబ్‌సైట్ ఫోల్డర్‌లో పాత news.json స్థానంలో పెట్టండి.',()=>$('msg').textContent='పై బాక్స్‌లోని టెక్స్ట్ మొత్తం కాపీ చేసి news.json గా సేవ్ చేయండి.');
+ try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([s],{type:'application/json'}));a.download='news.json';a.click()}catch(e){}};
+
+const loadDrafts=()=>fetch('drafts.json?t='+Date.now()).then(r=>r.ok?r.json():[]).then(d=>{const have=new Set([...drafts,...D.items].map(x=>x.link||x.id));
+ const add=(Array.isArray(d)?d:d.items||[]).filter(x=>x&&x.title&&!have.has(x.link||x.id));drafts.push(...add);persist();if(add.length)toast(add.length+' కొత్త డ్రాఫ్ట్‌లు')}).catch(()=>{});
+$('ldd').onclick=loadDrafts;
+$('dfile').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;f.text().then(t=>{const d=JSON.parse(t);const add=(Array.isArray(d)?d:d.items||[]).filter(x=>x&&x.title);drafts.push(...add);persist();toast(add.length+' డ్రాఫ్ట్‌లు లోడ్ అయ్యాయి')}).catch(()=>toast('ఫైల్ చదవలేకపోయాం'))});
+
+const start=()=>{fill(null);draw();loadDrafts()};
+if(D)start();else fetch('news.json?t='+Date.now()).then(r=>r.json()).then(d=>{D={updated:d.updated||slotNow(),items:d.items||[]};store.set('doc',D);start()}).catch(()=>{D={updated:slotNow(),items:[]};start()});
+}
+</script>
+</body>
+</html>

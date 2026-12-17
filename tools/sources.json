@@ -1,0 +1,7 @@
+{
+ "_help": "Add the RSS feeds you are allowed to use. cat = ap, ts, national, world, sports, cinema, business, tech. Set images_allowed to true only for a source whose photos you have permission or a licence to use.",
+ "sources": [
+  {"name": "Google News (Telugu)", "url": "https://news.google.com/rss?hl=te&gl=IN&ceid=IN:te", "cat": "national", "images_allowed": false},
+  {"name": "PIB (Govt. of India)", "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3", "cat": "national", "images_allowed": false}
+ ]
+}

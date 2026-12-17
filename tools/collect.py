@@ -1,0 +1,141 @@
+"""Globe Telugu News collector.
+
+Every 6 hours: read the RSS feeds in sources.json, take stories from the last
+6 hours, have Gemini write a fresh Telugu headline and a summary of at most 60
+words in our own words, and save them to drafts.json for an editor to review
+in admin.html. Nothing is published without an editor.
+
+Run:  GEMINI_API_KEY=... python3 collect.py  [--hours 6] [--max 40]
+"""
+import argparse, email.utils, html, json, os, re, sys, time, urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+SITE = os.path.dirname(HERE)
+CATS = ["ap", "ts", "national", "world", "sports", "cinema", "business", "tech"]
+DISTS = ["hyd", "wgl", "krn", "kmm", "vsp", "vja", "gnt", "nlr", "tpt", "knl"]
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-latest")
+UA = "GlobeTeluguNewsCollector/1.0"
+
+def get(url, data=None, headers=None):
+    req = urllib.request.Request(url, data=data, headers={"User-Agent": UA, **(headers or {})})
+    with urllib.request.urlopen(req, timeout=40) as r:
+        return r.read()
+
+def text(el, tag):
+    x = el.find(tag)
+    return (x.text or "").strip() if x is not None else ""
+
+def strip(s):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
+
+def parse_date(s):
+    try:
+        return email.utils.parsedate_to_datetime(s).astimezone(timezone.utc)
+    except Exception:
+        try:
+            return datetime.fromisoformat(s.replace("Z", "+00:00")).astimezone(timezone.utc)
+        except Exception:
+            return None
+
+def read_feed(src):
+    root = ET.fromstring(get(src["url"]))
+    out = []
+    for it in root.iter("item"):  # RSS 2.0
+        img = ""
+        for m in it:
+            if m.tag.endswith("content") or m.tag.endswith("thumbnail") or m.tag == "enclosure":
+                u = m.get("url", "")
+                if u.startswith("https://") and (m.get("type", "image").startswith("image") or m.tag.endswith("thumbnail")):
+                    img = img or u
+        out.append({"title": strip(text(it, "title")), "link": text(it, "link"),
+                    "desc": strip(text(it, "description"))[:1500], "date": parse_date(text(it, "pubDate")), "img": img})
+    ns = "{http://www.w3.org/2005/Atom}"
+    for it in root.iter(ns + "entry"):  # Atom
+        link = it.find(ns + "link")
+        out.append({"title": strip(text(it, ns + "title")), "link": link.get("href", "") if link is not None else "",
+                    "desc": strip(text(it, ns + "summary"))[:1500], "date": parse_date(text(it, ns + "updated")), "img": ""})
+    return out
+
+PROMPT = """You are a sub-editor at Globe Telugu News, a Telugu short-news outlet.
+From the source item below, write ORIGINAL Telugu copy in your own words. Do not copy sentences from the source.
+Return JSON only: {"title": "...", "summary": "...", "cat": "...", "dist": "..."}
+- title: a Telugu headline, at most 12 words.
+- summary: Telugu, 40 to 60 words, only facts stated in the source; no opinions, no invented details.
+- cat: one of %s (best fit).
+- dist: one of %s if the story is clearly about that district/city, else "".
+Source name: %s
+Headline: %s
+Text: %s"""
+
+def rewrite(item, src, key):
+    body = {"contents": [{"parts": [{"text": PROMPT % (CATS, DISTS, src["name"], item["title"], item["desc"] or "(none)")}]}],
+            "generationConfig": {"responseMimeType": "application/json", "temperature": 0.4}}
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
+    r = json.loads(get(url, json.dumps(body).encode(), {"Content-Type": "application/json", "x-goog-api-key": key}))
+    out = json.loads(r["candidates"][0]["content"]["parts"][0]["text"])
+    words = out.get("summary", "").split()
+    if len(words) > 60:
+        out["summary"] = " ".join(words[:60])
+    if out.get("cat") not in CATS:
+        out["cat"] = src.get("cat", "national")
+    if out.get("dist") not in DISTS:
+        out["dist"] = ""
+    return out
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--hours", type=float, default=6)
+    ap.add_argument("--max", type=int, default=40)
+    ap.add_argument("--sources", default=os.path.join(HERE, "sources.json"))
+    ap.add_argument("--out", default=os.path.join(SITE, "drafts.json"))
+    a = ap.parse_args()
+    key = os.environ.get("GEMINI_API_KEY")
+    if not key:
+        sys.exit("Set GEMINI_API_KEY first (free key: https://aistudio.google.com/apikey)")
+    sources = json.load(open(a.sources, encoding="utf-8"))["sources"]
+    since = datetime.now(timezone.utc) - timedelta(hours=a.hours)
+    old = []
+    if os.path.exists(a.out):
+        try:
+            old = json.load(open(a.out, encoding="utf-8"))
+        except Exception:
+            old = []
+    seen = {d.get("link") for d in old}
+    try:
+        seen |= {d.get("link") for d in json.load(open(os.path.join(SITE, "news.json"), encoding="utf-8"))["items"]}
+    except Exception:
+        pass
+    new = []
+    for src in sources:
+        try:
+            items = read_feed(src)
+        except Exception as e:
+            print(f"! {src['name']}: {e}", file=sys.stderr)
+            continue
+        for it in items:
+            if len(new) >= a.max:
+                break
+            if not it["title"] or not it["link"].startswith("https://") or it["link"] in seen:
+                continue
+            if it["date"] and it["date"] < since:
+                continue
+            try:
+                w = rewrite(it, src, key)
+            except Exception as e:
+                print(f"! rewrite failed for {it['link']}: {e}", file=sys.stderr)
+                continue
+            seen.add(it["link"])
+            new.append({"id": "d" + str(int(time.time() * 1000)) + str(len(new)), "title": w["title"], "summary": w["summary"],
+                        "cat": w["cat"], "dist": w["dist"], "src": src["name"], "link": it["link"],
+                        "img": it["img"] if src.get("images_allowed") else "", "credit": src["name"] if src.get("images_allowed") and it["img"] else "",
+                        "top": False, "time": (it["date"] or datetime.now(timezone.utc)).isoformat(),
+                        "orig_title": it["title"]})
+            print(f"+ {src['name']}: {w['title']}")
+            time.sleep(1)
+    json.dump(old + new, open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"{len(new)} new drafts -> {a.out}")
+
+if __name__ == "__main__":
+    main()

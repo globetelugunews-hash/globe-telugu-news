@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Globe Telugu News</title>
+<meta name="claude:search" content="Globe Telugu News is a Telugu short-news website in bright yellow and red where each story is a one-screen card with a picture, headline, a summary of about 60 words and a link to its source. Readers flip through cards, filter by category and district, save stories, share to WhatsApp and switch to night mode; news arrives in editions every six hours. It resembles mobile short-news apps popular in India.">
+<meta name="description" content="గ్లోబ్ తెలుగు న్యూస్ - 60 పదాల్లో తాజా తెలుగు వార్తలు. ప్రతి 6 గంటలకు కొత్త ఎడిషన్.">
+<meta name="theme-color" content="#0F172A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Mandali&family=Ramabhadra&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0F172A;--card:#1E293B;--line:#334155;--a:#06B6D4;--ah:#0891B2;--ink:#F8FAFC;--mute:#94A3B8;--hh:64px}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--mute);font:17px/1.7 Inter,Mandali,"Noto Sans Telugu",system-ui,sans-serif;overflow:hidden}
+a{color:inherit;text-decoration:none}
+button,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+h1,h2,h3,.logo b{font-family:Ramabhadra,"Noto Sans Telugu",sans-serif;font-weight:400;margin:0;line-height:1.4;color:var(--ink)}
+
+header{height:var(--hh);background:var(--bg);display:flex;align-items:center;gap:10px;padding:0 14px;border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;margin-right:auto}
+.logo svg{width:40px;height:40px;flex:none}
+.logo b{display:block;font-size:21px;line-height:1.15}
+.logo small{display:block;font-size:13px;line-height:1.2;color:var(--mute)}
+.ib{width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:var(--card);color:var(--ink);cursor:pointer;display:grid;place-items:center;flex:none}
+.ib svg{width:20px;height:20px}
+.ib:hover{border-color:var(--a)}
+.ib.on{background:var(--a);border-color:var(--a);color:var(--bg)}
+#dist{height:44px;border:1px solid var(--line);border-radius:22px;padding:0 12px;background:var(--card);color:var(--ink);font-size:15px;max-width:40vw}
+
+.ed{background:var(--card);border-bottom:1px solid var(--line);font-size:14px;display:flex;align-items:center;justify-content:center;gap:2px 18px;flex-wrap:wrap;padding:4px 12px;min-height:34px}
+.ed b{color:var(--a);font-weight:400}
+
+.app{display:grid;grid-template-columns:230px minmax(0,460px) 290px;justify-content:center;gap:28px;height:calc(100% - var(--hh) - 34px);padding:0 16px}
+.left,.right{overflow:auto;padding:18px 0}
+.left h4,.right h4{margin:0 0 8px;font-size:15px;color:var(--ink);font-weight:400;font-family:Ramabhadra,sans-serif}
+.cats{display:flex;flex-direction:column;gap:3px}
+.cats a{padding:6px 14px;border-radius:10px;min-height:44px;display:flex;align-items:center;gap:10px;border:1px solid transparent}
+.cats a i{display:none}
+.cats a.on{background:var(--card);border-color:var(--line);color:var(--a)}
+.cats a:not(.on):hover{color:var(--ink)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
+.trend a{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.5}
+.trend a:hover{color:var(--ink)}
+.trend a:last-child{border:0}
+.trend i{font-style:normal;color:var(--a);font:22px/1.1 Ramabhadra,sans-serif;flex:none;width:22px}
+.nav{display:flex;gap:10px;margin-top:18px}
+.nav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;display:grid;place-items:center}
+.nav button:hover{border-color:var(--a);color:var(--a)}
+.nav svg{width:22px;height:22px}
+
+.feed{height:100%;overflow-y:auto;scroll-snap-type:y mandatory;scrollbar-width:none}
+.feed::-webkit-scrollbar{display:none}
+.slot{height:100%;scroll-snap-align:start;scroll-snap-stop:always;padding:14px 0}
+.c{height:100%;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.pic{flex:0 0 38%;position:relative;background:var(--bg)}
+.pic svg,.pic img{width:100%;height:100%;display:block;object-fit:cover}
+.pic .tag{position:absolute;left:12px;bottom:12px;background:var(--a);color:var(--bg);font-size:14px;padding:1px 12px;border-radius:4px}
+.pic .cr{position:absolute;right:8px;bottom:6px;font-size:12px;color:var(--ink);text-shadow:0 1px 3px #000}
+.txt{flex:1;padding:16px 18px 6px;overflow:auto}
+.txt h2{font-size:clamp(20px,2.7vh,24px);margin-bottom:8px}
+.txt p{margin:0;font-size:17px;line-height:1.8}
+.meta{font-size:13px;color:var(--mute);margin-top:10px}
+.meta a{color:var(--a)}
+.meta a:hover{color:var(--ah)}
+.bar{display:flex;align-items:center;gap:4px;border-top:1px solid var(--line);padding:4px 8px}
+.bar button,.bar a{min-height:44px;min-width:44px;padding:0 10px;border:0;background:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;font-size:15px;border-radius:22px;color:var(--mute)}
+.bar button:hover,.bar a:hover{background:var(--bg);color:var(--ink)}
+.bar svg{width:20px;height:20px}
+.bar .sv.on{color:var(--a)}
+.bar .cnt{margin-left:auto;font-size:13px}
+.end{height:100%;display:grid;place-items:center;text-align:center;padding:24px}
+.end h2{color:var(--a);margin-bottom:6px}
+.note{font-size:13px;color:var(--mute)}
+.chips{display:none}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:var(--a);color:var(--bg);padding:8px 18px;border-radius:20px;font-size:15px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.show{opacity:1}
+
+@media(max-width:1100px){.app{grid-template-columns:200px minmax(0,460px)}.right{display:none}}
+@media(max-width:760px){
+ :root{--hh:58px}
+ .logo small{display:none}.logo b{font-size:18px}.logo svg{width:36px;height:36px}
+ .ed{font-size:13px;min-height:30px}
+ .app{display:block;padding:0;height:calc(100% - var(--hh) - 30px - 52px)}
+ .left{display:none}
+ .chips{display:flex;gap:6px;overflow-x:auto;padding:8px 10px;height:52px;border-bottom:1px solid var(--line);scrollbar-width:none}
+ .chips a{flex:none;padding:2px 14px;border-radius:18px;background:var(--card);border:1px solid var(--line);font-size:15px;display:flex;align-items:center}
+ .chips a.on{background:var(--a);border-color:var(--a);color:var(--bg)}
+ .slot{padding:8px}
+}
+@media(prefers-reduced-motion:reduce){.toast{transition:none}}
+</style>
+</head>
+<body>
+<header>
+ <a class="logo" href="index.html" aria-label="గ్లోబ్ తెలుగు న్యూస్ హోమ్">
+  <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#1E293B" stroke="#334155" stroke-width="2"/><g fill="none" stroke="#06B6D4" stroke-width="3.4"><circle cx="32" cy="32" r="22"/><ellipse cx="32" cy="32" rx="9.5" ry="22"/><path d="M10 32h44M14 21h36M14 43h36"/></g></svg>
+  <span><b>గ్లోబ్ తెలుగు న్యూస్</b><small>60 పదాల్లో ప్రపంచం</small></span>
+ </a>
+ <select id="dist" aria-label="జిల్లా ఎంచుకోండి"></select>
+ <button class="ib" id="sv" aria-label="సేవ్ చేసిన వార్తలు" title="సేవ్ చేసినవి"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
+</header>
+<div class="ed" id="ed">వార్తలు లోడ్ అవుతున్నాయి…</div>
+<div class="chips" id="chips"></div>
+<div class="app">
+ <aside class="left"><h4>విభాగాలు</h4><div class="cats" id="cats"></div>
+  <div class="nav"><button id="up" aria-label="మునుపటి వార్త"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 15l6-6 6 6"/></svg></button><button id="dn" aria-label="తదుపరి వార్త"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></button></div>
+  <p class="note" style="margin-top:18px">ఇప్పుడున్నవి నమూనా వార్తలు (sample content).</p></aside>
+ <main class="feed" id="feed" tabindex="0" aria-label="వార్తలు"></main>
+ <aside class="right">
+  <div class="box trend"><h4>ముఖ్య వార్తలు</h4><div id="trend"></div></div>
+  <div class="box"><h4>ప్రతి 6 గంటలకు కొత్త ఎడిషన్</h4><p style="margin:0;font-size:16px">ఉదయం 6, మధ్యాహ్నం 12, సాయంత్రం 6, రాత్రి 12 గంటలకు తాజా వార్తలు.</p></div>
+  <div class="box"><h4>మా గురించి</h4><p style="margin:0;font-size:15px">వివిధ వార్తా సంస్థల నుంచి సేకరించిన వార్తలను 60 పదాల్లో అందిస్తాం. ప్రతి వార్త కింద అసలు మూలం లింక్ ఉంటుంది.</p><p class="note">© <span id="yr"></span> Globe Telugu News</p></div>
+ </aside>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+{
+const CATS=[['ap','ఆంధ్రప్రదేశ్','#d7141a'],['ts','తెలంగాణ','#e8590c'],['national','జాతీయం','#c2255c'],['world','అంతర్జాతీయం','#b8860b'],
+ ['sports','క్రీడలు','#e03131'],['cinema','సినిమా','#a61e4d'],['business','బిజినెస్','#d9480f'],['tech','టెక్నాలజీ','#9c3610']];
+const DIST=[['hyd','హైదరాబాద్'],['wgl','వరంగల్'],['krn','కరీంనగర్'],['kmm','ఖమ్మం'],['vsp','విశాఖపట్నం'],['vja','విజయవాడ'],['gnt','గుంటూరు'],['nlr','నెల్లూరు'],['tpt','తిరుపతి'],['knl','కర్నూలు']];
+const cat=Object.fromEntries(CATS.map(([id,n,c])=>[id,{n,c}])),dn=Object.fromEntries(DIST);
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{return JSON.parse(localStorage.getItem('gtn-'+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem('gtn-'+k,JSON.stringify(v))}catch(e){}}};
+let saved=new Set(store.get('saved',[])),dist=store.get('dist',''),view='home',N=[],upd=null;
+
+// editions every 6 hours, India time: 12 AM, 6 AM, 12 PM, 6 PM
+const IST=5.5*36e5;
+const slot=h=>h<6?'రాత్రి 12':h<12?'ఉదయం 6':h<18?'మధ్యాహ్నం 12':'సాయంత్రం 6';
+const istH=d=>new Date(d.getTime()+IST).getUTCHours();
+const fmtDate=d=>new Intl.DateTimeFormat('te-IN',{day:'numeric',month:'long',timeZone:'Asia/Kolkata'}).format(d);
+const nextEd=()=>{const t=new Date(Date.now()+IST);t.setUTCMinutes(0,0,0);t.setUTCHours(Math.floor(t.getUTCHours()/6)*6+6);return new Date(t-IST)};
+const edBar=()=>{if(!upd)return;const n=nextEd(),left=Math.max(0,n-Date.now()),h=Math.floor(left/36e5),m=Math.floor(left%36e5/6e4);
+ $('ed').innerHTML=`<span>${esc(fmtDate(upd))} · <b>${slot(istH(upd))} గంటల ఎడిషన్</b></span><span>తదుపరి అప్‌డేట్ ${slot(istH(n))} గంటలకు (${h} గం ${m} ని)</span>`};
+const ago=t=>{if(!t)return'';const m=Math.round((Date.now()-new Date(t))/6e4);return m<1?'ఇప్పుడే':m<60?`${m} నిమిషాల క్రితం`:m<1440?`${Math.round(m/60)} గంటల క్రితం`:fmtDate(new Date(t))};
+
+const art=a=>{const k=[...a.id].reduce((s,ch)=>s+ch.charCodeAt(0),0);return `<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<rect width="320" height="180" fill="#0F172A"/><circle cx="${50+k*19%220}" cy="${45+k*7%35}" r="30" fill="#06B6D4"/>
+<path d="M0 ${130-k%3*8} Q80 ${90+k%4*6} 160 125 T320 ${110+k%3*6} V180H0Z" fill="#1E293B"/>
+<g fill="#334155">${[...Array(9)].map((_,j)=>{const h=30+(k*13+j*29)%60;return `<rect x="${j*36+6}" y="${150-h}" width="26" height="${h+30}"/>`}).join('')}</g>
+<path d="M0 158 Q160 140 320 160V180H0Z" fill="#1E293B"/></svg>`};
+const I={wa:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.3.4c.1.2.6 1 1.3 1.6.9.8 1.6 1 1.9 1.2.2.1.4.1.5-.1l.7-.8c.2-.2.3-.2.5-.1l1.9.9c.3.1.4.2.5.3 0 .2 0 .8-.3 1.4z"/></svg>',
+ sv:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4z"/></svg>',
+ ln:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>'};
+const safeImg=u=>/^(data:image\/(png|jpe?g|webp|gif);base64,|https:\/\/|img\/)/i.test(u||'')?u:'';
+const safeUrl=u=>/^https:\/\//i.test(u||'')?u:'';
+const card=(a,i,n)=>{const on=saved.has(a.id),img=safeImg(a.img),lk=safeUrl(a.link);return `<section class="slot" id="a-${esc(a.id)}"><article class="c">
+ <div class="pic">${img?`<img src="${esc(img)}" alt="" loading="lazy">`:art(a)}<span class="tag">${esc(cat[a.cat]?.n||'')}</span>${a.credit?`<span class="cr">ఫోటో: ${esc(a.credit)}</span>`:''}</div>
+ <div class="txt"><h2>${esc(a.title)}</h2><p>${esc(a.summary)}</p>
+ <div class="meta">${a.src?'మూలం: '+esc(a.src):'గ్లోబ్ తెలుగు న్యూస్'} · ${ago(a.time||upd)}${a.dist&&dn[a.dist]?' · '+esc(dn[a.dist]):''}${lk?` · <a href="${esc(lk)}" target="_blank" rel="noopener">పూర్తి వార్త ›</a>`:''}</div></div>
+ <div class="bar"><a class="wa" href="https://wa.me/?text=${encodeURIComponent(a.title+'\n\n'+a.summary+'\n\n- గ్లోబ్ తెలుగు న్యూస్')}" target="_blank" rel="noopener">${I.wa}షేర్</a>
+ <button class="sv${on?' on':''}" data-s="${esc(a.id)}" aria-pressed="${on}">${I.sv}<span>${on?'సేవ్ అయింది':'సేవ్'}</span></button>
+ <button data-l="${esc(a.id)}" aria-label="లింక్ కాపీ">${I.ln}</button><span class="cnt">${i+1}/${n}</span></div></article></section>`};
+
+const NAV=[['home','అన్నీ',''],...CATS.map(([id,n,c])=>['c-'+id,n,c])];
+$('cats').innerHTML=NAV.map(([k,n,c])=>`<a href="#${k}" data-k="${k}"><i style="background:${c}"></i>${esc(n)}</a>`).join('');
+$('chips').innerHTML=NAV.map(([k,n])=>`<a href="#${k}" data-k="${k}">${esc(n)}</a>`).join('');
+$('dist').innerHTML=`<option value="">అన్ని జిల్లాలు</option>`+DIST.map(([k,n])=>`<option value="${k}">${n}</option>`).join('');
+$('dist').value=dist;$('yr').textContent=new Date().getFullYear();
+
+const render=()=>{
+ let l=N.slice();
+ if(view.startsWith('c-'))l=l.filter(a=>a.cat===view.slice(2));
+ if(view==='saved')l=l.filter(a=>saved.has(a.id));
+ if(dist)l.sort((a,b)=>(b.dist===dist)-(a.dist===dist));
+ const end=l.length?`<section class="slot"><div class="c end"><div><h2>మీరు అన్నీ చదివేశారు!</h2><p>తదుపరి ఎడిషన్ ${slot(istH(nextEd()))} గంటలకు వస్తుంది.</p></div></div></section>`:'';
+ $('feed').innerHTML=l.map((a,i)=>card(a,i,l.length)).join('')+end||`<div class="end"><p>${view==='saved'?'మీరు ఇంకా ఏ వార్తనూ సేవ్ చేయలేదు.<br>వార్త కింద ఉన్న "సేవ్" నొక్కండి.':'ఈ విభాగంలో ఈ ఎడిషన్‌లో వార్తలు లేవు.'}</p></div>`;
+ document.querySelectorAll('[data-k]').forEach(x=>x.classList.toggle('on',x.dataset.k===view));
+ $('sv').classList.toggle('on',view==='saved');
+ const on=document.querySelector('.chips .on');if(on)on.scrollIntoView({inline:'center',block:'nearest'});
+};
+const route=()=>{const h=decodeURIComponent(location.hash.slice(1))||'home';
+ if(h.startsWith('a-')){if(!document.getElementById(h)){view='home';render()}const el=document.getElementById(h);if(el)$('feed').scrollTop=el.offsetTop-$('feed').offsetTop;return}
+ view=(h==='saved'||(h.startsWith('c-')&&cat[h.slice(2)]))?h:'home';render();$('feed').scrollTop=0};
+addEventListener('hashchange',route);
+
+const toast=t=>{const e=$('toast');e.textContent=t;e.classList.add('show');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('show'),1800)};
+$('feed').addEventListener('click',e=>{
+ const s=e.target.closest('[data-s]'),l=e.target.closest('[data-l]');
+ if(s){const id=s.dataset.s;saved.has(id)?saved.delete(id):saved.add(id);store.set('saved',[...saved]);const on=saved.has(id);
+  s.classList.toggle('on',on);s.setAttribute('aria-pressed',on);s.querySelector('span').textContent=on?'సేవ్ అయింది':'సేవ్';toast(on?'సేవ్ చేయబడింది':'తీసివేయబడింది');if(view==='saved'&&!on)render()}
+ if(l){const u=location.href.split('#')[0]+'#a-'+l.dataset.l;navigator.clipboard?.writeText(u).then(()=>toast('లింక్ కాపీ అయింది'),()=>toast(u))}
+});
+$('dist').addEventListener('change',e=>{dist=e.target.value;store.set('dist',dist);render();$('feed').scrollTop=0;if(dist)toast(dn[dist]+' వార్తలు ముందుగా')});
+$('sv').addEventListener('click',()=>{location.hash=view==='saved'?'home':'saved'});
+const step=d=>{const f=$('feed');f.scrollBy({top:d*f.clientHeight,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+$('up').onclick=()=>step(-1);$('dn').onclick=()=>step(1);
+addEventListener('keydown',e=>{if(e.target.matches('input,select,textarea'))return;if(e.key==='ArrowDown'){e.preventDefault();step(1)}if(e.key==='ArrowUp'){e.preventDefault();step(-1)}});
+
+const load=()=>fetch('news.json?t='+Date.now()).then(r=>r.json()).then(d=>{
+ N=(d.items||[]).filter(a=>a&&a.id&&a.title).map(a=>({...a,id:String(a.id)}));upd=new Date(d.updated||Date.now());
+ $('trend').innerHTML=N.filter(a=>a.top).slice(0,5).map((a,i)=>`<a href="#a-${esc(a.id)}"><i>${i+1}</i><span>${esc(a.title)}</span></a>`).join('');
+ edBar();route();
+}).catch(()=>{$('ed').textContent='వార్తలు లోడ్ కాలేదు. కొద్దిసేపటి తర్వాత ప్రయత్నించండి.'});
+load();
+setInterval(edBar,6e4);
+let nx=nextEd();setInterval(()=>{if(Date.now()>=nx){nx=nextEd();load()}},6e4);
+}
+</script>
+</body>
+</html>
