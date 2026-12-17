@@ -31,7 +31,7 @@ header{position:sticky;top:0;z-index:5;height:64px;background:var(--bg);display:
 .w{max-width:1120px;margin:0 auto;padding:0 16px}
 .hero{padding:22px 0 8px}
 .hero h1{font-size:clamp(26px,4vw,34px)}
-.hero h1 span{color:var(--a)}
+.hero h1 span[data-t="h1b"]{color:var(--a)}
 .hero p{margin:4px 0 0}
 .tabs{position:sticky;top:64px;z-index:4;background:var(--bg);display:flex;gap:8px;overflow-x:auto;padding:12px 0;scrollbar-width:none;border-bottom:1px solid var(--line)}
 .tabs::-webkit-scrollbar{display:none}
@@ -74,15 +74,16 @@ footer a{color:var(--a)}
 <header>
  <a class="logo" href="index.html" aria-label="గ్లోబ్ తెలుగు న్యూస్ హోమ్">
   <img src="icons/logo-g.png" alt="" width="40" height="40">
-  <span><b>గ్లోబ్ తెలుగు న్యూస్</b><small>క్రికెట్ డాష్‌బోర్డ్</small></span>
+  <span><b data-t="brand">గ్లోబ్ తెలుగు న్యూస్</b><small data-t="dash">క్రికెట్ డాష్‌బోర్డ్</small></span>
  </a>
- <a class="btn" href="app.html">అన్ని వార్తలు</a>
+ <button class="btn" id="lsw" type="button" lang="te">తెలుగు</button>
+ <a class="btn" href="app.html" data-t="all">అన్ని వార్తలు</a>
 </header>
 
 <main class="w">
  <section class="hero">
-  <h1>క్రికెట్ <span>లైవ్</span> &amp; తాజా వార్తలు</h1>
-  <p id="upd">లైవ్ స్కోర్లు, అంతర్జాతీయ, ఐపీఎల్, టెస్ట్, టీ20 వార్తలు ఒకేచోట.</p>
+  <h1><span data-t="h1a">క్రికెట్</span> <span data-t="h1b">లైవ్</span> <span data-t="h1c">&amp; తాజా వార్తలు</span></h1>
+  <p id="upd" data-t="sub">లైవ్ స్కోర్లు, అంతర్జాతీయ, ఐపీఎల్, టెస్ట్, టీ20 వార్తలు ఒకేచోట.</p>
  </section>
 
  <nav class="tabs" id="tabs" aria-label="క్రికెట్ విభాగాలు"></nav>
@@ -90,57 +91,82 @@ footer a{color:var(--a)}
  <div class="grid">
   <section class="main">
    <div class="sec"><h2 id="ttl">తాజా క్రికెట్ వార్తలు</h2><small id="cnt"></small></div>
-   <div class="news" id="news"><div class="empty">వార్తలు లోడ్ అవుతున్నాయి…</div></div>
+   <div class="news" id="news"><div class="empty" data-t="loading">వార్తలు లోడ్ అవుతున్నాయి…</div></div>
   </section>
 
    <div class="box" id="live">
-    <h2><span class="dot" aria-hidden="true"></span>లైవ్ స్కోర్లు</h2>
+    <h2><span class="dot" aria-hidden="true"></span><span data-t="live_h">లైవ్ స్కోర్లు</span></h2>
     <div class="frame"><iframe src="https://sportscore.com/embed/tracker/cricket/live/?theme=light" height="420" loading="lazy" title="క్రికెట్ లైవ్ స్కోర్లు"></iframe></div>
-    <p class="credit">లైవ్ స్కోర్ డేటా: <a href="https://sportscore.com/" rel="dofollow" target="_blank">Powered by SportScore</a></p>
+    <p class="credit"><span data-t="live_data">లైవ్ స్కోర్ డేటా:</span> <a href="https://sportscore.com/" rel="dofollow" target="_blank">Powered by SportScore</a></p>
    </div>
    <div class="box" id="iplbox">
-    <h2>ఐపీఎల్</h2>
-    <p style="margin:0 0 12px;font-size:15px">ఐపీఎల్ సీజన్ మొదలైనప్పుడు లైవ్ మ్యాచ్‌లు పైన ఉన్న లైవ్ స్కోర్ బాక్స్‌లో కనిపిస్తాయి. ఈలోగా వేలం, జట్లు, ఆటగాళ్ల వార్తలు ఇక్కడ చదవండి.</p>
-    <a class="btn" href="#ipl">ఐపీఎల్ వార్తలు చూడండి ›</a>
+    <h2 data-t="ipl_h">ఐపీఎల్</h2>
+    <p style="margin:0 0 12px;font-size:15px" data-t="ipl_p">ఐపీఎల్ సీజన్ మొదలైనప్పుడు లైవ్ మ్యాచ్‌లు పైన ఉన్న లైవ్ స్కోర్ బాక్స్‌లో కనిపిస్తాయి. ఈలోగా వేలం, జట్లు, ఆటగాళ్ల వార్తలు ఇక్కడ చదవండి.</p>
+    <a class="btn" href="#ipl" data-t="ipl_btn">ఐపీఎల్ వార్తలు చూడండి ›</a>
    </div>
    <div class="box" id="india">
-    <h2>టీమిండియా షెడ్యూల్</h2>
+    <h2 data-t="india_h">టీమిండియా షెడ్యూల్</h2>
     <div class="frame"><iframe src="https://sportscore.com/embed/fixtures/cricket/team/india/?theme=light" height="420" loading="lazy" title="టీమిండియా మ్యాచ్‌లు"></iframe></div>
-    <p class="credit">డేటా: <a href="https://sportscore.com/" rel="dofollow" target="_blank">Powered by SportScore</a></p>
+    <p class="credit"><span data-t="data">డేటా:</span> <a href="https://sportscore.com/" rel="dofollow" target="_blank">Powered by SportScore</a></p>
    </div>
  </div>
 </main>
 
-<footer>© గ్లోబ్ తెలుగు న్యూస్ · వార్తలు మా మాటల్లో, ప్రతి వార్తకు మూలం లింక్ ఉంది · <a href="index.html">హోమ్</a> · <a href="https://www.youtube.com/@globetelugunews">YouTube</a></footer>
+<footer><span data-t="foot">© గ్లోబ్ తెలుగు న్యూస్ · వార్తలు మా మాటల్లో, ప్రతి వార్తకు మూలం లింక్ ఉంది</span> · <a href="index.html" data-t="home">హోమ్</a> · <a href="https://www.youtube.com/@globetelugunews">YouTube</a></footer>
 
 <script>
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const TABS=[['all','అన్నీ'],['intl','అంతర్జాతీయ'],['ipl','ఐపీఎల్'],['test','టెస్ట్'],['t20','టీ20'],['odi','వన్డే'],['women','మహిళల క్రికెట్'],['live','లైవ్ స్కోర్']];
-const TN=Object.fromEntries(TABS.concat([['domestic','దేశవాళీ/లీగ్']]));
+// Language: same choice as the home page and reader (sessionStorage gtn_lang); a new visit opens in English.
+// This page has Telugu and English; any other chosen language shows English.
+let LANG=sessionStorage.getItem('gtn_lang')||'en';
+const TE=LANG==='te';
+const S={
+ te:{brand:'గ్లోబ్ తెలుగు న్యూస్',dash:'క్రికెట్ డాష్‌బోర్డ్',all:'అన్ని వార్తలు',h1a:'క్రికెట్',h1b:'లైవ్',h1c:'& తాజా వార్తలు',sub:'లైవ్ స్కోర్లు, అంతర్జాతీయ, ఐపీఎల్, టెస్ట్, టీ20 వార్తలు ఒకేచోట.',loading:'వార్తలు లోడ్ అవుతున్నాయి…',live_h:'లైవ్ స్కోర్లు',live_data:'లైవ్ స్కోర్ డేటా:',ipl_h:'ఐపీఎల్',ipl_p:'ఐపీఎల్ సీజన్ మొదలైనప్పుడు లైవ్ మ్యాచ్‌లు పైన ఉన్న లైవ్ స్కోర్ బాక్స్‌లో కనిపిస్తాయి. ఈలోగా వేలం, జట్లు, ఆటగాళ్ల వార్తలు ఇక్కడ చదవండి.',ipl_btn:'ఐపీఎల్ వార్తలు చూడండి ›',india_h:'టీమిండియా షెడ్యూల్',data:'డేటా:',foot:'© గ్లోబ్ తెలుగు న్యూస్ · వార్తలు మా మాటల్లో, ప్రతి వార్తకు మూలం లింక్ ఉంది',home:'హోమ్',
+  title:'క్రికెట్ - లైవ్ స్కోర్, తాజా వార్తలు | Globe Telugu News',home_aria:'గ్లోబ్ తెలుగు న్యూస్ హోమ్',tabs_aria:'క్రికెట్ విభాగాలు',latest:'తాజా క్రికెట్ వార్తలు',news_of:'{x} వార్తలు',count:'{n} వార్తలు',src:'మూలం:',full:'పూర్తి వార్త ›',wa:'WhatsApp షేర్',wa_tag:'- గ్లోబ్ తెలుగు న్యూస్ క్రికెట్',none:'ఈ విభాగంలో గత 48 గంటల్లో వార్తలు లేవు.',see_all:'అన్ని వార్తలు చూడండి',upd:'వార్తలు ప్రతి గంటకు అప్‌డేట్ · చివరి అప్‌డేట్: ',now:'ఇప్పుడే',min:'{n} నిమిషాల క్రితం',hr:'{n} గంటల క్రితం',day:'{n} రోజుల క్రితం',switch_to:'English',
+  t_all:'అన్నీ',t_intl:'అంతర్జాతీయ',t_ipl:'ఐపీఎల్',t_test:'టెస్ట్',t_t20:'టీ20',t_odi:'వన్డే',t_women:'మహిళల క్రికెట్',t_live:'లైవ్ స్కోర్',t_domestic:'దేశవాళీ/లీగ్'},
+ en:{brand:'Globe Telugu News',dash:'Cricket dashboard',all:'All news',h1a:'Cricket',h1b:'live',h1c:'& latest news',sub:'Live scores and International, IPL, Test and T20 news in one place.',loading:'Loading news…',live_h:'Live scores',live_data:'Live score data:',ipl_h:'IPL',ipl_p:'When the IPL season starts, live matches appear in the live score box above. Until then, read auction, team and player news here.',ipl_btn:'See IPL news ›',india_h:'Team India schedule',data:'Data:',foot:'© Globe Telugu News · News in our own words, with a source link for every story',home:'Home',
+  title:'Cricket - Live scores and latest news | Globe Telugu News',home_aria:'Globe Telugu News home',tabs_aria:'Cricket sections',latest:'Latest cricket news',news_of:'{x} news',count:'{n} stories',src:'Source:',full:'Full story ›',wa:'Share on WhatsApp',wa_tag:'- Globe Telugu News Cricket',none:'No news in this section in the last 48 hours.',see_all:'See all news',upd:'News updated every hour · Last update: ',now:'just now',min:'{n} min ago',hr:'{n} h ago',day:'{n} days ago',switch_to:'తెలుగు',
+  t_all:'All',t_intl:'International',t_ipl:'IPL',t_test:'Test',t_t20:'T20',t_odi:'ODI',t_women:"Women's cricket",t_live:'Live score',t_domestic:'Domestic/League'}
+};
+const T=S[TE?'te':'en'];
+const t=(k,v)=>String(T[k]??'').replace(/\{(\w)\}/g,(_,x)=>v&&v[x]!=null?v[x]:'');
+const TABS=['all','intl','ipl','test','t20','odi','women','live'];
+const TK=new Set(TABS.concat('domestic'));
+const tn=k=>t('t_'+k)||k;
 let items=[],upd='',loaded=false;
-function ago(t){const m=Math.round((Date.now()-new Date(t))/6e4);if(!(m>=0))return'';if(m<60)return m<2?'ఇప్పుడే':m+' నిమిషాల క్రితం';const h=Math.round(m/60);return h<24?h+' గంటల క్రితం':Math.round(h/24)+' రోజుల క్రితం'}
+function ago(x){const m=Math.round((Date.now()-new Date(x))/6e4);if(!(m>=0))return'';if(m<60)return m<2?t('now'):t('min',{n:m});const h=Math.round(m/60);return h<24?t('hr',{n:h}):t('day',{n:Math.round(h/24)})}
 function safe(u){return /^https:\/\//.test(u||'')?u:''}
-function tab(){const k=(location.hash.slice(1)||'all');return TN[k]?k:'all'}
+function tab(){const k=(location.hash.slice(1)||'all');return TK.has(k)?k:'all'}
+// English: our English version; until the collector has written it, the source's own English headline.
+function text(a){return TE?a:a.en&&a.en.title&&a.en.summary?{...a,title:a.en.title,summary:a.en.summary}:a.orig_title?{...a,title:a.orig_title,summary:''}:null}
+function stat(){
+ document.documentElement.lang=TE?'te':'en';document.title=t('title');
+ document.querySelectorAll('[data-t]').forEach(e=>{const v=T[e.dataset.t];if(v!=null)e.textContent=v});
+ document.querySelector('.logo').setAttribute('aria-label',t('home_aria'));$('tabs').setAttribute('aria-label',t('tabs_aria'));
+ const b=$('lsw');b.textContent=t('switch_to');b.lang=TE?'en':'te';
+ b.onclick=()=>{sessionStorage.setItem('gtn_lang',TE?'en':'te');location.reload()};
+}
 function render(){
  const k=tab();
- $('tabs').innerHTML=TABS.map(([id,n])=>`<a href="#${id}" class="${id===k?'on':''}"${id===k?' aria-current="page"':''}>${id==='live'?'<span class="dot" aria-hidden="true"></span>':''}${esc(n)}</a>`).join('');
+ $('tabs').innerHTML=TABS.map(id=>`<a href="#${id}" class="${id===k?'on':''}"${id===k?' aria-current="page"':''}>${id==='live'?'<span class="dot" aria-hidden="true"></span>':''}${esc(tn(id))}</a>`).join('');
  $('iplbox').classList.toggle('hide',!(k==='all'||k==='ipl'||k==='live'||k==='t20'));
  $('india').classList.toggle('hide',k==='ipl'||k==='women');
  if(k==='live'){$('live').scrollIntoView({behavior:'smooth',block:'start'})}
- const list=(k==='all'||k==='live')?items:items.filter(a=>(a.fmt||[]).includes(k));
- $('ttl').textContent=k==='all'||k==='live'?'తాజా క్రికెట్ వార్తలు':TN[k]+' వార్తలు';
- $('cnt').textContent=list.length?list.length+' వార్తలు':'';
+ const list=((k==='all'||k==='live')?items:items.filter(a=>(a.fmt||[]).includes(k))).map(text).filter(Boolean);
+ $('ttl').textContent=k==='all'||k==='live'?t('latest'):t('news_of',{x:tn(k)});
+ $('cnt').textContent=list.length?t('count',{n:list.length}):'';
  if(!loaded)return;
  $('news').innerHTML=list.length?list.map(a=>{const lk=safe(a.link);return`<article class="n">
-  <div class="tg">${(a.fmt||[]).map(f=>`<span>${esc(TN[f]||f)}</span>`).join('')}</div>
-  <h3>${esc(a.title)}</h3><p>${esc(a.summary)}</p>
-  <div class="m"><span>మూలం: ${esc(a.src)}</span><span>${ago(a.time)}</span>${lk?`<a href="${esc(lk)}" target="_blank" rel="noopener">పూర్తి వార్త ›</a>`:''}
-  <a class="wa" href="https://wa.me/?text=${encodeURIComponent(a.title+'\n\n'+a.summary+'\n\n- గ్లోబ్ తెలుగు న్యూస్ క్రికెట్ https://globetelugunews.com/cricket.html')}" target="_blank" rel="noopener">WhatsApp షేర్</a></div></article>`}).join('')
-  :`<div class="empty">ఈ విభాగంలో గత 48 గంటల్లో వార్తలు లేవు. <a href="#all" style="color:var(--a)">అన్ని వార్తలు చూడండి</a></div>`;
+  <div class="tg">${(a.fmt||[]).map(f=>`<span>${esc(tn(f))}</span>`).join('')}</div>
+  <h3>${esc(a.title)}</h3>${a.summary?`<p>${esc(a.summary)}</p>`:''}
+  <div class="m"><span>${esc(t('src'))} ${esc(a.src)}</span><span>${ago(a.time)}</span>${lk?`<a href="${esc(lk)}" target="_blank" rel="noopener">${esc(t('full'))}</a>`:''}
+  <a class="wa" href="https://wa.me/?text=${encodeURIComponent(a.title+'\n\n'+(a.summary?a.summary+'\n\n':'')+t('wa_tag')+' https://globetelugunews.com/cricket.html')}" target="_blank" rel="noopener">${esc(t('wa'))}</a></div></article>`}).join('')
+  :`<div class="empty">${esc(t('none'))} <a href="#all" style="color:var(--a)">${esc(t('see_all'))}</a></div>`;
 }
 addEventListener('hashchange',render);
-fetch('cricket.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{loaded=true;items=d.items||[];upd=d.updated;if(upd)$('upd').textContent='వార్తలు ప్రతి గంటకు అప్‌డేట్ · చివరి అప్‌డేట్: '+ago(upd);render()}).catch(()=>{loaded=true;render()});
+stat();
+fetch('cricket.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{loaded=true;items=d.items||[];upd=d.updated;if(upd)$('upd').textContent=t('upd')+ago(upd);render()}).catch(()=>{loaded=true;render()});
 render();
 </script>
 </body>
