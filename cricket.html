@@ -97,10 +97,10 @@ footer a{color:var(--a)}
     <div class="frame"><iframe src="https://sportscore.com/embed/tracker/cricket/live/?theme=light" height="420" loading="lazy" title="క్రికెట్ లైవ్ స్కోర్లు"></iframe></div>
     <p class="credit">లైవ్ స్కోర్ డేటా: <a href="https://sportscore.com/" rel="dofollow" target="_blank">Powered by SportScore</a></p>
    </div>
-   <div class="box" id="ipl">
-    <h2>ఐపీఎల్ మ్యాచ్‌లు</h2>
-    <div class="frame"><div data-sportscore="match" data-sport="cricket" data-competition="indian-premier-league"></div></div>
-    <p class="credit">ఐపీఎల్ సీజన్ లేనప్పుడు ఇక్కడ చివరి/తదుపరి మ్యాచ్ కనిపిస్తుంది. డేటా: <a href="https://sportscore.com/" rel="dofollow" target="_blank">Powered by SportScore</a></p>
+   <div class="box" id="iplbox">
+    <h2>ఐపీఎల్</h2>
+    <p style="margin:0 0 12px;font-size:15px">ఐపీఎల్ సీజన్ మొదలైనప్పుడు లైవ్ మ్యాచ్‌లు పైన ఉన్న లైవ్ స్కోర్ బాక్స్‌లో కనిపిస్తాయి. ఈలోగా వేలం, జట్లు, ఆటగాళ్ల వార్తలు ఇక్కడ చదవండి.</p>
+    <a class="btn" href="#ipl">ఐపీఎల్ వార్తలు చూడండి ›</a>
    </div>
    <div class="box" id="india">
     <h2>టీమిండియా షెడ్యూల్</h2>
@@ -124,7 +124,7 @@ function tab(){const k=(location.hash.slice(1)||'all');return TN[k]?k:'all'}
 function render(){
  const k=tab();
  $('tabs').innerHTML=TABS.map(([id,n])=>`<a href="#${id}" class="${id===k?'on':''}"${id===k?' aria-current="page"':''}>${id==='live'?'<span class="dot" aria-hidden="true"></span>':''}${esc(n)}</a>`).join('');
- $('ipl').classList.toggle('hide',!(k==='all'||k==='ipl'||k==='live'||k==='t20'));
+ $('iplbox').classList.toggle('hide',!(k==='all'||k==='ipl'||k==='live'||k==='t20'));
  $('india').classList.toggle('hide',k==='ipl'||k==='women');
  if(k==='live'){$('live').scrollIntoView({behavior:'smooth',block:'start'})}
  const list=(k==='all'||k==='live')?items:items.filter(a=>(a.fmt||[]).includes(k));
@@ -142,6 +142,5 @@ addEventListener('hashchange',render);
 fetch('cricket.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{loaded=true;items=d.items||[];upd=d.updated;if(upd)$('upd').textContent='వార్తలు ప్రతి గంటకు అప్‌డేట్ · చివరి అప్‌డేట్: '+ago(upd);render()}).catch(()=>{loaded=true;render()});
 render();
 </script>
-<script src="https://sportscore.com/embed.js" async></script>
 </body>
 </html>
