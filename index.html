@@ -171,7 +171,7 @@ const ok=u=>/^(data:image\/(png|jpe?g|webp|gif);base64,|https:\/\/|img\/)/i.test
 $('yr').textContent=new Date().getFullYear();
 
 // Language: Telugu is the original; other languages are translated by tools/translate.py into i18n/.
-let LANGS=[{code:'te',name:'తెలుగు'}],UI={},NEWS=null,lang=sessionStorage.getItem('gtn_lang')||'te';
+let LANGS=[{code:'te',name:'తెలుగు'}],UI={},NEWS=null,lang=sessionStorage.getItem('gtn_lang')||'en';
 const TE={};document.querySelectorAll('[data-t]').forEach(e=>{TE[e.dataset.t]=TE[e.dataset.t]||e.textContent});
 const t=k=>(UI[lang]&&UI[lang][k])||(UI.te&&UI.te[k])||TE[k]||'';
 const IST=5.5*36e5,cur=Math.floor(new Date(Date.now()+IST).getUTCHours()/3);
