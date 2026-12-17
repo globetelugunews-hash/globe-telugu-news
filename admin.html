@@ -160,7 +160,8 @@ $('ldd').onclick=loadDrafts;
 $('dfile').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;f.text().then(t=>{const d=JSON.parse(t);const add=(Array.isArray(d)?d:d.items||[]).filter(x=>x&&x.title);drafts.push(...add);persist();toast(add.length+' డ్రాఫ్ట్‌లు లోడ్ అయ్యాయి')}).catch(()=>toast('ఫైల్ చదవలేకపోయాం'))});
 
 const start=()=>{fill(null);draw();loadDrafts()};
-if(D)start();else fetch('news.json?t='+Date.now()).then(r=>r.json()).then(d=>{D={updated:d.updated||slotNow(),items:d.items||[]};store.set('doc',D);start()}).catch(()=>{D={updated:slotNow(),items:[]};start()});
+// use the live news.json unless this browser holds a newer unpublished edition
+fetch('news.json?t='+Date.now()).then(r=>r.json()).then(d=>{if(!D||new Date(d.updated)>=new Date(D.updated)){D={updated:d.updated||slotNow(),items:d.items||[]};store.set('doc',D)}start()}).catch(()=>{D=D||{updated:slotNow(),items:[]};start()});
 }
 </script>
 </body>
