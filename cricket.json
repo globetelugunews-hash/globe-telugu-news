@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:50:58+00:00",
+ "updated": "2026-12-17T20:53:00+00:00",
  "items": [
   {
    "id": "c17975340669570",
@@ -622,6 +622,75 @@
    "link": "https://www.thehindu.com/sport/cricket/ipl-2027-mini-auction-updates-in-goa-on-december-16-2026/article71821373.ece",
    "time": "2026-12-17T02:25:55+00:00",
    "orig_title": "IPL 2027 mini-auction: Ben Stokes goes to KKR, Shai Hope to SRH; Nathan Smith to CSK"
+  },
+  {
+   "id": "c17975407847150",
+   "title": "డేవిడ్ వార్నర్, కామెరాన్ బాన్క్రాఫ్ట్ అర్ధశతకాలు, అడిలైడ్ స్ట్రైకర్స్ విజయం",
+   "summary": "డేవిడ్ వార్నర్ మరియు కామెరాన్ బాన్క్రాఫ్ట్ అర్ధశతకాలు సాధించినప్పటికీ, రౌఫ్ అడిలైడ్ స్ట్రైకర్స్ విజయాన్ని ఖాయం చేశాడు. కాన్బెర్రాలో జరిగిన మ్యాచ్‌లో మాట్ షార్ట్ అత్యధికంగా എഴുபತ್ತెనిమిది పరుగులు చేశాడు.",
+   "fmt": [
+    "t20",
+    "domestic"
+   ],
+   "en": {
+    "title": "Warner and Bancroft hit fifties as Rauf seals Adelaide Strikers win",
+    "summary": "David Warner and Cameron Bancroft scored fifties, but Rauf secured victory for Adelaide Strikers. Matt Short was the top scorer in Canberra."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567380.html?ex_cid=OTC-RSS",
+   "time": "2026-12-17T00:44:23+00:00",
+   "orig_title": "Warner, Bancroft club fifties but Rauf seals Adelaide Strikers victory"
+  },
+  {
+   "id": "c17975407914351",
+   "title": "న్యూజిలాండ్ బ్యాటింగ్ ఎంచుకుంది, నలుగురు పేసర్లతో బరిలోకి",
+   "summary": "న్యూజిలాండ్ జట్టు తొలుత బ్యాటింగ్ చేయాలని నిర్ణయించుకుంది. ఆస్ట్రేలియా జట్టులో మిచెల్ నెసర్, స్వెప్సన్ తుది జట్టులోకి వచ్చారు.",
+   "fmt": [
+    "intl",
+    "test"
+   ],
+   "en": {
+    "title": "New Zealand opts to bat first with four fast bowlers",
+    "summary": "New Zealand chose to bat first. Michael Neser and Swepson returned to the Australian team for the match."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567383.html?ex_cid=OTC-RSS",
+   "time": "2026-12-17T00:20:44+00:00",
+   "orig_title": "New Zealand bat first, play four quicks; Swepson, Neser in for Australia"
+  },
+  {
+   "id": "c17975407992212",
+   "title": "ఐపీఎల్‌లో అత్యధిక ధర పలికిన ఇంగ్లాండ్ ఆటగాడిగా సన్నీ బేకర్",
+   "summary": "వర్క్‌లోడ్ భయంతో ఐపీఎల్ వేలానికి రావడానికి మొగ్గు చూపని ఫాస్ట్ బౌలర్ సన్నీ బేకర్, చివరకు రూ. 24 కోట్ల భారీ ధరకు అమ్ముడయ్యారు.",
+   "fmt": [
+    "ipl",
+    "t20",
+    "domestic"
+   ],
+   "en": {
+    "title": "Sonny Baker becomes the highest-paid Englishman in IPL history",
+    "summary": "Fast bowler Sonny Baker was initially hesitant to join the auction due to workload worries, but ultimately secured a massive deal worth 24 crore rupees."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567339.html?ex_cid=OTC-RSS",
+   "time": "2026-12-16T18:36:12+00:00",
+   "orig_title": "How Sonny Baker became the IPL's highest-paid Englishman"
+  },
+  {
+   "id": "c17975408084083",
+   "title": "రోహిత్ భారీ శతకంతో భారత్ విజయం, వెల్లాలగే పోరాటం వ్యర్థం",
+   "summary": "రోహిత్ శర్మ 179 పరుగులతో రాణించడంతో, వెల్లాలగే 94 పరుగులు చేసినప్పటికీ భారత్ విజయం సాధించింది. భారత్ మొత్తం 397 పరుగులు చేసింది.",
+   "fmt": [
+    "odi",
+    "intl"
+   ],
+   "en": {
+    "title": "Rohit century leads India to victory despite Wellalage fight",
+    "summary": "Rohit scored 179 runs to help India secure a win, while Wellalage's 94 runs fell short. India posted a total of 397 runs."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567361.html?ex_cid=OTC-RSS",
+   "time": "2026-12-16T18:15:23+00:00",
+   "orig_title": "Rohit 179 makes it 1-1 after India survive Wellalage scare"
   }
  ]
 }
