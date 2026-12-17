@@ -1,7 +1,12 @@
 {
- "_help": "Add the RSS feeds you are allowed to use. cat = ap, ts, national, world, sports, cinema, business, tech. Set images_allowed to true only for a source whose photos you have permission or a licence to use.",
+ "_help": "Add the RSS feeds you want to follow. cat = ap, ts, national, world, sports, cinema, business, tech. Stories are rewritten in our own words with a link back to the source. Set images_allowed to true only for a source whose photos you have permission or a licence to use.",
  "sources": [
-  {"name": "Google News (Telugu)", "url": "https://news.google.com/rss?hl=te&gl=IN&ceid=IN:te", "cat": "national", "images_allowed": false},
+  {"name": "BBC తెలుగు", "url": "https://feeds.bbci.co.uk/telugu/rss.xml", "cat": "national", "images_allowed": false},
+  {"name": "The Hindu (Andhra Pradesh)", "url": "https://www.thehindu.com/news/national/andhra-pradesh/feeder/default.rss", "cat": "ap", "images_allowed": false},
+  {"name": "The Hindu (Telangana)", "url": "https://www.thehindu.com/news/national/telangana/feeder/default.rss", "cat": "ts", "images_allowed": false},
+  {"name": "The Hindu (National)", "url": "https://www.thehindu.com/news/national/feeder/default.rss", "cat": "national", "images_allowed": false},
+  {"name": "The Hindu (Sport)", "url": "https://www.thehindu.com/sport/feeder/default.rss", "cat": "sports", "images_allowed": false},
+  {"name": "The Hindu (Business)", "url": "https://www.thehindu.com/business/feeder/default.rss", "cat": "business", "images_allowed": false},
   {"name": "PIB (Govt. of India)", "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3", "cat": "national", "images_allowed": false}
  ]
 }

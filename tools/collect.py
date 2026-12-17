@@ -16,7 +16,7 @@ SITE = os.path.dirname(HERE)
 CATS = ["ap", "ts", "national", "world", "sports", "cinema", "business", "tech"]
 DISTS = ["hyd", "wgl", "krn", "kmm", "vsp", "vja", "gnt", "nlr", "tpt", "knl"]
 MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-latest")
-UA = "GlobeTeluguNewsCollector/1.0"
+UA = "Mozilla/5.0 (compatible; GlobeTeluguNewsCollector/1.0)"
 
 def get(url, data=None, headers=None):
     req = urllib.request.Request(url, data=data, headers={"User-Agent": UA, **(headers or {})})
@@ -39,8 +39,30 @@ def parse_date(s):
         except Exception:
             return None
 
+def lenient_parse(raw):
+    """Fallback for feeds with broken XML: pull items out with regexes."""
+    t = raw.decode("utf-8", "replace")
+    t = re.sub(r"&(?!#?\w+;)", "&amp;", t)
+    t = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", t)
+    try:
+        return ET.fromstring(t.encode("utf-8"))
+    except ET.ParseError:
+        root = ET.Element("rss")
+        for blk in re.findall(r"<item\b.*?</item>", t, re.S):
+            it = ET.SubElement(root, "item")
+            for tag in ("title", "link", "description", "pubDate"):
+                m = re.search(rf"<{tag}[^>]*>(.*?)</{tag}>", blk, re.S)
+                v = m.group(1) if m else ""
+                v = re.sub(r"^<!\[CDATA\[|\]\]>$", "", v.strip())
+                ET.SubElement(it, tag).text = v
+        return root
+
 def read_feed(src):
-    root = ET.fromstring(get(src["url"]))
+    raw = get(src["url"])
+    try:
+        root = ET.fromstring(raw)
+    except ET.ParseError:
+        root = lenient_parse(raw)
     out = []
     for it in root.iter("item"):  # RSS 2.0
         img = ""
