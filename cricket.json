@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-17T17:01:37+00:00",
+ "updated": "2026-12-17T17:50:55+00:00",
  "items": [
+  {
+   "id": "c17975298577560",
+   "title": "పాకిస్థాన్ వన్డే పర్యటనకు ఐర్లాండ్ జట్టు ప్రకటన, బాల్‌బైర్నీకి దక్కని చోటు",
+   "summary": "పాకిస్థాన్ పర్యటన కోసం ప్రకటించిన ఐర్లాండ్ వన్డే జట్టు నుంచి బాల్‌బైర్నీకి చోటు దక్కలేదు. ఐర్లాండ్ వోల్వ్స్ తరఫున రాణించిన టిమ్ టెక్టర్, స్టీఫెన్ డోహెనీలను సెలెక్టర్లు ఎంపిక చేశారు.",
+   "fmt": [
+    "intl",
+    "odi"
+   ],
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567491.html?ex_cid=OTC-RSS",
+   "time": "2026-12-17T17:24:45+00:00",
+   "orig_title": "Balbirnie left out of Ireland's ODI squad for Pakistan tour"
+  },
+  {
+   "id": "c17975298649231",
+   "title": "సర్రీ చీఫ్ ఎగ్జిక్యూటివ్ పదవి నుంచి స్టీవ్ ఎల్వర్తీ తప్పుకోనున్నారు",
+   "summary": "సర్రీ సీఈఓ పదవికి స్టీవ్ ఎల్వర్తీ రాజీనామా చేయనున్నారు. ఐదేళ్ల సర్వీస్ పూర్తయిన తర్వాత ఆయన తన కెరీర్ లో భాగంగా కొంత విరామం తీసుకోనున్నారు.",
+   "fmt": [
+    "domestic"
+   ],
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567490.html?ex_cid=OTC-RSS",
+   "time": "2026-12-17T17:18:15+00:00",
+   "orig_title": "Steve Elworthy to step down as Surrey chief executive"
+  },
   {
    "id": "c17975269231940",
    "title": "ససెక్స్ జట్టు టీవ్‌రైండ్ బ్లాస్ట్ కెప్టెన్‌గా డాని బ్రిగ్స్ నియామకం",
@@ -39,6 +64,19 @@
    "link": "https://www.cricinfo.com/ci/content/story/1567457.html",
    "time": "2026-12-17T16:16:37+00:00",
    "orig_title": "Anrich Nortje busts a gut to turn opening day South Africa's way"
+  },
+  {
+   "id": "c17975298716902",
+   "title": "మార్ష్, లివింగ్‌స్టోన్ రికార్డ్ ఒప్పందాలతో పీఎస్‌ఎఎల్ ఆర్థిక స్థిరత్వంపై ధీమా",
+   "summary": "భారీ మొత్తంలో ఆటగాళ్లను ఒప్పందం చేసుకోవడం వల్ల ఆదాయం పెరిగినట్లు పీఎస్‌ఎఎల్ సీఈవో తెలిపారు. ఈ పరిణామాల నేపథ్యంలో టోర్నమెంట్ ఆర్థిక స్థిరత్వంపై నిర్వాహకులు ధీమా వ్యక్తం చేస్తున్నారు.",
+   "fmt": [
+    "t20",
+    "domestic"
+   ],
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567480.html?ex_cid=OTC-RSS",
+   "time": "2026-12-17T14:51:49+00:00",
+   "orig_title": "PSL confident of financial sustainability after record deals for Marsh, Livingstone"
   },
   {
    "id": "c17975251244411",
@@ -135,6 +173,43 @@
    "orig_title": "All-round Labuschagne stars for Heat as wounded Hurricanes go down"
   },
   {
+   "id": "c17975299248043",
+   "title": "తన సామర్థ్యాలపైనే నమ్మకం ఉంచడం చాలా ముఖ్యం: జగదీశన్",
+   "summary": "ప్రస్తుత క్షణంపై దృష్టిసారించి, మైదానంలో జోన్ లో ఉండటమే ముఖ్యమని తమిళనాడు వికెట్ కీపర్ బ్యాటర్ జగదీశన్ అభిప్రాయపడ్డారు. తన సామర్థ్యాలకు తగినట్లుగా ఆడటమే కీలకమని ఆయన తెలిపారు.",
+   "fmt": [
+    "domestic"
+   ],
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/important-to-stick-to-what-im-capable-of-jagadeesan/article71827115.ece",
+   "time": "2026-12-17T12:43:01+00:00",
+   "orig_title": "Important to stick to what I’m capable of: Jagadeesan"
+  },
+  {
+   "id": "c17975299339214",
+   "title": "శ్రీలంకపై రెండో వన్డే విజయంలో చెలరేగిన రోహిత్ శర్మ, సిరాజ్",
+   "summary": "శ్రీలంకతో జరిగిన రెండో వన్డే మ్యాచ్‌లో భారత జట్టు విజయం సాధించింది. రోహిత్ శర్మ అద్భుత బ్యాటింగ్ ప్రదర్శన, సిరాజ్ కీలక ప్రదర్శనతో భారత్ విజయం సాధించడంలో కీలకపాత్ర పోషించారు.",
+   "fmt": [
+    "odi",
+    "intl"
+   ],
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/rohits-batting-masterclass-and-sirajs-big-heart-lights-up-indias-win-in-the-second-odi-against-sri-lanka/article71826474.ece",
+   "time": "2026-12-17T11:54:28+00:00",
+   "orig_title": "Rohit’s batting masterclass and Siraj’s big heart lights up India’s win in the second ODI against Sri Lanka"
+  },
+  {
+   "id": "c17975299413575",
+   "title": "గ్లౌసెస్టర్‌షైర్ హెడ్ కోచ్ పదవి నుంచి మార్క్ అల్లేన్ నిష్క్రమణ",
+   "summary": "గ్లౌసెస్టర్‌షైర్ క్రికెట్ జట్టు హెడ్ కోచ్ బాధ్యతల నుంచి మార్క్ అల్లేన్ తప్పుకున్నారు. గతంలో కెప్టెన్‌గా వ్యవహరించిన ఆయన, ఈ ఏడాది క్లబ్‌కు ఛాంపియన్‌షిప్‌లో ఆఖరి స్థానం దక్కడంతో ఈ నిర్ణయం తీసుకున్నారు.",
+   "fmt": [
+    "domestic"
+   ],
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567453.html?ex_cid=OTC-RSS",
+   "time": "2026-12-17T10:20:55+00:00",
+   "orig_title": "Mark Alleyne departs as Gloucestershire head coach"
+  },
+  {
    "id": "c17975251520073",
    "title": "గ్లౌస్టర్‌షైర్ హెడ్ కోచ్ పదవి నుంచి మార్క్ అలెయిన్ నిష్క్రమణ",
    "summary": "ఇంగ్లాండ్ కౌంటీ జట్టు గ్లౌస్టర్‌షైర్ హెడ్ కోచ్ మార్క్ అలెయిన్ పదవి నుంచి తప్పుకున్నారు. 2024లో టీ20 బ్లాస్ట్ టైటిల్ అందించినా, ఈ ఏడాది కౌంటీ ఛాంపియన్‌షిప్‌లో జట్టు చివరి స్థానంలో నిలిచింది.",
@@ -145,6 +220,33 @@
    "link": "https://www.cricinfo.com/ci/content/story/1567453.html",
    "time": "2026-12-17T10:20:55+00:00",
    "orig_title": "Mark Alleyne departs as Gloucestershire head coach"
+  },
+  {
+   "id": "c17975299539596",
+   "title": "ఆస్ట్రేలియాతో రెండో టెస్టు: న్యూజిలాండ్ తొలి రోజు ఆట ముగిసేసరికి 240/4",
+   "summary": "ఆస్ట్రేలియాతో జరుగుతున్న రెండో టెస్టులో టాస్ గెలిచి బ్యాటింగ్‌కు దిగిన న్యూజిలాండ్ మొదటి రోజు ఆట ముగిసే సమయానికి నాలుగు వికెట్ల నష్టానికి 240 పరుగులు చేసింది. డేరియల్ మిచెల్, టామ్ బ్లండెల్ క్రీజులో ఉన్నారు.",
+   "fmt": [
+    "intl",
+    "test"
+   ],
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/australia-vs-new-zealand-second-test-in-adelaide-day-1/article71826602.ece",
+   "time": "2026-12-17T10:00:52+00:00",
+   "orig_title": "AUS vs NZ second Test: New Zealand off to a confident start; Starc’s strikes bring Australia back"
+  },
+  {
+   "id": "c17975299612177",
+   "title": "ఇరవై ఒక్క ఏళ్ల తర్వాత ఐర్లాండ్‌లో భారత మహిళల జట్టు పర్యటన",
+   "summary": "భారత మహిళల క్రికెట్ జట్టు ఇరవై ఒక సంవత్సరాల కాలం తర్వాత తొలిసారిగా ఐర్లాండ్‌లో పర్యటించనుంది. రెండు వేల ఇరవై ఏడవ సంవత్సరంలో ఈ చారిత్రాత్మక సిరీస్ జరగనుందని నిర్ధారణ అయింది.",
+   "fmt": [
+    "intl",
+    "women",
+    "t20"
+   ],
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/ireland-to-host-india-women-for-first-time-in-21-years-in-landmark-2027-series/article71826478.ece",
+   "time": "2026-12-17T09:15:01+00:00",
+   "orig_title": "Ireland to host India women for first time in 21 years in landmark 2027 series"
   },
   {
    "id": "c17975251708804",
