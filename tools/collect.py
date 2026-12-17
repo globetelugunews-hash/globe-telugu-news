@@ -7,7 +7,7 @@ in admin.html. Nothing is published without an editor.
 
 Run:  GEMINI_API_KEY=... python3 collect.py  [--hours 6] [--max 40]
 """
-import argparse, email.utils, html, json, os, re, sys, time, urllib.request
+import argparse, email.utils, html, json, os, re, sys, time, urllib.error, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
@@ -15,12 +15,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(HERE)
 CATS = ["ap", "ts", "national", "world", "sports", "cinema", "business", "tech"]
 DISTS = ["hyd", "wgl", "krn", "kmm", "vsp", "vja", "gnt", "nlr", "tpt", "knl"]
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-latest")
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-lite-latest")
 UA = "Mozilla/5.0 (compatible; GlobeTeluguNewsCollector/1.0)"
 
 def get(url, data=None, headers=None):
     req = urllib.request.Request(url, data=data, headers={"User-Agent": UA, **(headers or {})})
-    with urllib.request.urlopen(req, timeout=40) as r:
+    with urllib.request.urlopen(req, timeout=90) as r:
         return r.read()
 
 def text(el, tag):
@@ -95,7 +95,17 @@ def rewrite(item, src, key):
     body = {"contents": [{"parts": [{"text": PROMPT % (CATS, DISTS, src["name"], item["title"], item["desc"] or "(none)")}]}],
             "generationConfig": {"responseMimeType": "application/json", "temperature": 0.4}}
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
-    r = json.loads(get(url, json.dumps(body).encode(), {"Content-Type": "application/json", "x-goog-api-key": key}))
+    for attempt in range(4):  # free tier: back off on rate limits and overload
+        try:
+            r = json.loads(get(url, json.dumps(body).encode(), {"Content-Type": "application/json", "x-goog-api-key": key}))
+            break
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 503) or attempt == 3:
+                raise
+            time.sleep(15 * (attempt + 1))
+        except TimeoutError:
+            if attempt == 3:
+                raise
     out = json.loads(r["candidates"][0]["content"]["parts"][0]["text"])
     words = out.get("summary", "").split()
     if len(words) > 60:
@@ -109,7 +119,9 @@ def rewrite(item, src, key):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--hours", type=float, default=6)
-    ap.add_argument("--max", type=int, default=40)
+    ap.add_argument("--max", type=int, default=24)
+    ap.add_argument("--per-source", type=int, default=4)
+    ap.add_argument("--gap", type=float, default=6, help="seconds between Gemini calls (free tier is ~10 a minute)")
     ap.add_argument("--sources", default=os.path.join(HERE, "sources.json"))
     ap.add_argument("--out", default=os.path.join(SITE, "drafts.json"))
     a = ap.parse_args()
@@ -129,33 +141,40 @@ def main():
         seen |= {d.get("link") for d in json.load(open(os.path.join(SITE, "news.json"), encoding="utf-8"))["items"]}
     except Exception:
         pass
-    new = []
+    queues = []
     for src in sources:
         try:
             items = read_feed(src)
         except Exception as e:
             print(f"! {src['name']}: {e}", file=sys.stderr)
             continue
-        for it in items:
-            if len(new) >= a.max:
-                break
-            if not it["title"] or not it["link"].startswith("https://") or it["link"] in seen:
-                continue
-            if it["date"] and it["date"] < since:
-                continue
-            try:
-                w = rewrite(it, src, key)
-            except Exception as e:
-                print(f"! rewrite failed for {it['link']}: {e}", file=sys.stderr)
-                continue
-            seen.add(it["link"])
-            new.append({"id": "d" + str(int(time.time() * 1000)) + str(len(new)), "title": w["title"], "summary": w["summary"],
-                        "cat": w["cat"], "dist": w["dist"], "src": src["name"], "link": it["link"],
-                        "img": it["img"] if src.get("images_allowed") else "", "credit": src["name"] if src.get("images_allowed") and it["img"] else "",
-                        "top": False, "time": (it["date"] or datetime.now(timezone.utc)).isoformat(),
-                        "orig_title": it["title"]})
-            print(f"+ {src['name']}: {w['title']}")
-            time.sleep(1)
+        fresh = [it for it in items if it["title"] and it["link"].startswith("https://") and it["link"] not in seen
+                 and not (it["date"] and it["date"] < since)]
+        queues.append((src, fresh[:a.per_source]))
+    # take one story from each source in turn, so every source gets a share
+    order = [(src, it) for i in range(a.per_source) for src, q in queues if i < len(q)]
+    new, fails = [], 0
+    for src, it in order:
+        if len(new) >= a.max or fails >= 5:
+            break
+        if it["link"] in seen:
+            continue
+        try:
+            w = rewrite(it, src, key)
+            fails = 0
+        except Exception as e:
+            fails += 1
+            print(f"! rewrite failed for {it['link']}: {e}", file=sys.stderr)
+            time.sleep(a.gap)
+            continue
+        seen.add(it["link"])
+        new.append({"id": "d" + str(int(time.time() * 1000)) + str(len(new)), "title": w["title"], "summary": w["summary"],
+                    "cat": w["cat"], "dist": w["dist"], "src": src["name"], "link": it["link"],
+                    "img": it["img"] if src.get("images_allowed") else "", "credit": src["name"] if src.get("images_allowed") and it["img"] else "",
+                    "top": False, "time": (it["date"] or datetime.now(timezone.utc)).isoformat(),
+                    "orig_title": it["title"]})
+        print(f"+ {src['name']}: {w['title']}")
+        time.sleep(a.gap)
     json.dump(old + new, open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"{len(new)} new drafts -> {a.out}")
 
