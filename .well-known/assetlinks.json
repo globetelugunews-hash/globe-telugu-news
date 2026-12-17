@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.globetelugunews.app",
+    "sha256_cert_fingerprints": [
+      "46:81:8D:FE:34:09:CA:6A:4F:37:74:8E:A4:35:4A:76:72:27:FD:E3:D3:50:82:B9:18:A6:1B:59:0F:6D:FA:C5"
+    ]
+  }
+}]
