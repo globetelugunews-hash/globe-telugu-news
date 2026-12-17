@@ -195,8 +195,11 @@ const step=d=>{const f=$('feed');f.scrollBy({top:d*f.clientHeight,behavior:match
 $('up').onclick=()=>step(-1);$('dn').onclick=()=>step(1);
 addEventListener('keydown',e=>{if(e.target.matches('input,select,textarea'))return;if(e.key==='ArrowDown'){e.preventDefault();step(1)}if(e.key==='ArrowUp'){e.preventDefault();step(-1)}});
 
-const load=()=>fetch('news.json?t='+Date.now()).then(r=>r.json()).then(d=>{
- N=(d.items||[]).filter(a=>a&&a.id&&a.title).map(a=>({...a,id:String(a.id)}));upd=new Date(d.updated||Date.now());
+// Language chosen on the home page: overlay translated title/summary (i18n/news-<code>.json), Telugu if missing.
+const LANG=localStorage.getItem('gtn_lang')||'te';
+const tr=()=>LANG==='te'?Promise.resolve({}):fetch('i18n/news-'+encodeURIComponent(LANG)+'.json?t='+Date.now()).then(r=>r.json()).then(j=>Object.fromEntries((j.items||[]).map(x=>[String(x.id),x]))).catch(()=>({}));
+const load=()=>Promise.all([fetch('news.json?t='+Date.now()).then(r=>r.json()),tr()]).then(([d,T])=>{
+ N=(d.items||[]).filter(a=>a&&a.id&&a.title).map(a=>{const x=T[String(a.id)];return {...a,id:String(a.id),...(x?{title:x.title,summary:x.summary}:{})}});upd=new Date(d.updated||Date.now());
  $('trend').innerHTML=N.filter(a=>a.top).slice(0,5).map((a,i)=>`<a href="#a-${esc(a.id)}"><i>${i+1}</i><span>${esc(a.title)}</span></a>`).join('');
  edBar();route();
 }).catch(()=>{$('ed').textContent='వార్తలు లోడ్ కాలేదు. కొద్దిసేపటి తర్వాత ప్రయత్నించండి.'});

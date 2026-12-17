@@ -9,6 +9,8 @@ Telugu short-news website: every story in 60 words, a new edition every 3 hours.
 | `admin.html` | Editor: write stories, review collected drafts, export `news.json` |
 | `cricket.html` | Cricket dashboard: live scores (SportScore widgets, keep the "Powered by SportScore" link), Telugu cricket news with tabs (international, IPL, Test, T20, ODI, women) |
 | `cricket.json` | Cricket news shown on cricket.html, written hourly by `tools/cricket.py` from `tools/cricket_sources.json` |
+| `i18n/` | Languages: `languages.json` (menu order: Telugu, English, then 21 Indian languages), `ui-te.json` (home page text, Telugu original), `ui.json` (all languages, made by `tools/translate.py ui`), `news-<code>.json` (translated stories) |
+| `tools/translate.py` | Gemini translation of news (`news`, run by `.github/workflows/translate.yml` when news.json changes and hourly at :45) and of home page text (`ui`, run by hand) |
 | `news.json` | The live edition the site shows |
 | `drafts.json` | Stories collected automatically, waiting for an editor |
 | `tools/collect.py` | Reads RSS feeds in `tools/sources.json`, writes Telugu drafts with Gemini |
