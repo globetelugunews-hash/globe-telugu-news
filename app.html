@@ -126,7 +126,7 @@ header{height:var(--hh);background:var(--bg);display:flex;align-items:center;gap
 {
 // Language: chosen on the home page for this visit (sessionStorage); Telugu is the default and the original.
 // UI strings: i18n/app.json {lang: {telugu text: translation}}; stories: i18n/news-<lang>.json.
-const LANG=sessionStorage.getItem('gtn_lang')||'te';
+const LANG=sessionStorage.getItem('gtn_lang')||'en';
 let TR={};
 const T=(k,v)=>{let s=TR[k]||k;for(const x in v||{})s=s.split('{'+x+'}').join(v[x]);return s};
 const CATS=[['ap','ఆంధ్రప్రదేశ్','#d7141a'],['ts','తెలంగాణ','#e8590c'],['national','జాతీయం','#c2255c'],['world','అంతర్జాతీయం','#b8860b'],
