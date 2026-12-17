@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:01:04+00:00",
+ "updated": "2026-12-17T19:50:58+00:00",
  "items": [
   {
    "id": "c17975340669570",
@@ -480,6 +480,148 @@
    "link": "https://www.thehindu.com/sport/cricket/ipl-auction-2027-list-of-sold-unsold-players-indian-premier-league/article71821815.ece",
    "time": "2026-12-17T07:39:39+00:00",
    "orig_title": "IPL 2027 auction: List of sold, unsold players"
+  },
+  {
+   "id": "c17975370610060",
+   "title": "ఇంగ్లాండ్ బాధ్యతల కంటే ఐపీఎల్ సంపద సోనీ బేకర్ దృష్టిని మార్చలేదని రూట్ చెప్పారు",
+   "summary": "గోవాలో జరిగిన ఆటగాళ్ల వేలంలో ఢిల్లీ క్యాపిటల్స్ ఫ్రాంచైజీ 24 కోట్ల రూపాయల భారీ ధరకు సోనీ బేకర్ ను దక్కించుకుంది. ఐపీఎల్ వేలంలో అత్యధిక ధర పలికిన ఇంగ్లాండ్ క్రికెటర్ గా అతను నిలిచాడు.",
+   "fmt": [
+    "ipl",
+    "t20",
+    "intl"
+   ],
+   "en": {
+    "title": "Root says IPL riches will not distract Baker from England duties",
+    "summary": "Delhi Capitals secured Sonny Baker for 24 crore rupees at the players auction held in Goa. He became the most expensive England player in Indian Premier League history."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/ipl-riches-wont-distract-baker-from-england-duties-says-root/article71826043.ece",
+   "time": "2026-12-17T07:26:54+00:00",
+   "orig_title": "IPL riches won't distract Baker from England duties, says Root"
+  },
+  {
+   "id": "c17975370681891",
+   "title": "ముంబై ఇండియన్స్ ఐపీఎల్ 2027 జట్టు మరియు ఆటగాళ్ల జాబితా",
+   "summary": "గోవాలో జరిగిన ఐపీఎల్ 2027 మినీ వేలంలో కొనుగోలు చేసిన మరియు అటెండ్ అయిన ఆటగాళ్లతో కూడిన ముంబై ఇండియన్స్ జట్టు పూర్తి వివరాలు ఇక్కడ ఉన్నాయి.",
+   "fmt": [
+    "ipl",
+    "t20",
+    "domestic"
+   ],
+   "en": {
+    "title": "Mumbai Indians squad and player list for IPL 2027",
+    "summary": "Here are the complete details of the Mumbai Indians squad, featuring players bought and retained from the IPL 2027 mini-auction held in Goa."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/mumbai-indians-squad-ipl-auction-2027-full-list-of-players-bought-retained-team-purse/article71825625.ece",
+   "time": "2026-12-17T07:13:24+00:00",
+   "orig_title": "Mumbai Indians squad, IPL auction 2027: Full list of players bought, retained and more"
+  },
+  {
+   "id": "c17975370763992",
+   "title": "ఐపీఎల్ 2027 వేలంలో తొమ్మిది మంది ఆటగాళ్లను కొనుగోలు చేసిన ఢిల్లీ క్యాపిటల్స్",
+   "summary": "ఐపీఎల్ 2027 వేలంలో ఢిల్లీ క్యాపిటల్స్ తొమ్మిది ఆటగాళ్లను కొనుగోలు చేసింది. ఈ వేలం ముగిసే సమయానికి ఆ జట్టు వద్ద రెండు కోట్ల డెబ్బై లక్షల రూపాయల మొత్తం మిగిలి ఉంది.",
+   "fmt": [
+    "ipl",
+    "t20",
+    "domestic"
+   ],
+   "en": {
+    "title": "Delhi Capitals acquired nine players at the IPL 2027 auction",
+    "summary": "Delhi Capitals bought nine players during the IPL 2027 auction. The franchise finished the event with two crore and seventy lakh rupees remaining in its purse."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/delhi-capitals-squad-ipl-auction-2027-full-list-of-players-bought-retained-team-remaining-purse/article71825775.ece",
+   "time": "2026-12-17T06:21:33+00:00",
+   "orig_title": "DC squad, IPL auction 2027: Full list of players bought, retained and more"
+  },
+  {
+   "id": "c17975370883583",
+   "title": "మెల్‌బోర్న్ స్టార్స్ తరఫున ఆడటానికి షాదాబ్‌కు ఎన్‌ఓసీ నిరాకరించిన పీసీబీ",
+   "summary": "The Pakistan Cricket Board refused to grant a No Objection Certificate for Shadab to play for Melbourne Stars in the Big Bash League because he has exhausted his quota of overseas T20 leagues.",
+   "fmt": [
+    "t20",
+    "domestic",
+    "intl"
+   ],
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567362.html?ex_cid=OTC-RSS",
+   "time": "2026-12-17T05:58:35+00:00",
+   "orig_title": "PCB denies Shadab NOC to play in BBL for Melbourne Stars",
+   "en": {
+    "title": "PCB denies Shadab NOC to play in BBL for Melbourne Stars",
+    "summary": "The Pakistan Cricket Board refused to grant a No Objection Certificate for Shadab to play for Melbourne Stars in the Big Bash League because he has exhausted his quota of overseas T20 leagues."
+   }
+  },
+  {
+   "id": "c17975370964754",
+   "title": "పెర్త్ టెస్ట్ పిచ్‌పై అసంతృప్తి వ్యక్తం చేసిన క్రికెట్ ఆస్ట్రేలియా సీఈఓ",
+   "summary": "పెర్త్ వేదికగా జరిగిన మొదటి టెస్ట్ మ్యాచ్ పిచ్ తమ మైదానానికి తగినట్లుగా నిజమైన లక్షణాలను చూపించలేదని క్రికెట్ ఆస్ట్రేలియా సీఈఓ తెలిపారు. ఐదు రోజుల్లో కేవలం 26 వికెట్లు మాత్రమే పడినప్పటికీ, ఐసీసీ మ్యాచ్ రిఫరీ ఈ పిచ్‌కు సంతృప్తికరమైన రేటింగ్ ఇచ్చారు.",
+   "fmt": [
+    "test",
+    "intl"
+   ],
+   "en": {
+    "title": "Cricket Australia CEO says Perth pitch lacked true characteristics",
+    "summary": "The Cricket Australia CEO stated that the Perth Test pitch did not show the true characteristics of the venue. Despite only 26 wickets falling over five days, the ICC match referee rated the surface as satisfactory."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567412.html?ex_cid=OTC-RSS",
+   "time": "2026-12-17T05:31:39+00:00",
+   "orig_title": "CA CEO: Perth pitch lacked 'true characteristics' for the venue"
+  },
+  {
+   "id": "c17975371033385",
+   "title": "రాజస్థాన్ రాయల్స్ జట్టులోనే యశస్వి జైస్వాల్: కుమార సంగక్కర",
+   "summary": "యశస్వి జైస్వాల్ వేరే మార్గాలను అన్వేషించాలని భావించినప్పటికీ, అతను రాజస్థాన్ రాయల్స్ జట్టుపై పూర్తిగా నిబద్ధతతో ఉన్నాడని కుమార సంగక్కర తెలిపారు.",
+   "fmt": [
+    "ipl",
+    "t20"
+   ],
+   "en": {
+    "title": "Yashasvi Jaiswal remains committed to Rajasthan Royals, says Kumar Sangakkara",
+    "summary": "Kumar Sangakkara stated that Yashasvi Jaiswal wanted to explore options, but he is fully committed to the Rajasthan Royals franchise."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567406.html?ex_cid=OTC-RSS",
+   "time": "2026-12-17T04:43:47+00:00",
+   "orig_title": "Sangakkara: Jaiswal 'wanted to explore some options' but is 'fully committed' to Rajasthan Royals"
+  },
+  {
+   "id": "c17975371107506",
+   "title": "ఐపీఎల్ 2027 వేలంలో నలుగురు బంగ్లాదేశ్ క్రికెటర్లకు చోటు",
+   "summary": "బంగ్లాదేశ్ ఆటగాళ్లు తస్కిన్ అహ్మద్, నహిద్ రాణా, హసన్ మహమూద్ మరియు షమీమ్ హొస్సేన్ ఐపీఎల్ 2027 వేలం జాబితాలో చేరారు.",
+   "fmt": [
+    "ipl",
+    "t20",
+    "intl"
+   ],
+   "en": {
+    "title": "Four Bangladesh cricketers added to IPL 2027 auction shortlist",
+    "summary": "Bangladesh players Taskin Ahmed, Nahid Rana, Hasan Mahmud, and Shamim Hossein have been included in the IPL 2027 auction shortlist."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/news/national/dry-spell-of-sporting-ties-ends-as-bangladesh-cricketers-set-to-return-to-ipl/article71824457.ece",
+   "time": "2026-12-17T04:37:21+00:00",
+   "orig_title": "Dry spell of sporting ties ends as Bangladesh cricketers set to return to IPL"
+  },
+  {
+   "id": "c17975371177347",
+   "title": "ఐపీఎల్ 2027 మినీ వేలంలో కొనుగోలు చేసిన ఆటగాళ్లు",
+   "summary": "ఐపీఎల్ 2027 మినీ వేలంలో బెన్ స్టోక్స్ కేకేఆర్ జట్టుకు, షాయ్ హోప్ మరియు షిమ్రాన్ హెట్మెయిర్ ఎస్‌ఆర్‌హెచ్ జట్టుకు, నాథన్ స్మిత్ సీఎస్‌కే జట్టుకు అమ్ముడయ్యారు.",
+   "fmt": [
+    "ipl",
+    "t20",
+    "domestic"
+   ],
+   "en": {
+    "title": "Players sold in the IPL 2027 mini-auction",
+    "summary": "In the IPL 2027 mini-auction, Ben Stokes was bought by KKR, Shai Hope and Shimron Hetmyer by SRH, and Nathan Smith by CSK."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/ipl-2027-mini-auction-updates-in-goa-on-december-16-2026/article71821373.ece",
+   "time": "2026-12-17T02:25:55+00:00",
+   "orig_title": "IPL 2027 mini-auction: Ben Stokes goes to KKR, Shai Hope to SRH; Nathan Smith to CSK"
   }
  ]
 }
