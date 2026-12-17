@@ -95,8 +95,9 @@ def news_group(group, items, key):
     return ", ".join(res)
 
 def ui_group(group, src, key):
-    prompt = (RULES.format(langs=names(group)) + "\nThese are the text strings of our news website's home page (keys s0..s7 are"
-              " times of day, c_* are news categories). Return JSON only: an object whose keys are the language codes ("
+    prompt = (RULES.format(langs=names(group)) + "\nThese are the text strings of our news website (keys s0..s7 are"
+              " times of day, c_* are news categories; in the news reader strings the key is the Telugu text itself and"
+              " {t}, {n}, {h}, {m}, {d} are placeholders that must stay unchanged; {t} is a clock time like 10 PM). Return JSON only: an object whose keys are the language codes ("
               + ", ".join(l["code"] for l in group) + "), each an object with exactly the same keys as the input.\n"
               + json.dumps(src, ensure_ascii=False))
     try:
@@ -110,10 +111,11 @@ def ui_group(group, src, key):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("what", choices=["news", "ui"])
+    ap.add_argument("what", choices=["news", "ui", "app"])
     ap.add_argument("--only", default="")
     ap.add_argument("--workers", type=int, default=3)
     ap.add_argument("--force", action="store_true", help="ui: redo languages already translated")
+    ap.add_argument("--passes", type=int, default=4, help="news: rounds to retry missing translations")
     ap.add_argument("--group", type=int, default=4, help="languages per Gemini call")
     a = ap.parse_args()
     key = os.environ.get("GEMINI_API_KEY") or sys.exit("Set GEMINI_API_KEY first")
@@ -122,19 +124,29 @@ def main():
         langs = [l for l in langs if l["code"] in a.only.split(",")]
     if a.what == "news":
         items = json.load(open(os.path.join(SITE, "news.json"), encoding="utf-8"))["items"]
-        with ThreadPoolExecutor(a.workers) as ex:
-            for r in ex.map(lambda g: news_group(g, items, key), groups(langs, a.group)):
-                print(r)
+        for attempt in range(a.passes):  # Gemini free tier is often busy: go round again for what is missing
+            todo = [g for g in groups(langs, a.group) if any(x["id"] not in load_news(l["code"]) for l in g for x in items)]
+            if not todo:
+                break
+            if attempt:
+                time.sleep(60)
+            with ThreadPoolExecutor(a.workers) as ex:
+                for r in ex.map(lambda g: news_group(g, items, key), todo):
+                    print(r)
     else:
-        src = json.load(open(os.path.join(I18N, "ui-te.json"), encoding="utf-8"))
-        path = os.path.join(I18N, "ui.json")
+        name = "ui" if a.what == "ui" else "app"
+        src = json.load(open(os.path.join(I18N, f"{name}-te.json"), encoding="utf-8"))
+        path = os.path.join(I18N, f"{name}.json")
         try:
             ui = json.load(open(path, encoding="utf-8"))
         except Exception:
             ui = {}
-        ui["te"] = src
+        if name == "app":  # keys are the Telugu text itself; Telugu needs no table
+            ui.pop("te", None)
+        else:
+            ui["te"] = src
         with ThreadPoolExecutor(a.workers) as ex:
-            todo = [l for l in langs if a.force or l["code"] not in ui]
+            todo = [l for l in langs if l["code"] != "te" and (a.force or l["code"] not in ui)]
             for d in ex.map(lambda g: ui_group(g, src, key), groups(todo, a.group)):
                 for code, v in d.items():
                     ui[code] = v

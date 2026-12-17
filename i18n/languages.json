@@ -15,124 +15,144 @@
   "code": "hi",
   "name": "हिन्दी",
   "en": "Hindi",
-  "script": "ऀ-ॿ"
+  "script": "ऀ-ॿ",
+  "font": "Noto Sans Devanagari"
  },
  {
   "code": "ta",
   "name": "தமிழ்",
   "en": "Tamil",
-  "script": "஀-௿"
+  "script": "஀-௿",
+  "font": "Noto Sans Tamil"
  },
  {
   "code": "kn",
   "name": "ಕನ್ನಡ",
   "en": "Kannada",
-  "script": "ಀ-೿"
+  "script": "ಀ-೿",
+  "font": "Noto Sans Kannada"
  },
  {
   "code": "ml",
   "name": "മലയാളം",
   "en": "Malayalam",
-  "script": "ഀ-ൿ"
+  "script": "ഀ-ൿ",
+  "font": "Noto Sans Malayalam"
  },
  {
   "code": "mr",
   "name": "मराठी",
   "en": "Marathi",
-  "script": "ऀ-ॿ"
+  "script": "ऀ-ॿ",
+  "font": "Noto Sans Devanagari"
  },
  {
   "code": "bn",
   "name": "বাংলা",
   "en": "Bengali",
-  "script": "ঀ-৿"
+  "script": "ঀ-৿",
+  "font": "Noto Sans Bengali"
  },
  {
   "code": "gu",
   "name": "ગુજરાતી",
   "en": "Gujarati",
-  "script": "઀-૿"
+  "script": "઀-૿",
+  "font": "Noto Sans Gujarati"
  },
  {
   "code": "pa",
   "name": "ਪੰਜਾਬੀ",
   "en": "Punjabi (Gurmukhi)",
-  "script": "਀-੿"
+  "script": "਀-੿",
+  "font": "Noto Sans Gurmukhi"
  },
  {
   "code": "or",
   "name": "ଓଡ଼ିଆ",
   "en": "Odia",
-  "script": "଀-୿"
+  "script": "଀-୿",
+  "font": "Noto Sans Oriya"
  },
  {
   "code": "ur",
   "name": "اردو",
   "en": "Urdu",
   "rtl": true,
-  "script": "؀-ۿ"
+  "script": "؀-ۿ",
+  "font": "Noto Naskh Arabic"
  },
  {
   "code": "as",
   "name": "অসমীয়া",
   "en": "Assamese",
-  "script": "ঀ-৿"
+  "script": "ঀ-৿",
+  "font": "Noto Sans Bengali"
  },
  {
   "code": "kok",
   "name": "कोंकणी",
   "en": "Konkani (Devanagari)",
-  "script": "ऀ-ॿ"
+  "script": "ऀ-ॿ",
+  "font": "Noto Sans Devanagari"
  },
  {
   "code": "ne",
   "name": "नेपाली",
   "en": "Nepali",
-  "script": "ऀ-ॿ"
+  "script": "ऀ-ॿ",
+  "font": "Noto Sans Devanagari"
  },
  {
   "code": "mai",
   "name": "मैथिली",
   "en": "Maithili",
-  "script": "ऀ-ॿ"
+  "script": "ऀ-ॿ",
+  "font": "Noto Sans Devanagari"
  },
  {
   "code": "sa",
   "name": "संस्कृतम्",
   "en": "Sanskrit",
-  "script": "ऀ-ॿ"
+  "script": "ऀ-ॿ",
+  "font": "Noto Sans Devanagari"
  },
  {
   "code": "ks",
   "name": "کٲشُر",
   "en": "Kashmiri (Perso-Arabic script)",
   "rtl": true,
-  "script": "؀-ۿ"
+  "script": "؀-ۿ",
+  "font": "Noto Naskh Arabic"
  },
  {
   "code": "sd",
   "name": "سنڌي",
   "en": "Sindhi (Perso-Arabic script)",
   "rtl": true,
-  "script": "؀-ۿ"
+  "script": "؀-ۿ",
+  "font": "Noto Naskh Arabic"
  },
  {
   "code": "doi",
   "name": "डोगरी",
   "en": "Dogri (Devanagari)",
-  "script": "ऀ-ॿ"
+  "script": "ऀ-ॿ",
+  "font": "Noto Sans Devanagari"
  },
  {
   "code": "mni",
   "name": "মৈতৈলোন্",
   "en": "Manipuri (Meitei, in Bengali script)",
-  "script": "ঀ-৿"
+  "script": "ঀ-৿",
+  "font": "Noto Sans Bengali"
  },
  {
   "code": "brx",
   "name": "बड़ो",
   "en": "Bodo (Devanagari)",
-  "script": "ऀ-ॿ"
+  "script": "ऀ-ॿ",
+  "font": "Noto Sans Devanagari"
  },
  {
   "code": "sat",
