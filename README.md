@@ -1,6 +1,6 @@
 # Globe Telugu News
 
-Telugu short-news website: every story in 60 words, a new edition every 6 hours.
+Telugu short-news website: every story in 60 words, a new edition every 3 hours.
 
 | File | What it is |
 |---|---|
@@ -10,7 +10,7 @@ Telugu short-news website: every story in 60 words, a new edition every 6 hours.
 | `news.json` | The live edition the site shows |
 | `drafts.json` | Stories collected automatically, waiting for an editor |
 | `tools/collect.py` | Reads RSS feeds in `tools/sources.json`, writes Telugu drafts with Gemini |
-| `.github/workflows/collect.yml` | Runs the collector every 6 hours |
+| `.github/workflows/collect.yml` | Runs the collector every 3 hours |
 
 ## Posting an edition
 1. Open `admin.html`, go to the drafts tab, check each draft, add a photo you own or have a licence for, and press ✓.

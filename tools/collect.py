@@ -1,11 +1,11 @@
 """Globe Telugu News collector.
 
-Every 6 hours: read the RSS feeds in sources.json, take stories from the last
-6 hours, have Gemini write a fresh Telugu headline and a summary of at most 60
+Every 3 hours: read the RSS feeds in sources.json, take stories from the last
+3 hours, have Gemini write a fresh Telugu headline and a summary of at most 60
 words in our own words, and save them to drafts.json for an editor to review
 in admin.html. Nothing is published without an editor.
 
-Run:  GEMINI_API_KEY=... python3 collect.py  [--hours 6] [--max 40]
+Run:  GEMINI_API_KEY=... python3 collect.py  [--hours 3] [--max 16]
 """
 import argparse, email.utils, html, json, os, re, sys, time, urllib.error, urllib.request
 import xml.etree.ElementTree as ET
