@@ -1,0 +1,8 @@
+{
+ "_help": "Cricket RSS feeds for cricket.html. Headlines are rewritten in Telugu in our own words with a link back to the source. No photos are copied.",
+ "sources": [
+  {"name": "ESPNcricinfo", "url": "https://www.cricinfo.com/rss/content/story/feeds/0.xml"},
+  {"name": "ESPNcricinfo (India)", "url": "https://www.cricinfo.com/rss/content/story/feeds/6.xml"},
+  {"name": "The Hindu (Cricket)", "url": "https://www.thehindu.com/sport/cricket/feeder/default.rss"}
+ ]
+}
