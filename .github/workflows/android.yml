@@ -3,6 +3,8 @@ on:
   push:
     paths: ["android/**", ".github/workflows/android.yml"]
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -24,3 +26,14 @@ jobs:
           name: globe-telugu-news-android
           path: |
             android/app/build/outputs/bundle/release/*.aab
+      - name: Save bundle to android-build branch
+        run: |
+          cp android/app/build/outputs/bundle/release/*.aab "$RUNNER_TEMP/app.aab"
+          git config user.name "android-builder"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout --orphan android-build
+          git rm -rq --cached .
+          mkdir -p out && cp "$RUNNER_TEMP/app.aab" out/globe-telugu-news-unsigned.aab
+          git add out/globe-telugu-news-unsigned.aab
+          git commit -qm "Unsigned bundle, run ${{ github.run_number }}"
+          git push -f origin android-build
