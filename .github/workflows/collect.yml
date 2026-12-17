@@ -1,8 +1,8 @@
-name: Collect news every 3 hours
+name: Collect news every hour
 on:
   schedule:
-    # every 3 hours, 30 min before each IST edition (2:30, 5:30, 8:30 ... IST)
-    - cron: "0 */3 * * *"
+    # every hour at :15 (owner wants hourly updates, 17 Dec)
+    - cron: "15 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -17,7 +17,7 @@ jobs:
       - name: Collect drafts
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python3 tools/collect.py --hours 3 --max 20
+        run: python3 tools/collect.py --hours 2 --max 12
       - name: Save drafts
         run: |
           git config user.name "news-collector"
