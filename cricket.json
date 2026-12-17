@@ -1,6 +1,75 @@
 {
- "updated": "2026-12-17T17:50:55+00:00",
+ "updated": "2026-12-17T19:01:04+00:00",
  "items": [
+  {
+   "id": "c17975340669570",
+   "title": "రాయల్ ఛాలెంజర్స్ బెంగళూరు జట్టును కొనుగోలు చేసిన కన్సార్టియం",
+   "summary": "రాయల్ ఛాలెంజర్స్ బెంగళూరు యాజమాన్య హక్కులను ఒక కన్సార్టియం చేజిక్కించుకుంది. ఈ ఒప్పందం విలువ పదిహేను వేల కోట్ల రూపాయలకు పైగా ఉంటుందని సమాచారం.",
+   "fmt": [
+    "ipl",
+    "t20",
+    "domestic"
+   ],
+   "en": {
+    "title": "Consortium successfully acquires Royal Challengers Bengaluru franchise",
+    "summary": "A consortium has completed the takeover of the Royal Challengers Bengaluru team. The total value of this major transaction amounts to thousands of crores."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/consortium-completes-acquisition-of-rcb/article71828576.ece",
+   "time": "2026-12-17T18:42:43+00:00",
+   "orig_title": "Consortium completes acquisition of RCB"
+  },
+  {
+   "id": "c17975341216661",
+   "title": "టెస్ట్ అరంగేట్రంలోనే అద్భుతమైన అర్ధశతకం సాధించిన బ్యాటర్",
+   "summary": "కుటుంబ వాట్సప్ గ్రూప్‌లో సమాచారం ఇచ్చి టెస్ట్ అరంగేట్రం చేసిన ఆటగాడు, మూడో స్థానంలో బ్యాటింగ్‌కు వచ్చి పోరాట పటిమతో హాఫ్ సెంచరీ పూర్తి చేసుకున్నాడు.",
+   "fmt": [
+    "test",
+    "intl"
+   ],
+   "en": {
+    "title": "Batter shines with brilliant half-century on Test debut",
+    "summary": "A player made their Test debut after updating a family WhatsApp group, coming in to bat at number three and scoring a hard-fought fifty."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567492.html?ex_cid=OTC-RSS",
+   "time": "2026-12-17T18:04:41+00:00",
+   "orig_title": "Tribe relishes Test debut, bat raise, bruises and all"
+  },
+  {
+   "id": "c17975341298682",
+   "title": "ఐపీఎల్ వేలంలో తమ లోపాలను పూడ్చుకున్నామని చెన్నై సూపర్ కింగ్స్ నమ్మకం",
+   "summary": "గత వేలంలో భారీ మొత్తాలు వెచ్చించిన చెన్నై సూపర్ కింగ్స్, ఈసారి నిరాడంబరంగా వ్యవహరించినప్పటికీ జట్టులోని ఖాళీలను విజయవంతంగా భర్తీ చేశామని భావిస్తోంది.",
+   "fmt": [
+    "ipl",
+    "t20",
+    "domestic"
+   ],
+   "en": {
+    "title": "Chennai Super Kings believes squad gaps are filled after IPL auction",
+    "summary": "Despite a modest approach in the latest auction compared to last year's big spending, Chennai Super Kings is confident that it has addressed all team requirements."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/ipl-auction-chennai-super-kings-believes-it-has-filled-the-gaps-despite-a-quiet-show/article71827583.ece",
+   "time": "2026-12-17T18:01:42+00:00",
+   "orig_title": "IPL auction: Chennai Super Kings believes it has filled the gaps despite a quiet show"
+  },
+  {
+   "id": "c17975341376593",
+   "title": "ఇంగ్లండ్ బోర్డు కౌంటీ జట్ల అధిక ఖర్చులను నిరోధించేందుకు కొత్త ఆర్థిక విధానం",
+   "summary": "కౌంటీ జట్ల ఆర్థిక వ్యయాన్ని నియంత్రించే కొత్త నిబంధనలను ఇంగ్లండ్ అండ్ వేల్స్ క్రికెట్ బోర్డు పరిచయం చేసింది. ఈ సరికొత్త ఆర్థిక విధానం చర్చల అనంతరం ఆమోదించబడింది.",
+   "fmt": [
+    "domestic"
+   ],
+   "en": {
+    "title": "ECB introduces new financial framework to prevent county overspending",
+    "summary": "The England and Wales Cricket Board has introduced new rules to control the financial spending of county teams. This fresh financial framework was approved following a consultation period."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567493.html?ex_cid=OTC-RSS",
+   "time": "2026-12-17T18:01:29+00:00",
+   "orig_title": "ECB introduce new financial framework to guard against county overspending"
+  },
   {
    "id": "c17975298577560",
    "title": "పాకిస్థాన్ వన్డే పర్యటనకు ఐర్లాండ్ జట్టు ప్రకటన, బాల్‌బైర్నీకి దక్కని చోటు",
@@ -12,7 +81,11 @@
    "src": "ESPNcricinfo",
    "link": "https://www.cricinfo.com/ci/content/story/1567491.html?ex_cid=OTC-RSS",
    "time": "2026-12-17T17:24:45+00:00",
-   "orig_title": "Balbirnie left out of Ireland's ODI squad for Pakistan tour"
+   "orig_title": "Balbirnie left out of Ireland's ODI squad for Pakistan tour",
+   "en": {
+    "title": "Balbirnie left out of Ireland's ODI squad for Pakistan tour",
+    "summary": "Balbirnie has been left out of Ireland's ODI squad for the upcoming tour of Pakistan. Selectors have included Tim Tector and Stephen Doheny following their strong performances for Ireland Wolves."
+   }
   },
   {
    "id": "c17975298649231",
@@ -24,7 +97,11 @@
    "src": "ESPNcricinfo",
    "link": "https://www.cricinfo.com/ci/content/story/1567490.html?ex_cid=OTC-RSS",
    "time": "2026-12-17T17:18:15+00:00",
-   "orig_title": "Steve Elworthy to step down as Surrey chief executive"
+   "orig_title": "Steve Elworthy to step down as Surrey chief executive",
+   "en": {
+    "title": "Steve Elworthy to step down as Surrey chief executive",
+    "summary": "Steve Elworthy is set to step down as Surrey chief executive. After completing five years of service, he will take a career break."
+   }
   },
   {
    "id": "c17975269231940",
@@ -37,7 +114,11 @@
    "src": "ESPNcricinfo",
    "link": "https://www.cricinfo.com/ci/content/story/1567489.html?ex_cid=OTC-RSS",
    "time": "2026-12-17T16:51:30+00:00",
-   "orig_title": "Danny Briggs to captain Sussex in T20 Blast"
+   "orig_title": "Danny Briggs to captain Sussex in T20 Blast",
+   "en": {
+    "title": "Danny Briggs to captain Sussex in T20 Blast",
+    "summary": "Experienced spinner Danny Briggs has been appointed as the T20 Blast captain for Sussex. This appointment came after previous captain Tymal Mills chose not to continue in the role."
+   }
   },
   {
    "id": "c17975269301581",
@@ -50,7 +131,11 @@
    "src": "ESPNcricinfo",
    "link": "https://www.cricinfo.com/ci/content/story/1567457.html?ex_cid=OTC-RSS",
    "time": "2026-12-17T16:16:37+00:00",
-   "orig_title": "Anrich Nortje busts a gut to turn opening day South Africa's way"
+   "orig_title": "Anrich Nortje busts a gut to turn opening day South Africa's way",
+   "en": {
+    "title": "Anrich Nortje busts a gut to turn opening day South Africa's way",
+    "summary": "South African bowler Anrich Nortje claimed six wickets with an impressive bowling display. As a result, England failed to capitalize on their strong start without losing a wicket."
+   }
   },
   {
    "id": "c17975251215670",
@@ -63,7 +148,11 @@
    "src": "ESPNcricinfo",
    "link": "https://www.cricinfo.com/ci/content/story/1567457.html",
    "time": "2026-12-17T16:16:37+00:00",
-   "orig_title": "Anrich Nortje busts a gut to turn opening day South Africa's way"
+   "orig_title": "Anrich Nortje busts a gut to turn opening day South Africa's way",
+   "en": {
+    "title": "Anrich Nortje busts a gut to turn opening day South Africa's way",
+    "summary": "Despite opening with 173 runs without loss, England failed to maintain their momentum. South African pacer Anrich Nortje took six wickets to turn the opening day in his team's favor."
+   }
   },
   {
    "id": "c17975298716902",
@@ -76,7 +165,11 @@
    "src": "ESPNcricinfo",
    "link": "https://www.cricinfo.com/ci/content/story/1567480.html?ex_cid=OTC-RSS",
    "time": "2026-12-17T14:51:49+00:00",
-   "orig_title": "PSL confident of financial sustainability after record deals for Marsh, Livingstone"
+   "orig_title": "PSL confident of financial sustainability after record deals for Marsh, Livingstone",
+   "en": {
+    "title": "PSL confident of financial sustainability after record deals for Marsh, Livingstone",
+    "summary": "The PSL CEO stated that revenues have increased due to high-value player signings. Following these developments, tournament organizers are confident about its financial sustainability."
+   }
   },
   {
    "id": "c17975251244411",
@@ -89,7 +182,11 @@
    "src": "ESPNcricinfo",
    "link": "https://www.cricinfo.com/ci/content/story/1567480.html",
    "time": "2026-12-17T14:51:49+00:00",
-   "orig_title": "PSL confident of financial sustainability after record deals for Marsh, Livingstone"
+   "orig_title": "PSL confident of financial sustainability after record deals for Marsh, Livingstone",
+   "en": {
+    "title": "PSL confident of financial sustainability after record deals for Marsh, Livingstone",
+    "summary": "The Pakistan Super League (PSL) CEO stated that increased revenues enable them to acquire players for massive amounts, expressing confidence that the league will remain financially stable."
+   }
   },
   {
    "id": "c17975270956322",
@@ -102,7 +199,11 @@
    "src": "The Hindu (Cricket)",
    "link": "https://www.thehindu.com/sport/cricket/ishan-kishan-praises-mohd-siraj-for-his-mental-fortitude-in-win-over-sri-lanka-in-second-odi/article71827505.ece",
    "time": "2026-12-17T14:10:10+00:00",
-   "orig_title": "Ishan Kishan praises Mohd. Siraj for his mental fortitude in win over Sri Lanka in second ODI"
+   "orig_title": "Ishan Kishan praises Mohd. Siraj for his mental fortitude in win over Sri Lanka in second ODI",
+   "en": {
+    "title": "Ishan Kishan praises Mohd. Siraj for his mental fortitude in win over Sri Lanka in second ODI",
+    "summary": "Following the victory in the second ODI against Sri Lanka, Ishan Kishan lauded Mohammad Siraj for his exceptional mental fortitude, as reported by The Hindu cricket news."
+   }
   },
   {
    "id": "c17975271058413",
@@ -116,7 +217,11 @@
    "src": "The Hindu (Cricket)",
    "link": "https://www.thehindu.com/sport/cricket/after-a-challenging-maiden-stint-dahiya-keen-to-deliver-for-pbks/article71827604.ece",
    "time": "2026-12-17T14:06:40+00:00",
-   "orig_title": "IPL auction: After a challenging maiden stint, Dahiya keen to deliver for Punjab Kings"
+   "orig_title": "IPL auction: After a challenging maiden stint, Dahiya keen to deliver for Punjab Kings",
+   "en": {
+    "title": "IPL auction: After a challenging maiden stint, Dahiya keen to deliver for Punjab Kings",
+    "summary": "Having faced challenges in the previous season, Dahiya is enthusiastic about delivering a stellar performance for the Punjab Kings following the IPL auction."
+   }
   },
   {
    "id": "c17975271287134",
@@ -130,7 +235,11 @@
    "src": "The Hindu (Cricket)",
    "link": "https://www.thehindu.com/sport/cricket/teen-star-vikalp-looks-forward-to-ipl-challenge-in-rr-colours/article71827558.ece",
    "time": "2026-12-17T14:04:04+00:00",
-   "orig_title": "Teen star Vikalp looks forward to IPL challenge in RR colours"
+   "orig_title": "Teen star Vikalp looks forward to IPL challenge in RR colours",
+   "en": {
+    "title": "Teen star Vikalp looks forward to IPL challenge in RR colours",
+    "summary": "The Rajasthan franchise bought teenage sensation Vikalp for 2 crore 60 lakh rupees in the mini-auction. The player is gearing up to face the upcoming IPL challenge."
+   }
   },
   {
    "id": "c17975271837725",
@@ -144,7 +253,11 @@
    "src": "The Hindu (Cricket)",
    "link": "https://www.thehindu.com/sport/cricket/ipl-mini-auction-record-bids-but-domestic-performers-dont-find-takers/article71827140.ece",
    "time": "2026-12-17T14:01:05+00:00",
-   "orig_title": "IPL mini auction: record bids... but domestic performers don’t find takers"
+   "orig_title": "IPL mini auction: record bids... but domestic performers don’t find takers",
+   "en": {
+    "title": "IPL mini auction: record bids... but domestic performers don’t find takers",
+    "summary": "A player fetched a massive price despite not playing senior domestic cricket for Lucknow Super Giants. Although the IPL mini-auction saw record bids, several strong domestic performers went unsold."
+   }
   },
   {
    "id": "c17975272061236",
@@ -157,7 +270,11 @@
    "src": "ESPNcricinfo",
    "link": "https://www.cricinfo.com/ci/content/story/1567473.html?ex_cid=OTC-RSS",
    "time": "2026-12-17T13:25:07+00:00",
-   "orig_title": "All-round Labuschagne stars for Heat as wounded Hurricanes go down"
+   "orig_title": "All-round Labuschagne stars for Heat as wounded Hurricanes go down",
+   "en": {
+    "title": "All-round Labuschagne stars for Heat as wounded Hurricanes go down",
+    "summary": "Brisbane Heat secured a victory over the Hobart Hurricanes, driven by Marnus Labuschagne's all-round performance during a match where Hobart players sustained injuries."
+   }
   },
   {
    "id": "c17975251466112",
@@ -170,7 +287,11 @@
    "src": "ESPNcricinfo",
    "link": "https://www.cricinfo.com/ci/content/story/1567473.html",
    "time": "2026-12-17T13:25:07+00:00",
-   "orig_title": "All-round Labuschagne stars for Heat as wounded Hurricanes go down"
+   "orig_title": "All-round Labuschagne stars for Heat as wounded Hurricanes go down",
+   "en": {
+    "title": "All-round Labuschagne stars for Heat as wounded Hurricanes go down",
+    "summary": "Marnus Labuschagne starred with both bat and ball for Brisbane Heat in the Big Bash League. Beavan Jacobs and Gurinder Sandhu also played key roles, while injuries to Owen and Meredith contributed to the Hurricanes' defeat."
+   }
   },
   {
    "id": "c17975299248043",
@@ -182,7 +303,11 @@
    "src": "The Hindu (Cricket)",
    "link": "https://www.thehindu.com/sport/cricket/important-to-stick-to-what-im-capable-of-jagadeesan/article71827115.ece",
    "time": "2026-12-17T12:43:01+00:00",
-   "orig_title": "Important to stick to what I’m capable of: Jagadeesan"
+   "orig_title": "Important to stick to what I’m capable of: Jagadeesan",
+   "en": {
+    "title": "Important to stick to what I’m capable of: Jagadeesan",
+    "summary": "Tamil Nadu wicketkeeper-batter Jagadeesan expressed that it is crucial to focus on the present moment and stay in the zone on the field, emphasizing the importance of sticking to his capabilities."
+   }
   },
   {
    "id": "c17975299339214",
@@ -195,7 +320,11 @@
    "src": "The Hindu (Cricket)",
    "link": "https://www.thehindu.com/sport/cricket/rohits-batting-masterclass-and-sirajs-big-heart-lights-up-indias-win-in-the-second-odi-against-sri-lanka/article71826474.ece",
    "time": "2026-12-17T11:54:28+00:00",
-   "orig_title": "Rohit’s batting masterclass and Siraj’s big heart lights up India’s win in the second ODI against Sri Lanka"
+   "orig_title": "Rohit’s batting masterclass and Siraj’s big heart lights up India’s win in the second ODI against Sri Lanka",
+   "en": {
+    "title": "Rohit’s batting masterclass and Siraj’s big heart lights up India’s win in the second ODI against Sri Lanka",
+    "summary": "The Indian team secured a victory in the second ODI against Sri Lanka. Rohit Sharma's masterclass batting and Siraj's crucial performance played pivotal roles in India's win."
+   }
   },
   {
    "id": "c17975299413575",
@@ -207,7 +336,11 @@
    "src": "ESPNcricinfo",
    "link": "https://www.cricinfo.com/ci/content/story/1567453.html?ex_cid=OTC-RSS",
    "time": "2026-12-17T10:20:55+00:00",
-   "orig_title": "Mark Alleyne departs as Gloucestershire head coach"
+   "orig_title": "Mark Alleyne departs as Gloucestershire head coach",
+   "en": {
+    "title": "Mark Alleyne departs as Gloucestershire head coach",
+    "summary": "Mark Alleyne has stepped down from his role as head coach of the Gloucestershire cricket team. The former captain made this decision after the club finished last in the Championship this year."
+   }
   },
   {
    "id": "c17975251520073",
@@ -219,7 +352,11 @@
    "src": "ESPNcricinfo",
    "link": "https://www.cricinfo.com/ci/content/story/1567453.html",
    "time": "2026-12-17T10:20:55+00:00",
-   "orig_title": "Mark Alleyne departs as Gloucestershire head coach"
+   "orig_title": "Mark Alleyne departs as Gloucestershire head coach",
+   "en": {
+    "title": "Mark Alleyne departs as Gloucestershire head coach",
+    "summary": "English county side Gloucestershire's head coach Mark Alleyne has stepped down. Despite leading them to the T20 Blast title in 2024, the team finished at the bottom of the County Championship this season."
+   }
   },
   {
    "id": "c17975299539596",
@@ -232,7 +369,11 @@
    "src": "The Hindu (Cricket)",
    "link": "https://www.thehindu.com/sport/cricket/australia-vs-new-zealand-second-test-in-adelaide-day-1/article71826602.ece",
    "time": "2026-12-17T10:00:52+00:00",
-   "orig_title": "AUS vs NZ second Test: New Zealand off to a confident start; Starc’s strikes bring Australia back"
+   "orig_title": "AUS vs NZ second Test: New Zealand off to a confident start; Starc’s strikes bring Australia back",
+   "en": {
+    "title": "AUS vs NZ second Test: New Zealand off to a confident start; Starc’s strikes bring Australia back",
+    "summary": "Winning the toss and electing to bat in the second Test against Australia, New Zealand reached 240 for 4 at the end of the first day, with Daryl Mitchell and Tom Blundell at the crease."
+   }
   },
   {
    "id": "c17975299612177",
@@ -246,7 +387,28 @@
    "src": "The Hindu (Cricket)",
    "link": "https://www.thehindu.com/sport/cricket/ireland-to-host-india-women-for-first-time-in-21-years-in-landmark-2027-series/article71826478.ece",
    "time": "2026-12-17T09:15:01+00:00",
-   "orig_title": "Ireland to host India women for first time in 21 years in landmark 2027 series"
+   "orig_title": "Ireland to host India women for first time in 21 years in landmark 2027 series",
+   "en": {
+    "title": "Ireland to host India women for first time in 21 years in landmark 2027 series",
+    "summary": "The Indian women's cricket team will tour Ireland for the first time in 21 years. It has been confirmed that this landmark series will take place in the year 2027."
+   }
+  },
+  {
+   "id": "c17975341560084",
+   "title": "ఆస్ట్రేలియాతో టెస్టులో న్యూజిలాండ్ ఆధిపత్యం, మిచెల్ స్టార్క్ పునరాగమనం",
+   "summary": "అడిలైడ్ టెస్టులో టామ్ లాథమ్ అర్ధశతకం, డెవాన్ కాన్వే అర్ధశతకం సాధించారు. కివీస్ దూకుడుతో మొదలైన మ్యాచ్‌లో స్టార్క్ రాణించి ఆస్ట్రేలియాను మళ్లీ పోటీలోకి తెచ్చారు.",
+   "fmt": [
+    "intl",
+    "test"
+   ],
+   "en": {
+    "title": "Mitchell Starc revives Australia after Tom Latham and Devon Conway fifties",
+    "summary": "Tom Latham and Devon Conway both scored fifties to dominate the early stages of the Adelaide Test for New Zealand, before Mitchell Starc brought Australia back into the match."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567400.html?ex_cid=OTC-RSS",
+   "time": "2026-12-17T08:36:38+00:00",
+   "orig_title": "Starc brings Australia back after Latham and Conway hit fifties"
   },
   {
    "id": "c17975251708804",
@@ -259,7 +421,65 @@
    "src": "ESPNcricinfo",
    "link": "https://www.cricinfo.com/ci/content/story/1567400.html",
    "time": "2026-12-17T08:36:38+00:00",
-   "orig_title": "Starc brings Australia back after Latham and Conway hit fifties"
+   "orig_title": "Starc brings Australia back after Latham and Conway hit fifties",
+   "en": {
+    "title": "Starc brings Australia back after Latham and Conway hit fifties",
+    "summary": "In the Adelaide Test, New Zealand openers Tom Latham (82) and Devon Conway (61) scored half-centuries. Later, Mitchell Starc's bowling brought Australia back into the match."
+   }
+  },
+  {
+   "id": "c17975341692165",
+   "title": "వాండరర్స్‌లో టెస్ట్ అరంగేట్రం చేసిన ట్రైబ్, అనారోగ్యంతో స్మిత్ దూరం",
+   "summary": "అనారోగ్య కారణాల వల్ల స్మిత్ దూరమవ్వడంతో, ఇంగ్లాండ్ జట్టులో చోటు దక్కించుకున్న ఇరవ్రెండేళ్ల ట్రైబ్ వాండరర్స్‌లో తన తొలి టెస్ట్ మ్యాచ్ ఆడనున్నారు.",
+   "fmt": [
+    "intl",
+    "test"
+   ],
+   "en": {
+    "title": "Tribe makes Test debut at Wanderers as Smith is ruled out due to illness",
+    "summary": "Twenty-two-year-old Tribe makes a last-minute Test debut for the England squad at Wanderers after Smith is ruled out due to illness."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567431.html?ex_cid=OTC-RSS",
+   "time": "2026-12-17T08:25:26+00:00",
+   "orig_title": "Tribe makes Test debut at Wanderers as Smith is ruled out with illness"
+  },
+  {
+   "id": "c17975341782576",
+   "title": "ఇషాన్ కిషన్: సిరాజ్‌కు వికెట్లు దక్కాలని మేమంతా కోరుకుంటున్నాం",
+   "summary": "మొహమ్మద్ సిరాజ్ గురించి భారత బ్యాటర్ ఇషాన్ కిషన్ మాట్లాడుతూ, అతనికి త్వరగా వికెట్లు దక్కాలని అందరూ ఆశిస్తున్నట్లు వెల్లడించారు. అలాగే రోహిత్ శర్మతో తన భాగస్వామ్యం గురించి కూడా మాట్లాడారు.",
+   "fmt": [
+    "intl",
+    "odi",
+    "t20",
+    "test"
+   ],
+   "en": {
+    "title": "Ishan Kishan: We all want Siraj to take wickets",
+    "summary": "India batter Ishan Kishan stated that everyone wants Mohammed Siraj to claim wickets. He also discussed his partnership with Rohit Sharma."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567408.html?ex_cid=OTC-RSS",
+   "time": "2026-12-17T08:22:44+00:00",
+   "orig_title": "Kishan on Siraj: 'We all feel for him and we all want him to get those wickets'"
+  },
+  {
+   "id": "c17975341923697",
+   "title": "ఐపీఎల్ 2027 వేలంలో 68 మంది ఆటగాళ్లు అమ్ముడుపోయారు",
+   "summary": "2027 ఐపీఎల్ మినీ వేలంలో పది ఫ్రాంచైజీలు మొత్తం 223.20 కోట్ల రూపాయలు ఖర్చు పెట్టాయి. ఈ వేలంలో మొత్తం 68 మంది ఆటగాళ్లు అమ్ముడుపోగా, మతీష పతిరానా ముంబై ఇండియన్స్ జట్టుతో చేసిన ఒప్పందం రిషభ్ పంత్ రికార్డును దాటింది.",
+   "fmt": [
+    "ipl",
+    "t20",
+    "domestic"
+   ],
+   "en": {
+    "title": "Sixty eight players sold in the IPL 2027 auction",
+    "summary": "Ten franchises spent a total of 223.20 crore rupees to pick 68 players in the 2027 IPL mini auction, with Matheesha Pathirana signing for Mumbai Indians surpassing Rishabh Pant's record."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/ipl-auction-2027-list-of-sold-unsold-players-indian-premier-league/article71821815.ece",
+   "time": "2026-12-17T07:39:39+00:00",
+   "orig_title": "IPL 2027 auction: List of sold, unsold players"
   }
  ]
 }
