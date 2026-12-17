@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Globe Telugu News</title>
-<meta name="claude:search" content="Globe Telugu News is a Telugu short-news website in deep navy and gold with a gradient G globe logo where each story is a one-screen card with a picture, headline, a summary of about 60 words and a link to its source. Readers flip through cards, filter by category and district, save stories, share to WhatsApp and switch to night mode; news arrives in editions every three hours. It resembles mobile short-news apps popular in India.">
-<meta name="description" content="గ్లోబ్ తెలుగు న్యూస్ - 60 పదాల్లో తాజా తెలుగు వార్తలు. ప్రతి 3 గంటలకు కొత్త ఎడిషన్.">
+<meta name="claude:search" content="Globe Telugu News is a Telugu short-news website in deep navy and gold with a gradient G globe logo where each story is a one-screen card with a picture, headline, a summary of about 60 words and a link to its source. Readers flip through cards, filter by category and district, save stories, share to WhatsApp and switch to night mode; news arrives in hourly editions from 6 AM to midnight. It resembles mobile short-news apps popular in India.">
+<meta name="description" content="గ్లోబ్ తెలుగు న్యూస్ - 60 పదాల్లో తాజా తెలుగు వార్తలు. ప్రతి గంటకు కొత్త ఎడిషన్.">
 <meta name="theme-color" content="#0A1628">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png">
@@ -115,7 +115,7 @@ header{height:var(--hh);background:var(--bg);display:flex;align-items:center;gap
  <main class="feed" id="feed" tabindex="0" aria-label="వార్తలు"></main>
  <aside class="right">
   <div class="box trend"><h4>ముఖ్య వార్తలు</h4><div id="trend"></div></div>
-  <div class="box"><h4>ప్రతి 3 గంటలకు కొత్త ఎడిషన్</h4><p style="margin:0;font-size:16px">రాత్రి 12, తెల్లవారుజామున 3, ఉదయం 6, 9, మధ్యాహ్నం 12, 3, సాయంత్రం 6, రాత్రి 9 గంటలకు తాజా వార్తలు.</p></div>
+  <div class="box"><h4>ప్రతి గంటకు కొత్త ఎడిషన్</h4><p style="margin:0;font-size:16px">ఉదయం 6 నుంచి రాత్రి 11 వరకు ప్రతి గంటకు తాజా వార్తలు.</p></div>
   <div class="box"><h4>మా గురించి</h4><p style="margin:0;font-size:15px">వివిధ వార్తా సంస్థల నుంచి సేకరించిన వార్తలను 60 పదాల్లో అందిస్తాం. ప్రతి వార్త కింద అసలు మూలం లింక్ ఉంటుంది.</p><p class="note">© <span id="yr"></span> Globe Telugu News</p></div>
  </aside>
 </div>
@@ -131,12 +131,12 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const store={get(k,d){try{return JSON.parse(localStorage.getItem('gtn-'+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem('gtn-'+k,JSON.stringify(v))}catch(e){}}};
 let saved=new Set(store.get('saved',[])),dist=store.get('dist',''),view='home',N=[],upd=null;
 
-// editions every 3 hours, India time
+// hourly editions 6 AM to midnight, India time
 const IST=5.5*36e5;
-const SL=['రాత్రి 12','తెల్లవారుజామున 3','ఉదయం 6','ఉదయం 9','మధ్యాహ్నం 12','మధ్యాహ్నం 3','సాయంత్రం 6','రాత్రి 9'],slot=h=>SL[Math.floor(h/3)];
+const slot=h=>{const x=h%12||12;return (h===0?'అర్ధరాత్రి':h<6?'తెల్లవారుజామున':h<12?'ఉదయం':h<16?'మధ్యాహ్నం':h<19?'సాయంత్రం':'రాత్రి')+' '+x};
 const istH=d=>new Date(d.getTime()+IST).getUTCHours();
 const fmtDate=d=>new Intl.DateTimeFormat('te-IN',{day:'numeric',month:'long',timeZone:'Asia/Kolkata'}).format(d);
-const nextEd=()=>{const t=new Date(Date.now()+IST);t.setUTCMinutes(0,0,0);t.setUTCHours(Math.floor(t.getUTCHours()/3)*3+3);return new Date(t-IST)};
+const nextEd=()=>{const t=new Date(Date.now()+IST);t.setUTCMinutes(0,0,0);const H=t.getUTCHours();t.setUTCHours(H<6?6:H>=23?30:H+1);return new Date(t-IST)};
 const edBar=()=>{if(!upd)return;const n=nextEd(),left=Math.max(0,n-Date.now()),h=Math.floor(left/36e5),m=Math.floor(left%36e5/6e4);
  $('ed').innerHTML=`<span>${esc(fmtDate(upd))} · <b>${slot(istH(upd))} గంటల ఎడిషన్</b></span><span>తదుపరి అప్‌డేట్ ${slot(istH(n))} గంటలకు (${h} గం ${m} ని)</span>`};
 const ago=t=>{if(!t)return'';const m=Math.round((Date.now()-new Date(t))/6e4);return m<1?'ఇప్పుడే':m<60?`${m} నిమిషాల క్రితం`:m<1440?`${Math.round(m/60)} గంటల క్రితం`:fmtDate(new Date(t))};
