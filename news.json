@@ -1,6 +1,84 @@
 {
- "updated": "2026-12-18T18:00:00+05:30",
+ "updated": "2026-12-18T21:00:00+05:30",
  "items": [
+  {
+   "id": "n17976091200711",
+   "title": "విజయవాడలో దట్టమైన పొగమంచు: రెండో రోజూ విమాన సర్వీసులకు అంతరాయం",
+   "summary": "దట్టమైన పొగమంచు కారణంగా విజయవాడ (గన్నవరం) విమానాశ్రయంలో వరుసగా రెండో రోజు, 18 డిసెంబర్ 2026న, విమానాల రాకపోకలకు అంతరాయం ఏర్పడింది. పలు విమానాలు ఆలస్యంగా నడిచాయి. ప్రయాణికులు బయలుదేరే ముందు విమానయాన సంస్థల నుంచి తాజా సమాచారం తెలుసుకోవాలి.",
+   "cat": "ap",
+   "dist": "vja",
+   "src": "The Hindu (Andhra Pradesh)",
+   "link": "https://www.thehindu.com/news/cities/Vijayawada/fog-disrupts-flight-operations-at-vijayawada-airport-for-second-consecutive-day/article71831804.ece",
+   "img": "",
+   "credit": "",
+   "top": true,
+   "time": "2026-12-18T21:44:40+05:30"
+  },
+  {
+   "id": "n17976091270312",
+   "title": "తెలంగాణలో ప్రపంచ స్థాయి ఎలక్ట్రానిక్స్ తయారీ రంగం: మంత్రి శ్రీధర్ బాబు",
+   "summary": "హైదరాబాద్‌లో కొత్త ఎలక్ట్రానిక్స్ తయారీ కేంద్రాన్ని ఐటీ, పరిశ్రమల శాఖ మంత్రి డి. శ్రీధర్ బాబు 18 డిసెంబర్ 2026న ప్రారంభించారు. తెలంగాణలో ప్రపంచ స్థాయి ఎలక్ట్రానిక్స్ తయారీ వ్యవస్థ రూపుదిద్దుకుంటోందని, దీనితో యువతకు ఉద్యోగ అవకాశాలు పెరుగుతాయని ఆయన అన్నారు.",
+   "cat": "business",
+   "dist": "hyd",
+   "src": "The Hindu (Telangana)",
+   "link": "https://www.thehindu.com/news/cities/Hyderabad/world-class-electronic-manufacturing-ecosystem-evolving-in-telangana-it-minister-sridhar-babu/article71832051.ece",
+   "img": "",
+   "credit": "",
+   "top": true,
+   "time": "2026-12-18T21:44:40+05:30"
+  },
+  {
+   "id": "n17976094128195",
+   "title": "జియాగూడ ఆధునిక కబేళా నిర్మాణానికి రెండోసారి టెండర్లు",
+   "summary": "హైదరాబాద్‌లోని జియాగూడలో ఆధునిక కబేళా (మోడరన్ అబట్టాయిర్) నిర్మాణానికి అధికారులు రెండోసారి టెండర్లు పిలిచారు. మొదటి విడత టెండర్ల తర్వాత పనులు ముందుకు సాగకపోవడంతో, ప్రాజెక్టును త్వరగా ప్రారంభించేందుకు ఈ చర్య తీసుకున్నారు.",
+   "cat": "ts",
+   "dist": "hyd",
+   "src": "The Hindu (Telangana)",
+   "link": "https://www.thehindu.com/news/cities/Hyderabad/tenders-called-a-second-time-for-modern-abattoir-at-jiyaguda/article71830905.ece",
+   "img": "",
+   "credit": "",
+   "top": false,
+   "time": "2026-12-18T21:44:40+05:30"
+  },
+  {
+   "id": "n17976095375916",
+   "title": "భారత్-యూరోపియన్ యూనియన్ స్వేచ్ఛా వాణిజ్య ఒప్పందం అంటే ఏమిటి?",
+   "summary": "భారత్, యూరోపియన్ యూనియన్ మధ్య స్వేచ్ఛా వాణిజ్య ఒప్పందాన్ని 'అన్ని ఒప్పందాలకు తల్లి'గా పిలుస్తున్నారు. దేశ చరిత్రలోనే అత్యంత విస్తృతమైన వాణిజ్య ఒప్పందంగా కేంద్రం దీనిని అభివర్ణించింది. ఇది రెండు ప్రాంతాల మధ్య వ్యాపార, ఆర్థిక సంబంధాలను బలపరుస్తుందని భావిస్తున్నారు.",
+   "cat": "business",
+   "dist": "",
+   "src": "The Hindu (Business)",
+   "link": "https://www.thehindu.com/business/Industry/what-is-the-mother-of-all-deals-with-the-european-union-explained/article71831649.ece",
+   "img": "",
+   "credit": "",
+   "top": false,
+   "time": "2026-12-18T21:44:40+05:30"
+  },
+  {
+   "id": "n17976090215910",
+   "title": "ఏడేళ్ల వయసులో రక్తమార్పిడితో హెచ్‌ఐవీ: బ్రిటన్‌లో ఆండీ పోరాటం",
+   "summary": "పుట్టుకతో హిమోఫీలియాతో బాధపడుతున్న ఆండీకి ఏడేళ్ల వయసులో గ్లాస్గో ఆసుపత్రిలో చికిత్స సమయంలో అమెరికా నుంచి తెప్పించిన కలుషిత రక్తం ఎక్కించారు. దాంతో ఆయనకు హెచ్‌ఐవీ సోకింది. ఆ తర్వాత ఆయన చేసిన పోరాటాన్ని బీబీసీ కథనం వివరించింది.",
+   "cat": "world",
+   "dist": "",
+   "src": "BBC తెలుగు",
+   "link": "https://www.bbc.com/telugu/articles/cky866g31p79o?at_medium=RSS&at_campaign=rss",
+   "img": "",
+   "credit": "",
+   "top": false,
+   "time": "2026-12-18T21:44:40+05:30"
+  },
+  {
+   "id": "n17976091555413",
+   "title": "కోల్‌కతా వరల్డ్ 25కే పరుగులో విజయంపై కెన్యా రన్నర్ లసోయ్ కన్ను",
+   "summary": "కోల్‌కతాలో జరగనున్న వరల్డ్ 25కే పరుగు పందెంలో విజయమే లక్ష్యంగా కెన్యా స్టార్ రన్నర్ లసోయ్ బరిలోకి దిగుతున్నారు.",
+   "cat": "sports",
+   "dist": "",
+   "src": "The Hindu (Sport)",
+   "link": "https://www.thehindu.com/sport/kenyan-ace-lasoi-guns-for-glory-at-world-25k-kolkata/article71831936.ece",
+   "img": "",
+   "credit": "",
+   "top": false,
+   "time": "2026-12-18T21:44:40+05:30"
+  },
   {
    "id": "n17975993969222",
    "title": "హైదరాబాద్ ఇందిరమ్మ ఆటో నగర్ ఫ్లాట్లకు వచ్చే వారం నోటిఫికేషన్",
@@ -11,7 +89,7 @@
    "link": "https://www.thehindu.com/news/cities/Hyderabad/telangana-to-issue-notification-receive-applications-for-indiramma-auto-nagar-flats-in-hyderabad-next-week/article71831039.ece",
    "img": "",
    "credit": "",
-   "top": true,
+   "top": false,
    "time": "2026-12-18T18:50:24+05:30"
   },
   {
@@ -24,7 +102,7 @@
    "link": "https://www.thehindu.com/news/national/andhra-pradesh/hazardous-waste-utilisation-in-andhra-pradesh-rises-to-71-in-three-years-polamreddy-dinesh-reddy/article71830407.ece",
    "img": "",
    "credit": "",
-   "top": true,
+   "top": false,
    "time": "2026-12-18T18:50:24+05:30"
   },
   {
