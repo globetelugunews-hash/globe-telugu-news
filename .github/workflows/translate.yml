@@ -4,8 +4,8 @@ on:
     branches: [main]
     paths: [news.json]
   schedule:
-    # every 20 minutes: catch up on stories that failed earlier (Gemini free tier is often busy)
-    - cron: "5,25,45 * * * *"
+    # once an hour: catch up on stories that failed earlier. Every 20 min used up the Gemini free quota (17 Dec)
+    - cron: "35 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
