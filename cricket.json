@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-18T07:31:39+00:00",
+ "updated": "2026-12-18T09:02:45+00:00",
  "items": [
+  {
+   "id": "c17975845678540",
+   "title": "అడిలైడ్ టెస్టులో సమఉజ్జీగా ఆస్ట్రేలియా, న్యూజిలాండ్ పోరు",
+   "summary": "అడిలైడ్ టెస్టు మొదటి రోజు ఆట ముగిసే సమయానికి ఆస్ట్రేలియా రెండు వికెట్లు కోల్పోయింది. ట్రావిస్ హెడ్ 65 పరుగులతో క్రీజులో ఉండగా, జట్టు ఇంకా 276 పరుగులు వెనుకబడి ఉంది.",
+   "fmt": [
+    "intl",
+    "test"
+   ],
+   "en": {
+    "title": "Adelaide Test finely balanced after opening day action",
+    "summary": "At the close of play on the first day of the Adelaide Test, Australia lost two wickets. Travis Head remained unbeaten on 65 runs, while the team trailed by 276 runs."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567502.html?ex_cid=OTC-RSS",
+   "time": "2026-12-18T08:37:12+00:00",
+   "orig_title": "Nathan Smith and Travis Head leave Adelaide Test evenly poised"
+  },
+  {
+   "id": "c17975845776231",
+   "title": "వెస్ట్ ఇండీస్ విజయం, పాకిస్థాన్‌తో సిరీస్ సమం",
+   "summary": "పాకిస్థాన్‌తో జరిగిన రెండో వన్డేలో హెన్రీ శతకం, క్యాంప్‌బెల్ అర్ధశతకంతో రాణించారు. వీరిద్దరి భాగస్వామ్యంతో వెస్ట్ ఇండీస్ 39 పరుగుల తేడాతో విజయం సాధించి, సిరీస్‌ను సమం చేసింది.",
+   "fmt": [
+    "odi",
+    "intl"
+   ],
+   "en": {
+    "title": "West Indies secures victory to level series against Pakistan",
+    "summary": "In the second ODI against Pakistan, Henry scored a century and Campbelle made 97. Their partnership helped West Indies achieve a 39-run win to level the series."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567532.html?ex_cid=OTC-RSS",
+   "time": "2026-12-18T07:35:33+00:00",
+   "orig_title": "Henry ton, Campbelle 97 help West Indies level series against Pakistan"
+  },
   {
    "id": "c17975791467700",
    "title": "సెంచరీతో చెలరేగిన ప్లిమ్మర్, బంగ్లాదేశ్‌పై న్యూజిలాండ్ విజయం",
@@ -36,6 +70,24 @@
    "link": "https://www.thehindu.com/sport/cricket/ipl-vs-psl-the-cash-fuelled-off-field-battle/article71828486.ece",
    "time": "2026-12-18T02:55:17+00:00",
    "orig_title": "IPL vs. PSL: the cash-fuelled off-field battle"
+  },
+  {
+   "id": "c17975845894172",
+   "title": "ఐపీఎల్ వేలంలో కనీస ధరలు పెంచాలని ఫ్రాంచైజీల డిమాండ్",
+   "summary": "పీఎస్‌ఎల్ లీగ్‌కు విదేశీ ఆటగాళ్లు వెళుతుండటంతో, 2028 వేలానికి ముందు ఐపీఎల్ వేతన విధానాన్ని మార్చాలని ఫ్రాంచైజీ యాజమాన్యాలు కోరుతున్నాయి.",
+   "fmt": [
+    "ipl",
+    "t20",
+    "domestic"
+   ],
+   "en": {
+    "title": "IPL franchises demand higher base prices ahead of auction",
+    "summary": "Team officials are asking for a revised pay structure in the IPL before the 2028 auction because top overseas players are moving to other leagues like the PSL."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567504.html?ex_cid=OTC-RSS",
+   "time": "2026-12-18T02:39:58+00:00",
+   "orig_title": "IPL franchises want base prices raised after PSL poaching raises 'red flag'"
   },
   {
    "id": "c17975340669570",
@@ -640,58 +692,6 @@
    "link": "https://www.thehindu.com/news/national/dry-spell-of-sporting-ties-ends-as-bangladesh-cricketers-set-to-return-to-ipl/article71824457.ece",
    "time": "2026-12-17T04:37:21+00:00",
    "orig_title": "Dry spell of sporting ties ends as Bangladesh cricketers set to return to IPL"
-  },
-  {
-   "id": "c17975371177347",
-   "title": "ఐపీఎల్ 2027 మినీ వేలంలో కొనుగోలు చేసిన ఆటగాళ్లు",
-   "summary": "ఐపీఎల్ 2027 మినీ వేలంలో బెన్ స్టోక్స్ కేకేఆర్ జట్టుకు, షాయ్ హోప్ మరియు షిమ్రాన్ హెట్మెయిర్ ఎస్‌ఆర్‌హెచ్ జట్టుకు, నాథన్ స్మిత్ సీఎస్‌కే జట్టుకు అమ్ముడయ్యారు.",
-   "fmt": [
-    "ipl",
-    "t20",
-    "domestic"
-   ],
-   "en": {
-    "title": "Players sold in the IPL 2027 mini-auction",
-    "summary": "In the IPL 2027 mini-auction, Ben Stokes was bought by KKR, Shai Hope and Shimron Hetmyer by SRH, and Nathan Smith by CSK."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/ipl-2027-mini-auction-updates-in-goa-on-december-16-2026/article71821373.ece",
-   "time": "2026-12-17T02:25:55+00:00",
-   "orig_title": "IPL 2027 mini-auction: Ben Stokes goes to KKR, Shai Hope to SRH; Nathan Smith to CSK"
-  },
-  {
-   "id": "c17975407847150",
-   "title": "డేవిడ్ వార్నర్, కామెరాన్ బాన్క్రాఫ్ట్ అర్ధశతకాలు, అడిలైడ్ స్ట్రైకర్స్ విజయం",
-   "summary": "డేవిడ్ వార్నర్ మరియు కామెరాన్ బాన్క్రాఫ్ట్ అర్ధశతకాలు సాధించినప్పటికీ, రౌఫ్ అడిలైడ్ స్ట్రైకర్స్ విజయాన్ని ఖాయం చేశాడు. కాన్బెర్రాలో జరిగిన మ్యాచ్‌లో మాట్ షార్ట్ అత్యధికంగా എഴുபತ್ತెనిమిది పరుగులు చేశాడు.",
-   "fmt": [
-    "t20",
-    "domestic"
-   ],
-   "en": {
-    "title": "Warner and Bancroft hit fifties as Rauf seals Adelaide Strikers win",
-    "summary": "David Warner and Cameron Bancroft scored fifties, but Rauf secured victory for Adelaide Strikers. Matt Short was the top scorer in Canberra."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567380.html?ex_cid=OTC-RSS",
-   "time": "2026-12-17T00:44:23+00:00",
-   "orig_title": "Warner, Bancroft club fifties but Rauf seals Adelaide Strikers victory"
-  },
-  {
-   "id": "c17975407914351",
-   "title": "న్యూజిలాండ్ బ్యాటింగ్ ఎంచుకుంది, నలుగురు పేసర్లతో బరిలోకి",
-   "summary": "న్యూజిలాండ్ జట్టు తొలుత బ్యాటింగ్ చేయాలని నిర్ణయించుకుంది. ఆస్ట్రేలియా జట్టులో మిచెల్ నెసర్, స్వెప్సన్ తుది జట్టులోకి వచ్చారు.",
-   "fmt": [
-    "intl",
-    "test"
-   ],
-   "en": {
-    "title": "New Zealand opts to bat first with four fast bowlers",
-    "summary": "New Zealand chose to bat first. Michael Neser and Swepson returned to the Australian team for the match."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567383.html?ex_cid=OTC-RSS",
-   "time": "2026-12-17T00:20:44+00:00",
-   "orig_title": "New Zealand bat first, play four quicks; Swepson, Neser in for Australia"
   }
  ]
 }
