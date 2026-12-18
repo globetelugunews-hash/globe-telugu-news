@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-18T09:02:45+00:00",
+ "updated": "2026-12-18T10:00:59+00:00",
  "items": [
+  {
+   "id": "c17975880615180",
+   "title": "సౌతాఫ్రికాపై అజేయంగా నిలిచిన ఓల్లీ రాబిన్సన్",
+   "summary": "సౌతాఫ్రికాతో జరిగిన మ్యాచ్‌లో ఇంగ్లాండ్ ఆటగాడు ఓల్లీ రాబిన్సన్ 47 పరుగులతో అజేయంగా నిలిచాడు. సోనీ బేకర్‌తో కలిసి అతను ముప్పై పరుగులు జోడించగా, ఇంగ్లాండ్ తొలి ఇన్నింగ్స్‌లో 372 పరుగులు సాధించింది.",
+   "fmt": [
+    "intl",
+    "test"
+   ],
+   "en": {
+    "title": "Ollie Robinson stays unbeaten against South Africa",
+    "summary": "England player Ollie Robinson remained not out on 47 against South Africa. He added thirty runs alongside Sonny Baker, helping England reach a first-innings total of 372."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567542.html?ex_cid=OTC-RSS",
+   "time": "2026-12-18T09:12:34+00:00",
+   "orig_title": "Ollie Robinson frustrates South Africa on second morning"
+  },
+  {
+   "id": "c17975881605671",
+   "title": "ట్రావిస్ హెడ్ అర్ధ శతకం, ఆస్ట్రేలియా ఇన్నింగ్స్ నిలకడ",
+   "summary": "న్యూజిలాండ్ 384 పరుగులు సాధించగా, ట్రావిస్ హెడ్ అర్ధ శతకంతో ఆస్ట్రేలియా ఇన్నింగ్స్‌ను నిలబెట్టాడు. ఈ ఇన్నింగ్స్‌లో కొన్ని అదృష్ట, దురదృష్టకర క్షణాలు చోటుచేసుకున్నాయి.",
+   "fmt": [
+    "intl",
+    "test"
+   ],
+   "en": {
+    "title": "Travis Head hits fifty to steady Australia after New Zealand totals 384",
+    "summary": "Travis Head scored a half-century to steady the Australian innings after New Zealand posted 384 runs, with both lucky and unlucky moments occurring during the match."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/australia-vs-new-zealand-second-test-in-adelaide-day-2/article71830496.ece",
+   "time": "2026-12-18T09:05:57+00:00",
+   "orig_title": "AUS vs NZ second Test: Travis Head’s half-century steadies Australia; New Zealand posts 384"
+  },
   {
    "id": "c17975845678540",
    "title": "అడిలైడ్ టెస్టులో సమఉజ్జీగా ఆస్ట్రేలియా, న్యూజిలాండ్ పోరు",
@@ -657,41 +691,6 @@
    "link": "https://www.cricinfo.com/ci/content/story/1567412.html?ex_cid=OTC-RSS",
    "time": "2026-12-17T05:31:39+00:00",
    "orig_title": "CA CEO: Perth pitch lacked 'true characteristics' for the venue"
-  },
-  {
-   "id": "c17975371033385",
-   "title": "రాజస్థాన్ రాయల్స్ జట్టులోనే యశస్వి జైస్వాల్: కుమార సంగక్కర",
-   "summary": "యశస్వి జైస్వాల్ వేరే మార్గాలను అన్వేషించాలని భావించినప్పటికీ, అతను రాజస్థాన్ రాయల్స్ జట్టుపై పూర్తిగా నిబద్ధతతో ఉన్నాడని కుమార సంగక్కర తెలిపారు.",
-   "fmt": [
-    "ipl",
-    "t20"
-   ],
-   "en": {
-    "title": "Yashasvi Jaiswal remains committed to Rajasthan Royals, says Kumar Sangakkara",
-    "summary": "Kumar Sangakkara stated that Yashasvi Jaiswal wanted to explore options, but he is fully committed to the Rajasthan Royals franchise."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567406.html?ex_cid=OTC-RSS",
-   "time": "2026-12-17T04:43:47+00:00",
-   "orig_title": "Sangakkara: Jaiswal 'wanted to explore some options' but is 'fully committed' to Rajasthan Royals"
-  },
-  {
-   "id": "c17975371107506",
-   "title": "ఐపీఎల్ 2027 వేలంలో నలుగురు బంగ్లాదేశ్ క్రికెటర్లకు చోటు",
-   "summary": "బంగ్లాదేశ్ ఆటగాళ్లు తస్కిన్ అహ్మద్, నహిద్ రాణా, హసన్ మహమూద్ మరియు షమీమ్ హొస్సేన్ ఐపీఎల్ 2027 వేలం జాబితాలో చేరారు.",
-   "fmt": [
-    "ipl",
-    "t20",
-    "intl"
-   ],
-   "en": {
-    "title": "Four Bangladesh cricketers added to IPL 2027 auction shortlist",
-    "summary": "Bangladesh players Taskin Ahmed, Nahid Rana, Hasan Mahmud, and Shamim Hossein have been included in the IPL 2027 auction shortlist."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/news/national/dry-spell-of-sporting-ties-ends-as-bangladesh-cricketers-set-to-return-to-ipl/article71824457.ece",
-   "time": "2026-12-17T04:37:21+00:00",
-   "orig_title": "Dry spell of sporting ties ends as Bangladesh cricketers set to return to IPL"
   }
  ]
 }
