@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-18T07:00:00+05:30",
+ "updated": "2026-12-18T08:00:00+05:30",
  "items": [
+  {
+   "id": "n17975626678280",
+   "title": "తెలంగాణలో ఇంటర్ బోర్డు రద్దు ప్రతిపాదన: పాఠశాల విద్యలోకి ఇంటర్మీడియట్",
+   "summary": "తెలంగాణలో ఇంటర్మీడియట్ విద్యను ప్రత్యేక వ్యవస్థగా కాకుండా పాఠశాల విద్యలో కలిపే దిశగా ప్రభుత్వం యోచిస్తోంది. ఇంటర్ బోర్డు రద్దు చేసి, పబ్లిక్ పరీక్షలు సహా బాధ్యతలను ఒకే విద్యా వ్యవస్థ పరిధిలోకి తేవాలన్న ప్రతిపాదనపై చర్చ జరుగుతోంది. ఇది ఇంకా ప్రతిపాదన దశలోనే ఉంది.",
+   "cat": "ts",
+   "dist": "",
+   "src": "BBC తెలుగు",
+   "link": "https://www.bbc.com/telugu/articles/c64gnn2mp3z9o?at_medium=RSS&at_campaign=rss",
+   "img": "",
+   "credit": "",
+   "top": true,
+   "time": "2026-12-18T08:45:39+05:30"
+  },
+  {
+   "id": "n17975628166631",
+   "title": "సాలార్‌జంగ్ మ్యూజియానికి 75 ఏళ్లు: సంపద నుంచి పరిశోధనల వైపు",
+   "summary": "హైదరాబాద్‌లోని సాలార్‌జంగ్ మ్యూజియం ప్రజలకు అందుబాటులోకి వచ్చి 75 ఏళ్లు పూర్తయ్యాయి. 1951 డిసెంబర్‌లో తొలి ప్రధాని జవహర్‌లాల్ నెహ్రూ దీనిని ప్రారంభించారు. అరుదైన కళాఖండాల సంరక్షణతో పాటు, ఇప్పుడు పరిశోధనలకు, కొత్త ఆలోచనలకు వేదికగా మారుతోంది.",
+   "cat": "ts",
+   "dist": "hyd",
+   "src": "The Hindu (Telangana)",
+   "link": "https://www.thehindu.com/news/national/telangana/salar-jung-museum-a-past-of-riches-a-future-of-ideas/article71828643.ece",
+   "img": "",
+   "credit": "",
+   "top": true,
+   "time": "2026-12-18T08:45:39+05:30"
+  },
   {
    "id": "n17975370453236",
    "title": "తిరుపతి ఎస్పీఎంవీవీలో 'బయో మైక్రో ఫ్రాంటియర్స్ 2026' సదస్సు ప్రారంభం",
@@ -11,7 +37,7 @@
    "link": "https://www.thehindu.com/news/national/andhra-pradesh/biomicrofrontiers-2026-begins-at-spmvv-tirupati/article71827810.ece",
    "img": "",
    "credit": "",
-   "top": true,
+   "top": false,
    "time": "2026-12-18T07:41:45+05:30"
   },
   {
@@ -24,7 +50,7 @@
    "link": "https://www.thehindu.com/news/national/andhra-pradesh/vikrama-simhapuri-university-to-help-strengthen-skill-development-in-government-polytechnic-colleges/article71827308.ece",
    "img": "",
    "credit": "",
-   "top": true,
+   "top": false,
    "time": "2026-12-18T07:41:45+05:30"
   },
   {
@@ -37,7 +63,7 @@
    "link": "https://www.thehindu.com/news/national/india-eu-investment-protection-agreement-negotiations-in-final-stages-goyal/article71827694.ece",
    "img": "",
    "credit": "",
-   "top": true,
+   "top": false,
    "time": "2026-12-18T07:41:45+05:30"
   },
   {
