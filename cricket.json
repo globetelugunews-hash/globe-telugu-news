@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-18T06:02:01+00:00",
+ "updated": "2026-12-18T07:31:39+00:00",
  "items": [
+  {
+   "id": "c17975791467700",
+   "title": "సెంచరీతో చెలరేగిన ప్లిమ్మర్, బంగ్లాదేశ్‌పై న్యూజిలాండ్ విజయం",
+   "summary": "మొదటి వన్డేలో బంగ్లాదేశ్ నిర్దేశించిన లక్ష్యాన్ని న్యూజిలాండ్ జట్టు సులభంగా ఛేదించింది. ప్లిమ్మర్ సెంచరీతో రాణించడంతో, కివీస్ జట్టు సిరీస్‌లో ఆధిక్యంలో నిలిచింది.",
+   "fmt": [
+    "odi",
+    "intl",
+    "women"
+   ],
+   "en": {
+    "title": "Plimmer's Century Leads New Zealand to Victory Over Bangladesh",
+    "summary": "New Zealand easily chased the target set by Bangladesh in the opening ODI. Plimmer shined with a century, giving the Kiwi side a series lead."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567530.html?ex_cid=OTC-RSS",
+   "time": "2026-12-18T07:05:24+00:00",
+   "orig_title": "Plimmer century aces chase as New Zealand take 1-0 lead"
+  },
+  {
+   "id": "c17975792952871",
+   "title": "పీఎస్‌ఎల్‌కు విదేశీ ఆటగాళ్ల తరలింపుపై బీసీసీఐ కఠిన నిర్ణయం",
+   "summary": "ఐపీఎల్ ఒప్పందాల తర్వాత పాకిస్థాన్ లీగ్‌కు వెళ్లే విదేశీ ఆటగాళ్లపై బీసీసీఐ చర్యలు తీసుకుంది. ఈ పరిణామంతో ఆ ఆటగాళ్లు ఇకపై భారత క్రికెట్‌లో భాగం కారమని స్పష్టమైంది.",
+   "fmt": [
+    "ipl",
+    "t20",
+    "domestic"
+   ],
+   "en": {
+    "title": "BCCI takes strict action against foreign players moving to PSL",
+    "summary": "The BCCI has reacted strongly to overseas players joining the Pakistan league after committing to the IPL. These individuals will no longer be involved in Indian cricket."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/ipl-vs-psl-the-cash-fuelled-off-field-battle/article71828486.ece",
+   "time": "2026-12-18T02:55:17+00:00",
+   "orig_title": "IPL vs. PSL: the cash-fuelled off-field battle"
+  },
   {
    "id": "c17975340669570",
    "title": "రాయల్ ఛాలెంజర్స్ బెంగళూరు జట్టును కొనుగోలు చేసిన కన్సార్టియం",
@@ -656,41 +692,6 @@
    "link": "https://www.cricinfo.com/ci/content/story/1567383.html?ex_cid=OTC-RSS",
    "time": "2026-12-17T00:20:44+00:00",
    "orig_title": "New Zealand bat first, play four quicks; Swepson, Neser in for Australia"
-  },
-  {
-   "id": "c17975407992212",
-   "title": "ఐపీఎల్‌లో అత్యధిక ధర పలికిన ఇంగ్లాండ్ ఆటగాడిగా సన్నీ బేకర్",
-   "summary": "వర్క్‌లోడ్ భయంతో ఐపీఎల్ వేలానికి రావడానికి మొగ్గు చూపని ఫాస్ట్ బౌలర్ సన్నీ బేకర్, చివరకు రూ. 24 కోట్ల భారీ ధరకు అమ్ముడయ్యారు.",
-   "fmt": [
-    "ipl",
-    "t20",
-    "domestic"
-   ],
-   "en": {
-    "title": "Sonny Baker becomes the highest-paid Englishman in IPL history",
-    "summary": "Fast bowler Sonny Baker was initially hesitant to join the auction due to workload worries, but ultimately secured a massive deal worth 24 crore rupees."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567339.html?ex_cid=OTC-RSS",
-   "time": "2026-12-16T18:36:12+00:00",
-   "orig_title": "How Sonny Baker became the IPL's highest-paid Englishman"
-  },
-  {
-   "id": "c17975408084083",
-   "title": "రోహిత్ భారీ శతకంతో భారత్ విజయం, వెల్లాలగే పోరాటం వ్యర్థం",
-   "summary": "రోహిత్ శర్మ 179 పరుగులతో రాణించడంతో, వెల్లాలగే 94 పరుగులు చేసినప్పటికీ భారత్ విజయం సాధించింది. భారత్ మొత్తం 397 పరుగులు చేసింది.",
-   "fmt": [
-    "odi",
-    "intl"
-   ],
-   "en": {
-    "title": "Rohit century leads India to victory despite Wellalage fight",
-    "summary": "Rohit scored 179 runs to help India secure a win, while Wellalage's 94 runs fell short. India posted a total of 397 runs."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567361.html?ex_cid=OTC-RSS",
-   "time": "2026-12-16T18:15:23+00:00",
-   "orig_title": "Rohit 179 makes it 1-1 after India survive Wellalage scare"
   }
  ]
 }
