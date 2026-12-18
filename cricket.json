@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-18T10:00:59+00:00",
+ "updated": "2026-12-18T10:59:05+00:00",
  "items": [
+  {
+   "id": "c17975915477800",
+   "title": "ముంబై ఇండియన్స్ కు వీడ్కోలు పలికిన కీరన్ పొలార్డ్",
+   "summary": "ముంబై ఇండియన్స్ ఫ్రాంచైజీ తరఫున ఇకపై ఆటగాడిగా బరిలోకి దిగేది లేదని కీరన్ పొలార్డ్ స్పష్టం చేశాడు. అయితే కరీబియన్ ప్రీమియర్ లీగ్ లో ఆడే అవకాశంపై అతను ఎలాంటి స్పష్టత ఇవ్వలేదు.",
+   "fmt": [
+    "ipl",
+    "t20",
+    "domestic"
+   ],
+   "en": {
+    "title": "Kieron Pollard steps away from playing for Mumbai Indians",
+    "summary": "Kieron Pollard announced he will no longer play as a competitor for the Mumbai Indians franchise. However, his participation in future Caribbean Premier League tournaments remains uncertain."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567546.html?ex_cid=OTC-RSS",
+   "time": "2026-12-18T10:01:13+00:00",
+   "orig_title": "Pollard retires from Mumbai Indians franchises as a player"
+  },
   {
    "id": "c17975880615180",
    "title": "సౌతాఫ్రికాపై అజేయంగా నిలిచిన ఓల్లీ రాబిన్సన్",
@@ -674,23 +692,6 @@
     "title": "PCB denies Shadab NOC to play in BBL for Melbourne Stars",
     "summary": "The Pakistan Cricket Board refused to grant a No Objection Certificate for Shadab to play for Melbourne Stars in the Big Bash League because he has exhausted his quota of overseas T20 leagues."
    }
-  },
-  {
-   "id": "c17975370964754",
-   "title": "పెర్త్ టెస్ట్ పిచ్‌పై అసంతృప్తి వ్యక్తం చేసిన క్రికెట్ ఆస్ట్రేలియా సీఈఓ",
-   "summary": "పెర్త్ వేదికగా జరిగిన మొదటి టెస్ట్ మ్యాచ్ పిచ్ తమ మైదానానికి తగినట్లుగా నిజమైన లక్షణాలను చూపించలేదని క్రికెట్ ఆస్ట్రేలియా సీఈఓ తెలిపారు. ఐదు రోజుల్లో కేవలం 26 వికెట్లు మాత్రమే పడినప్పటికీ, ఐసీసీ మ్యాచ్ రిఫరీ ఈ పిచ్‌కు సంతృప్తికరమైన రేటింగ్ ఇచ్చారు.",
-   "fmt": [
-    "test",
-    "intl"
-   ],
-   "en": {
-    "title": "Cricket Australia CEO says Perth pitch lacked true characteristics",
-    "summary": "The Cricket Australia CEO stated that the Perth Test pitch did not show the true characteristics of the venue. Despite only 26 wickets falling over five days, the ICC match referee rated the surface as satisfactory."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567412.html?ex_cid=OTC-RSS",
-   "time": "2026-12-17T05:31:39+00:00",
-   "orig_title": "CA CEO: Perth pitch lacked 'true characteristics' for the venue"
   }
  ]
 }
