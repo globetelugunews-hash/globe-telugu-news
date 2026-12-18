@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-18T10:59:05+00:00",
+ "updated": "2026-12-18T11:54:47+00:00",
  "items": [
+  {
+   "id": "c17975948907910",
+   "title": "బీసీసీఐ పదవుల్లో కొనసాగాలని అధికారులను ఆదేశించిన సుప్రీంకోర్టు",
+   "summary": "బీసీసీఐలో పదవీకాలం ముగియనున్న అధికారులను తదుపరి ఆదేశాలు వచ్చే వరకు విధుల్లోనే కొనసాగాలని సర్వోన్నత న్యాయస్థానం స్పష్టం చేసింది. వైస్ ప్రెసిడెంట్ రాజీవ్ శుక్లాతో పాటు మరికొందరి పదవులను పొడిగించింది.",
+   "fmt": [
+    "domestic"
+   ],
+   "en": {
+    "title": "Supreme Court directs BCCI officials to continue in their roles",
+    "summary": "The Supreme Court has instructed BCCI officials whose tenures are ending, including Vice-President Rajiv Shukla, to remain in office until further orders."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/sc-extends-tenure-of-bcci-office-bearers-whose-terms-are-expiring/article71830902.ece",
+   "time": "2026-12-18T11:33:49+00:00",
+   "orig_title": "SC extends tenure of BCCI office-bearers whose terms are expiring"
+  },
+  {
+   "id": "c17975948998321",
+   "title": "న్యూజిలాండ్ పేసర్ మాట్ ఫిషర్ లీసెస్టర్షైర్ జట్టులోకి ఎంట్రీ",
+   "summary": "న్యూజిలాండ్ ఫాస్ట్ బౌలర్ మాట్ ఫిషర్ టీ20 బ్లాస్ట్ టోర్నమెంట్ కోసం లీసెస్టర్షైర్ జట్టుతో జతకట్టారు. ఇటీవల భారత్ తో జరిగిన వైట్-బాల్ సిరీస్ లో ఈ కివీస్ ఆటగాడు ఆకట్టుకున్నారు.",
+   "fmt": [
+    "t20",
+    "intl",
+    "domestic"
+   ],
+   "en": {
+    "title": "New Zealand fast bowler Matt Fisher joins Leicestershire",
+    "summary": "New Zealand fast bowler Matt Fisher has signed with Leicestershire for the T20 Blast tournament. The Kiwi player recently impressed during the white-ball series against India."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567566.html?ex_cid=OTC-RSS",
+   "time": "2026-12-18T11:33:39+00:00",
+   "orig_title": "New Zealand's Matt Fisher joins Leicestershire for T20 Blast"
+  },
   {
    "id": "c17975915477800",
    "title": "ముంబై ఇండియన్స్ కు వీడ్కోలు పలికిన కీరన్ పొలార్డ్",
@@ -656,42 +690,6 @@
    "link": "https://www.thehindu.com/sport/cricket/mumbai-indians-squad-ipl-auction-2027-full-list-of-players-bought-retained-team-purse/article71825625.ece",
    "time": "2026-12-17T07:13:24+00:00",
    "orig_title": "Mumbai Indians squad, IPL auction 2027: Full list of players bought, retained and more"
-  },
-  {
-   "id": "c17975370763992",
-   "title": "ఐపీఎల్ 2027 వేలంలో తొమ్మిది మంది ఆటగాళ్లను కొనుగోలు చేసిన ఢిల్లీ క్యాపిటల్స్",
-   "summary": "ఐపీఎల్ 2027 వేలంలో ఢిల్లీ క్యాపిటల్స్ తొమ్మిది ఆటగాళ్లను కొనుగోలు చేసింది. ఈ వేలం ముగిసే సమయానికి ఆ జట్టు వద్ద రెండు కోట్ల డెబ్బై లక్షల రూపాయల మొత్తం మిగిలి ఉంది.",
-   "fmt": [
-    "ipl",
-    "t20",
-    "domestic"
-   ],
-   "en": {
-    "title": "Delhi Capitals acquired nine players at the IPL 2027 auction",
-    "summary": "Delhi Capitals bought nine players during the IPL 2027 auction. The franchise finished the event with two crore and seventy lakh rupees remaining in its purse."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/delhi-capitals-squad-ipl-auction-2027-full-list-of-players-bought-retained-team-remaining-purse/article71825775.ece",
-   "time": "2026-12-17T06:21:33+00:00",
-   "orig_title": "DC squad, IPL auction 2027: Full list of players bought, retained and more"
-  },
-  {
-   "id": "c17975370883583",
-   "title": "మెల్‌బోర్న్ స్టార్స్ తరఫున ఆడటానికి షాదాబ్‌కు ఎన్‌ఓసీ నిరాకరించిన పీసీబీ",
-   "summary": "The Pakistan Cricket Board refused to grant a No Objection Certificate for Shadab to play for Melbourne Stars in the Big Bash League because he has exhausted his quota of overseas T20 leagues.",
-   "fmt": [
-    "t20",
-    "domestic",
-    "intl"
-   ],
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567362.html?ex_cid=OTC-RSS",
-   "time": "2026-12-17T05:58:35+00:00",
-   "orig_title": "PCB denies Shadab NOC to play in BBL for Melbourne Stars",
-   "en": {
-    "title": "PCB denies Shadab NOC to play in BBL for Melbourne Stars",
-    "summary": "The Pakistan Cricket Board refused to grant a No Objection Certificate for Shadab to play for Melbourne Stars in the Big Bash League because he has exhausted his quota of overseas T20 leagues."
-   }
   }
  ]
 }
