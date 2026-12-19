@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-19T08:02:27+00:00",
+ "updated": "2026-12-19T08:53:48+00:00",
  "items": [
+  {
+   "id": "c17976704304120",
+   "title": "తడ హోరులో సిరీస్ విజేత తేల్చే పోరు: శ్రీలంక మార్పులు, భారత్ యథాతథం",
+   "summary": "అహ్మదాబాద్‌లో నిర్ణయాత్మక వన్డే పోరులో శ్రీలంక జట్టు అవిష్కా ఫెర్నాండో స్థానంలో కమిందు మెండిస్‌ను బరిలోకి దింపింది. గత మ్యాచ్‌లో విజయం సాధించిన భారత జట్టు మాత్రం ఎలాంటి మార్పులు లేకుండా అదే పదిహేకొకరితో ఆడుతోంది.",
+   "fmt": [
+    "odi",
+    "intl"
+   ],
+   "en": {
+    "title": "India keeps unchanged XI for series decider; Sri Lanka brings in Mendis",
+    "summary": "For the ODI series decider in Ahmedabad, Sri Lanka replaced Avishka Fernando with Kamindu Mendis in their lineup. Meanwhile, India fielded the exact same playing eleven that won their previous encounter."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567650.html?ex_cid=OTC-RSS",
+   "time": "2026-12-19T08:22:34+00:00",
+   "orig_title": "Unchanged India field in ODI series decider; Sri Lanka bring in Kamindu Mendis"
+  },
   {
    "id": "c17976673493860",
    "title": "అడిలైడ్‌లో హెడ్ అద్భుత శతకం, ఉత్కంఠగా టెస్ట్ మ్యాచ్",
@@ -139,6 +156,58 @@
    "link": "https://www.thehindu.com/sport/cricket/a-good-opportunity-to-win-odi-series-in-india-sri-lanka-captain-kusal-mendis/article71831431.ece",
    "time": "2026-12-18T13:35:39+00:00",
    "orig_title": "A good opportunity to win ODI series in India: Sri Lanka captain Kusal Mendis"
+  },
+  {
+   "id": "c17976704376361",
+   "title": "శ్రీలంక వన్డే సిరీస్‌లో ప్రయోగాలు చేస్తున్న టీమిండియా",
+   "summary": "శ్రీలంకతో జరుగుతున్న వన్డే సిరీస్‌లో భాగంగా శ్రేయస్ అయ్యర్ స్థానంలో ఇషాన్ కిషన్‌ను నాలుగో స్థానంలో ఆడిస్తూ టీమిండియా కొత్త కాంబినేషన్లను పరిశీలిస్తోందని సహాయక కోచ్ సూచించారు.",
+   "fmt": [
+    "odi",
+    "intl"
+   ],
+   "en": {
+    "title": "Team India experimenting with squad combinations in Sri Lanka ODI series",
+    "summary": "The team management indicated that India is testing various player combinations by playing Ishan Kishan at number four instead of Shreyas Iyer in the ongoing ODI series against Sri Lanka."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/ind-vs-sl-odis-bahutule-hints-at-india-trying-out-different-players-and-combinations/article71831472.ece",
+   "time": "2026-12-18T13:31:32+00:00",
+   "orig_title": "IND vs SL ODIs: Bahutule hints at India trying out different players and combinations"
+  },
+  {
+   "id": "c17976704444882",
+   "title": "భారత్, శ్రీలంక మూడో వన్డే కోసం సిద్దం",
+   "summary": "భారత్, శ్రీలంక జట్ల మధ్య ఆఖరి వన్డే మ్యాచ్ జరగనుంది. ప్రపంచ కప్ ఏడాదిలో భారత్ జట్టు కూర్పుపై సందేహాలు ఉండగా, శ్రీలంక యువ బ్యాటింగ్ బలంతో ఉత్సాహంగా బరిలోకి దిగుతోంది.",
+   "fmt": [
+    "odi",
+    "intl"
+   ],
+   "en": {
+    "title": "India and Sri Lanka ready for the third ODI decider",
+    "summary": "India and Sri Lanka are set to play the final ODI match. As India faces questions over its squad in a World Cup year, Sri Lanka enters with a confident young batting lineup."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/a-tantalising-decider-awaits-india-and-sri-lanka-in-the-third-odi/article71831416.ece",
+   "time": "2026-12-18T13:22:42+00:00",
+   "orig_title": "A tantalising decider awaits India and Sri Lanka in the third ODI"
+  },
+  {
+   "id": "c17976704514953",
+   "title": "జహీర్ ఖాన్ వద్ద నేర్చుకోవడానికి ఉత్సాహంగా ఉన్న పేసర్ అవేష్ ఖాన్",
+   "summary": "మోకాలి శస్త్రచికిత్స కారణంగా దేశవాలీ క్రికెట్ కోల్పోవడంతో గత ఐపీఎల్‌లో తన ప్రదర్శన దెబ్బతిన్నట్లు అవేష్ ఖాన్ తెలిపాడు. జహీర్ ఖాన్ నుంచి మరిన్ని మెలకువలు నేర్చుకోవడానికి ఆత్రుతగా ఉన్నట్లు వెల్లడించాడు.",
+   "fmt": [
+    "ipl",
+    "t20",
+    "domestic"
+   ],
+   "en": {
+    "title": "Fast bowler Avesh Khan keen to learn under Zaheer Khan",
+    "summary": "Avesh Khan stated that missing domestic cricket due to knee surgery affected his performance in the previous IPL. He expressed excitement about learning further skills from Zaheer Khan."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/avesh-khan-chennai-super-kings-interview-ipl-2027-auction/article71831371.ece",
+   "time": "2026-12-18T13:13:00+00:00",
+   "orig_title": "Super King Avesh eager to resume learning from Zaheer"
   },
   {
    "id": "c17975995791390",
@@ -364,6 +433,24 @@
    "link": "https://www.cricinfo.com/ci/content/story/1567530.html?ex_cid=OTC-RSS",
    "time": "2026-12-18T07:05:24+00:00",
    "orig_title": "Plimmer century aces chase as New Zealand take 1-0 lead"
+  },
+  {
+   "id": "c17976704747484",
+   "title": "ఐపీఎల్ 2027 మినీ వేలంలో అమ్ముడైన మరియు అమ్ముడుపోని ఆటగాళ్ల జాబితా",
+   "summary": "ఐపీఎల్ 2027 మినీ వేలంలో పది ఫ్రాంచైజీలు మొత్తం 68 మంది ఆటగాళ్లను దక్కించుకున్నాయి. ఈ వేలం కోసం జట్లు సంయుక్తంగా రూ. 223.20 కోట్లు వెచ్చించగా, ముంబై ఇండియన్స్ జట్టు మతిషా పతీరానాను అత్యధిక ధరకు కొనుగోలు చేసింది.",
+   "fmt": [
+    "ipl",
+    "t20",
+    "domestic"
+   ],
+   "en": {
+    "title": "List of sold and unsold players in the IPL 2027 auction",
+    "summary": "During the IPL 2027 mini auction, ten franchises picked a total of 68 players by spending a combined 223.20 crore rupees. Matheesha Pathirana was signed by the Mumbai Indians for the highest amount."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/ipl-auction-2027-list-of-sold-unsold-players-indian-premier-league/article71821815.ece",
+   "time": "2026-12-18T05:28:37+00:00",
+   "orig_title": "IPL 2027 auction: List of sold, unsold players"
   },
   {
    "id": "c17975792952871",
@@ -603,94 +690,6 @@
    "en": {
     "title": "Ishan Kishan praises Mohd. Siraj for his mental fortitude in win over Sri Lanka in second ODI",
     "summary": "Following the victory in the second ODI against Sri Lanka, Ishan Kishan lauded Mohammad Siraj for his exceptional mental fortitude, as reported by The Hindu cricket news."
-   }
-  },
-  {
-   "id": "c17975271058413",
-   "title": "పంజాబ్ కింగ్స్ తరఫున రాణించాలని భావిస్తున్న దహియా",
-   "summary": "గత సీజన్లో సవాళ్లను ఎదుర్కొన్న దహియా, ఐపీఎల్ వేలం తర్వాత పంజాబ్ కింగ్స్ జట్టుకు అద్భుతమైన ప్రదర్శన అందించాలని ఉత్సాహంగా ఉన్నారు.",
-   "fmt": [
-    "ipl",
-    "t20",
-    "domestic"
-   ],
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/after-a-challenging-maiden-stint-dahiya-keen-to-deliver-for-pbks/article71827604.ece",
-   "time": "2026-12-17T14:06:40+00:00",
-   "orig_title": "IPL auction: After a challenging maiden stint, Dahiya keen to deliver for Punjab Kings",
-   "en": {
-    "title": "IPL auction: After a challenging maiden stint, Dahiya keen to deliver for Punjab Kings",
-    "summary": "Having faced challenges in the previous season, Dahiya is enthusiastic about delivering a stellar performance for the Punjab Kings following the IPL auction."
-   }
-  },
-  {
-   "id": "c17975271287134",
-   "title": "రాజస్థాన్ రాయల్స్ జట్టులోకి యువ క్రికెటర్ వికల్ప్",
-   "summary": "రాజస్థాన్ ఫ్రాంచైజీ మినీ వేలంలో యువ సంచలనం వికల్ప్‌ను రెండు కోట్ల అరవై లక్షల రూపాయలకు కొనుగోలు చేసింది. ఈ ఆటగాడు ఐపీఎల్ సవాలును ఎదుర్కొనేందుకు సిద్ధమవుతున్నాడు.",
-   "fmt": [
-    "ipl",
-    "t20",
-    "domestic"
-   ],
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/teen-star-vikalp-looks-forward-to-ipl-challenge-in-rr-colours/article71827558.ece",
-   "time": "2026-12-17T14:04:04+00:00",
-   "orig_title": "Teen star Vikalp looks forward to IPL challenge in RR colours",
-   "en": {
-    "title": "Teen star Vikalp looks forward to IPL challenge in RR colours",
-    "summary": "The Rajasthan franchise bought teenage sensation Vikalp for 2 crore 60 lakh rupees in the mini-auction. The player is gearing up to face the upcoming IPL challenge."
-   }
-  },
-  {
-   "id": "c17975271837725",
-   "title": "ఐపీఎల్ మినీ వేలంలో రికార్డు ధరలు, దేశవాళీ ఆటగాళ్లకు నిరాశ",
-   "summary": "లక్నో సూపర్ జెయింట్స్ తరఫున సీనియర్ దేశవాళీ క్రికెట్ ఆడకపోయినా ఒక ఆటగాడు భారీ ధరకు అమ్ముడయ్యారు. ఐపీఎల్ మినీ వేలంలో రికార్డు ధరలు పలికినప్పటికీ, దేశవాళీ ప్రదర్శన చేసిన కొందరికి మాత్రం కొనుగోలుదారులు దక్కలేదు.",
-   "fmt": [
-    "ipl",
-    "t20",
-    "domestic"
-   ],
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/ipl-mini-auction-record-bids-but-domestic-performers-dont-find-takers/article71827140.ece",
-   "time": "2026-12-17T14:01:05+00:00",
-   "orig_title": "IPL mini auction: record bids... but domestic performers don’t find takers",
-   "en": {
-    "title": "IPL mini auction: record bids... but domestic performers don’t find takers",
-    "summary": "A player fetched a massive price despite not playing senior domestic cricket for Lucknow Super Giants. Although the IPL mini-auction saw record bids, several strong domestic performers went unsold."
-   }
-  },
-  {
-   "id": "c17975272061236",
-   "title": "మార్నస్ లాబుషేన్ అద్భుత ప్రదర్శన, హోబర్ట్ జట్టుపై గెలిచిన బ్రిస్బేన్",
-   "summary": "ఆల్ రౌండ్ ప్రతిభతో రాణించిన మార్నస్ లాబుషేన్ కారణంగా హోబర్ట్ హరికేన్స్ జట్టుపై బ్రిస్బేన్ హీట్ విజయం సాధించింది. ఈ మ్యాచ్‌లో హోబర్ట్ ఆటగాళ్లు గాయాలపాలయ్యారు.",
-   "fmt": [
-    "t20",
-    "domestic"
-   ],
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567473.html?ex_cid=OTC-RSS",
-   "time": "2026-12-17T13:25:07+00:00",
-   "orig_title": "All-round Labuschagne stars for Heat as wounded Hurricanes go down",
-   "en": {
-    "title": "All-round Labuschagne stars for Heat as wounded Hurricanes go down",
-    "summary": "Brisbane Heat secured a victory over the Hobart Hurricanes, driven by Marnus Labuschagne's all-round performance during a match where Hobart players sustained injuries."
-   }
-  },
-  {
-   "id": "c17975251466112",
-   "title": "లబుషేన్ ఆల్‌రౌండ్ షో: హరికేన్స్‌పై హీట్ గెలుపు",
-   "summary": "బిగ్ బాష్ లీగ్‌లో బ్రిస్బేన్ హీట్ తరఫున మార్నస్ లబుషేన్ బ్యాట్, బంతితో రాణించాడు. బెవాన్ జేకబ్స్, గురిందర్ సంధు కూడా కీలక పాత్ర పోషించారు. ఓవెన్, మెరెడిత్ గాయపడటంతో హరికేన్స్ ఓడిపోయింది.",
-   "fmt": [
-    "t20",
-    "domestic"
-   ],
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567473.html",
-   "time": "2026-12-17T13:25:07+00:00",
-   "orig_title": "All-round Labuschagne stars for Heat as wounded Hurricanes go down",
-   "en": {
-    "title": "All-round Labuschagne stars for Heat as wounded Hurricanes go down",
-    "summary": "Marnus Labuschagne starred with both bat and ball for Brisbane Heat in the Big Bash League. Beavan Jacobs and Gurinder Sandhu also played key roles, while injuries to Owen and Meredith contributed to the Hurricanes' defeat."
    }
   }
  ]
