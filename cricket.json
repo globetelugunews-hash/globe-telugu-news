@@ -1,6 +1,145 @@
 {
- "updated": "2026-12-19T07:11:36+00:00",
+ "updated": "2026-12-19T08:02:27+00:00",
  "items": [
+  {
+   "id": "c17976673493860",
+   "title": "అడిలైడ్‌లో హెడ్ అద్భుత శతకం, ఉత్కంఠగా టెస్ట్ మ్యాచ్",
+   "summary": "మూడో రోజు టీ విరామ సమయానికి ఆస్ట్రేలియా ఏడు వికెట్లు కోల్పోయి 94 పరుగులు వెనుకంజలో ఉంది. నాథన్ స్మిత్ పోరాటంతో టెస్ట్ మ్యాచ్ సమఉజ్జీగా నిలిచింది.",
+   "fmt": [
+    "test",
+    "intl"
+   ],
+   "en": {
+    "title": "Head scores brilliant century in Adelaide as Test remains balanced",
+    "summary": "At tea on day three, Australia lost seven wickets and trailed by 94 runs, keeping the Test match evenly poised thanks to Nathan Smith."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567624.html?ex_cid=OTC-RSS",
+   "time": "2026-12-19T05:35:40+00:00",
+   "orig_title": "Head hits fifth Adelaide century but Nathan Smith keeps Test in the balance"
+  },
+  {
+   "id": "c17976673563361",
+   "title": "గాయాల కారణంగా బిబిఎల్ టోర్నీకి మిచెల్ ఓవెన్, రిలే మెరిడిత్ దూరం",
+   "summary": "హోబర్ట్ హరికేన్స్ తరఫున ఆడుతున్న మిచెల్ ఓవెన్ కాలి మణికట్టు గాయంతో, రిలే మెరిడిత్ భుజం గాయంతో బిగ్ బాష్ లీగ్ మిగతా మ్యాచ్‌లకు దూరమయ్యే అవకాశాలున్నాయి.",
+   "fmt": [
+    "t20",
+    "domestic"
+   ],
+   "en": {
+    "title": "Mitchell Owen and Riley Meredith set to miss remaining BBL matches due to injuries",
+    "summary": "Hobart Hurricanes players Mitchell Owen and Riley Meredith are likely to miss the rest of the Big Bash League season after sustaining ankle and shoulder injuries respectively during their opening match against Brisbane Heat."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567632.html?ex_cid=OTC-RSS",
+   "time": "2026-12-19T05:00:29+00:00",
+   "orig_title": "Owen and Meredith likely to miss rest of the BBL through injury"
+  },
+  {
+   "id": "c17976673633332",
+   "title": "మిడిల్సెక్స్ కౌంటీకి జరిమానా విధించిన క్రికట్ బోర్డు",
+   "summary": "గతంలో సీఈఓగా పనిచేసిన వ్యక్తి ప్రవర్తనా నియమావళిని ఉల్లంఘించడంతో మిడిల్సెక్స్ సంస్థకు జరిమానా దక్కింది. జూనియర్ ఉద్యోగుల పట్ల ఆయన అమర్యాదగా ప్రవర్తించినట్లు తేలింది.",
+   "fmt": [
+    "domestic"
+   ],
+   "en": {
+    "title": "Middlesex penalized following former chief executive's misconduct",
+    "summary": "Middlesex faced a fine after their former chief executive was found guilty of misconduct involving junior employees."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567607.html?ex_cid=OTC-RSS",
+   "time": "2026-12-18T18:23:50+00:00",
+   "orig_title": "Middlesex fined after former chief executive found guilty of misconduct"
+  },
+  {
+   "id": "c17976673706173",
+   "title": "రైల్వేస్ ఆటగాడు రషాన్ బేకర్ ఐపీఎల్ అనుభవంపై ఆసక్తి",
+   "summary": "ఆషెస్ సిరీస్‌కు ముందు టీ20 క్రికెట్ ఆడాలనే తన నిర్ణయం వెనుక కారణాలను ఇంగ్లండ్ పేసర్ రషాన్ బేకర్ వెల్లడించారు. భవిష్యత్తు టెస్ట్ సిరీస్‌ల కోసం ఐపీఎల్ నుంచి కొత్త విషయాలు నేర్చుకోవాలని ఆయన భావిస్తున్నారు.",
+   "fmt": [
+    "intl",
+    "ipl",
+    "t20",
+    "test"
+   ],
+   "en": {
+    "title": "Baker excited for IPL experience ahead of Ashes",
+    "summary": "England fast bowler Rashan Baker explained his decision to play T20 cricket ahead of a major Test summer, looking forward to valuable learnings from the IPL for the upcoming Ashes."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567605.html?ex_cid=OTC-RSS",
+   "time": "2026-12-18T18:12:15+00:00",
+   "orig_title": "Baker looks forward to 'phenomenal' IPL learnings ahead of the 2027 Ashes"
+  },
+  {
+   "id": "c17976673779794",
+   "title": "ఇస్లామాబాద్ యునైటెడ్‌తో చాప్మాన్ ఒప్పందం; సుల్తాన్స్ కెప్టెన్‌గా టర్నర్ కొనసాగింపు",
+   "summary": "ఇస్లామాబాద్ యునైటెడ్ జట్టుతో మార్క్ చాప్మాన్ ఒక సంవత్సరానికి ఒప్పందం కుదుర్చుకున్నారు. ముల్తాన్ సుల్తాన్స్ జట్టుకు టర్నర్ కెప్టెన్‌గా యథావిధిగా కొనసాగుతున్నారు.",
+   "fmt": [
+    "t20",
+    "domestic"
+   ],
+   "en": {
+    "title": "Chapman extends stay with Islamabad United; Turner retained as Sultans captain",
+    "summary": "Mark Chapman signed a one-year deal with Islamabad United. Turner has been retained as the captain of the Sultans."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567599.html?ex_cid=OTC-RSS",
+   "time": "2026-12-18T15:35:13+00:00",
+   "orig_title": "Chapman stays with United; Turner retained as Sultans captain"
+  },
+  {
+   "id": "c17976673850975",
+   "title": "మార్ష్ వివాదంపై మద్దతు పలికిన సీఏ చీఫ్ టాడ్ గ్రీన్ బర్గ్",
+   "summary": "ఐపీఎల్ వర్సెస్ పీఎస్ఎల్ వివాదం నేపథ్యంలో మిచెల్ మార్ష్‌కు క్రికెట్ ఆస్ట్రేలియా అధిపతి మద్దతు తెలిపారు. ఇలాంటి సవాళ్లు భవిష్యత్తులో మరింత వస్తాయని, వాటిని ఎదుర్కొనేందుకు సిద్ధంగా ఉండాలని ఆయన పేర్కొన్నారు.",
+   "fmt": [
+    "t20",
+    "intl"
+   ],
+   "en": {
+    "title": "CA chief Todd Greenberg backs Marsh amid IPL and PSL row",
+    "summary": "Cricket Australia head Todd Greenberg offered support to Mitchell Marsh amidst the IPL versus PSL conflict. He stated that similar challenges will likely increase and they must stay prepared for them."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567596.html?ex_cid=OTC-RSS",
+   "time": "2026-12-18T15:07:04+00:00",
+   "orig_title": "CA chief offers support to Marsh amid IPL vs PSL power struggle"
+  },
+  {
+   "id": "c17976673919856",
+   "title": "మార్కో జాన్సెన్ ఐపీఎల్ ప్రదర్శన టెస్ట్ క్రికెట్ పై ప్రభావం చూపిందని పీటర్సన్ వ్యాఖ్య",
+   "summary": "ఐపీఎల్ గురించి వస్తున్న ఊహాగానాల వల్ల మార్కో జాన్సెన్ టెస్ట్ ప్రదర్శన చెడిపోయిందని కెవిన్ పీటర్సన్ తెలిపారు.",
+   "fmt": [
+    "test",
+    "ipl",
+    "t20",
+    "intl"
+   ],
+   "en": {
+    "title": "Pietersen claims IPL speculation negatively impacted Jansen's Test form",
+    "summary": "Kevin Pietersen stated that ongoing speculation about the IPL has negatively affected Marco Jansen's performance in Test matches."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567583.html?ex_cid=OTC-RSS",
+   "time": "2026-12-18T13:56:18+00:00",
+   "orig_title": "Pietersen: Jansen IPL speculation has affected his Test performance"
+  },
+  {
+   "id": "c17976673988707",
+   "title": "భారత్‌లో వన్డే సిరీస్ గెలిచేందుకు ఇది మంచి అవకాశం: కుశాల్ మెండిస్",
+   "summary": "ప్రపంచంలోని అత్యుత్తమ జట్లతో సమానంగా తలపడేలా జట్టులో నూతన విశ్వాసాన్ని నింపడంలో కోచ్ గ్యారీ కిర్స్టన్ పాత్ర కీలకమని శ్రీలంక కెప్టెన్ కుశాల్ మెండిస్ అభిప్రాయపడ్డారు.",
+   "fmt": [
+    "intl",
+    "odi"
+   ],
+   "en": {
+    "title": "Great chance to win ODI series in India, says captain Kusal Mendis",
+    "summary": "Sri Lanka captain Kusal Mendis stated that head coach Gary Kirsten played a crucial role in helping the team believe they can compete equally with top global teams."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/a-good-opportunity-to-win-odi-series-in-india-sri-lanka-captain-kusal-mendis/article71831431.ece",
+   "time": "2026-12-18T13:35:39+00:00",
+   "orig_title": "A good opportunity to win ODI series in India: Sri Lanka captain Kusal Mendis"
+  },
   {
    "id": "c17975995791390",
    "title": "అహ్మదాబాద్‌లో జరిగే నిర్ణయాత్మక మ్యాచ్‌లో చరిత్ర సృష్టించేందుకు శ్రీలంక ఉత్సాహం",
@@ -552,140 +691,6 @@
    "en": {
     "title": "All-round Labuschagne stars for Heat as wounded Hurricanes go down",
     "summary": "Marnus Labuschagne starred with both bat and ball for Brisbane Heat in the Big Bash League. Beavan Jacobs and Gurinder Sandhu also played key roles, while injuries to Owen and Meredith contributed to the Hurricanes' defeat."
-   }
-  },
-  {
-   "id": "c17975299248043",
-   "title": "తన సామర్థ్యాలపైనే నమ్మకం ఉంచడం చాలా ముఖ్యం: జగదీశన్",
-   "summary": "ప్రస్తుత క్షణంపై దృష్టిసారించి, మైదానంలో జోన్ లో ఉండటమే ముఖ్యమని తమిళనాడు వికెట్ కీపర్ బ్యాటర్ జగదీశన్ అభిప్రాయపడ్డారు. తన సామర్థ్యాలకు తగినట్లుగా ఆడటమే కీలకమని ఆయన తెలిపారు.",
-   "fmt": [
-    "domestic"
-   ],
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/important-to-stick-to-what-im-capable-of-jagadeesan/article71827115.ece",
-   "time": "2026-12-17T12:43:01+00:00",
-   "orig_title": "Important to stick to what I’m capable of: Jagadeesan",
-   "en": {
-    "title": "Important to stick to what I’m capable of: Jagadeesan",
-    "summary": "Tamil Nadu wicketkeeper-batter Jagadeesan expressed that it is crucial to focus on the present moment and stay in the zone on the field, emphasizing the importance of sticking to his capabilities."
-   }
-  },
-  {
-   "id": "c17975299339214",
-   "title": "శ్రీలంకపై రెండో వన్డే విజయంలో చెలరేగిన రోహిత్ శర్మ, సిరాజ్",
-   "summary": "శ్రీలంకతో జరిగిన రెండో వన్డే మ్యాచ్‌లో భారత జట్టు విజయం సాధించింది. రోహిత్ శర్మ అద్భుత బ్యాటింగ్ ప్రదర్శన, సిరాజ్ కీలక ప్రదర్శనతో భారత్ విజయం సాధించడంలో కీలకపాత్ర పోషించారు.",
-   "fmt": [
-    "odi",
-    "intl"
-   ],
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/rohits-batting-masterclass-and-sirajs-big-heart-lights-up-indias-win-in-the-second-odi-against-sri-lanka/article71826474.ece",
-   "time": "2026-12-17T11:54:28+00:00",
-   "orig_title": "Rohit’s batting masterclass and Siraj’s big heart lights up India’s win in the second ODI against Sri Lanka",
-   "en": {
-    "title": "Rohit’s batting masterclass and Siraj’s big heart lights up India’s win in the second ODI against Sri Lanka",
-    "summary": "The Indian team secured a victory in the second ODI against Sri Lanka. Rohit Sharma's masterclass batting and Siraj's crucial performance played pivotal roles in India's win."
-   }
-  },
-  {
-   "id": "c17975299413575",
-   "title": "గ్లౌసెస్టర్‌షైర్ హెడ్ కోచ్ పదవి నుంచి మార్క్ అల్లేన్ నిష్క్రమణ",
-   "summary": "గ్లౌసెస్టర్‌షైర్ క్రికెట్ జట్టు హెడ్ కోచ్ బాధ్యతల నుంచి మార్క్ అల్లేన్ తప్పుకున్నారు. గతంలో కెప్టెన్‌గా వ్యవహరించిన ఆయన, ఈ ఏడాది క్లబ్‌కు ఛాంపియన్‌షిప్‌లో ఆఖరి స్థానం దక్కడంతో ఈ నిర్ణయం తీసుకున్నారు.",
-   "fmt": [
-    "domestic"
-   ],
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567453.html?ex_cid=OTC-RSS",
-   "time": "2026-12-17T10:20:55+00:00",
-   "orig_title": "Mark Alleyne departs as Gloucestershire head coach",
-   "en": {
-    "title": "Mark Alleyne departs as Gloucestershire head coach",
-    "summary": "Mark Alleyne has stepped down from his role as head coach of the Gloucestershire cricket team. The former captain made this decision after the club finished last in the Championship this year."
-   }
-  },
-  {
-   "id": "c17975251520073",
-   "title": "గ్లౌస్టర్‌షైర్ హెడ్ కోచ్ పదవి నుంచి మార్క్ అలెయిన్ నిష్క్రమణ",
-   "summary": "ఇంగ్లాండ్ కౌంటీ జట్టు గ్లౌస్టర్‌షైర్ హెడ్ కోచ్ మార్క్ అలెయిన్ పదవి నుంచి తప్పుకున్నారు. 2024లో టీ20 బ్లాస్ట్ టైటిల్ అందించినా, ఈ ఏడాది కౌంటీ ఛాంపియన్‌షిప్‌లో జట్టు చివరి స్థానంలో నిలిచింది.",
-   "fmt": [
-    "domestic"
-   ],
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567453.html",
-   "time": "2026-12-17T10:20:55+00:00",
-   "orig_title": "Mark Alleyne departs as Gloucestershire head coach",
-   "en": {
-    "title": "Mark Alleyne departs as Gloucestershire head coach",
-    "summary": "English county side Gloucestershire's head coach Mark Alleyne has stepped down. Despite leading them to the T20 Blast title in 2024, the team finished at the bottom of the County Championship this season."
-   }
-  },
-  {
-   "id": "c17975299539596",
-   "title": "ఆస్ట్రేలియాతో రెండో టెస్టు: న్యూజిలాండ్ తొలి రోజు ఆట ముగిసేసరికి 240/4",
-   "summary": "ఆస్ట్రేలియాతో జరుగుతున్న రెండో టెస్టులో టాస్ గెలిచి బ్యాటింగ్‌కు దిగిన న్యూజిలాండ్ మొదటి రోజు ఆట ముగిసే సమయానికి నాలుగు వికెట్ల నష్టానికి 240 పరుగులు చేసింది. డేరియల్ మిచెల్, టామ్ బ్లండెల్ క్రీజులో ఉన్నారు.",
-   "fmt": [
-    "intl",
-    "test"
-   ],
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/australia-vs-new-zealand-second-test-in-adelaide-day-1/article71826602.ece",
-   "time": "2026-12-17T10:00:52+00:00",
-   "orig_title": "AUS vs NZ second Test: New Zealand off to a confident start; Starc’s strikes bring Australia back",
-   "en": {
-    "title": "AUS vs NZ second Test: New Zealand off to a confident start; Starc’s strikes bring Australia back",
-    "summary": "Winning the toss and electing to bat in the second Test against Australia, New Zealand reached 240 for 4 at the end of the first day, with Daryl Mitchell and Tom Blundell at the crease."
-   }
-  },
-  {
-   "id": "c17975299612177",
-   "title": "ఇరవై ఒక్క ఏళ్ల తర్వాత ఐర్లాండ్‌లో భారత మహిళల జట్టు పర్యటన",
-   "summary": "భారత మహిళల క్రికెట్ జట్టు ఇరవై ఒక సంవత్సరాల కాలం తర్వాత తొలిసారిగా ఐర్లాండ్‌లో పర్యటించనుంది. రెండు వేల ఇరవై ఏడవ సంవత్సరంలో ఈ చారిత్రాత్మక సిరీస్ జరగనుందని నిర్ధారణ అయింది.",
-   "fmt": [
-    "intl",
-    "women",
-    "t20"
-   ],
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/ireland-to-host-india-women-for-first-time-in-21-years-in-landmark-2027-series/article71826478.ece",
-   "time": "2026-12-17T09:15:01+00:00",
-   "orig_title": "Ireland to host India women for first time in 21 years in landmark 2027 series",
-   "en": {
-    "title": "Ireland to host India women for first time in 21 years in landmark 2027 series",
-    "summary": "The Indian women's cricket team will tour Ireland for the first time in 21 years. It has been confirmed that this landmark series will take place in the year 2027."
-   }
-  },
-  {
-   "id": "c17975341560084",
-   "title": "ఆస్ట్రేలియాతో టెస్టులో న్యూజిలాండ్ ఆధిపత్యం, మిచెల్ స్టార్క్ పునరాగమనం",
-   "summary": "అడిలైడ్ టెస్టులో టామ్ లాథమ్ అర్ధశతకం, డెవాన్ కాన్వే అర్ధశతకం సాధించారు. కివీస్ దూకుడుతో మొదలైన మ్యాచ్‌లో స్టార్క్ రాణించి ఆస్ట్రేలియాను మళ్లీ పోటీలోకి తెచ్చారు.",
-   "fmt": [
-    "intl",
-    "test"
-   ],
-   "en": {
-    "title": "Mitchell Starc revives Australia after Tom Latham and Devon Conway fifties",
-    "summary": "Tom Latham and Devon Conway both scored fifties to dominate the early stages of the Adelaide Test for New Zealand, before Mitchell Starc brought Australia back into the match."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567400.html?ex_cid=OTC-RSS",
-   "time": "2026-12-17T08:36:38+00:00",
-   "orig_title": "Starc brings Australia back after Latham and Conway hit fifties"
-  },
-  {
-   "id": "c17975251708804",
-   "title": "అడిలైడ్ టెస్ట్: లాథమ్, కాన్వే అర్ధశతకాలు; స్టార్క్‌తో ఆసీస్ పుంజుకుంది",
-   "summary": "అడిలైడ్ టెస్టులో న్యూజిలాండ్ ఓపెనర్లు టామ్ లాథమ్ (82), డెవాన్ కాన్వే (61) అర్ధశతకాలు చేశారు. తర్వాత మిచెల్ స్టార్క్ బౌలింగ్‌తో ఆస్ట్రేలియా మళ్లీ మ్యాచ్‌లోకి వచ్చింది.",
-   "fmt": [
-    "intl",
-    "test"
-   ],
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567400.html",
-   "time": "2026-12-17T08:36:38+00:00",
-   "orig_title": "Starc brings Australia back after Latham and Conway hit fifties",
-   "en": {
-    "title": "Starc brings Australia back after Latham and Conway hit fifties",
-    "summary": "In the Adelaide Test, New Zealand openers Tom Latham (82) and Devon Conway (61) scored half-centuries. Later, Mitchell Starc's bowling brought Australia back into the match."
    }
   }
  ]
