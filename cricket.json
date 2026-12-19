@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-19T09:50:56+00:00",
+ "updated": "2026-12-19T10:47:47+00:00",
  "items": [
+  {
+   "id": "c17976772944260",
+   "title": "ఇంగ్లాండ్ భారీ ఆధిక్యం, హాఫ్ సెంచరీతో రాణించిన జో రూట్",
+   "summary": "మూడో రోజు ఉదయం మూడు వికెట్లు తీసినప్పటికీ, దక్షిణాఫ్రికా జట్టు ఓటమి నుంచి తప్పించుకోవడానికి చాలా కష్టపడాల్సి వస్తోంది. జో రూట్ అర్ధ శతకం సాధించి ఇంగ్లాండ్ జట్టుకు భారీ ఆధిక్యాన్ని అందించాడు.",
+   "fmt": [
+    "intl",
+    "test"
+   ],
+   "en": {
+    "title": "Joe Root fifty helps England build a massive lead against South Africa",
+    "summary": "Despite taking three wickets on the third morning, South Africa faces a massive challenge to avoid defeat. Joe Root scored a half-century to build a big lead for England."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567664.html?ex_cid=OTC-RSS",
+   "time": "2026-12-19T10:30:53+00:00",
+   "orig_title": "Joe Root fifty builds big lead for England"
+  },
+  {
+   "id": "c17976773475891",
+   "title": "మూడో వన్డేలో శ్రీలంకపై టాస్ గెలిచిన భారత్ ఫీల్డింగ్ ఎంచుకుంది",
+   "summary": "శ్రీలంకతో జరుగుతున్న మూడో వన్డేలో భారత జట్టు టాస్ నెగ్గి బౌలింగ్ ఎంచుకుంది. బెంగళూరులో జరిగిన గత మ్యాచ్‌లోని తుది జట్టునే భారత్ కొనసాగించగా, లంక జట్టులోకి కమిందు మెండిస్ తిరిగి వచ్చాడు.",
+   "fmt": [
+    "odi",
+    "intl"
+   ],
+   "en": {
+    "title": "India elect to bowl after winning the toss against Sri Lanka in third ODI",
+    "summary": "India chose to field first after winning the toss in the third ODI against Sri Lanka. India kept the same playing eleven from the previous match in Bengaluru, while Kamindu Mendis came back into the Sri Lankan team."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/india-sri-lanka-3rd-final-odi-match/article71834759.ece",
+   "time": "2026-12-19T10:16:45+00:00",
+   "orig_title": "IND vs SL ODIs: India opt to bowl against Sri Lanka in 3rd ODI"
+  },
   {
    "id": "c17976704304120",
    "title": "తడ హోరులో సిరీస్ విజేత తేల్చే పోరు: శ్రీలంక మార్పులు, భారత్ యథాతథం",
@@ -657,40 +691,6 @@
    "en": {
     "title": "Anrich Nortje busts a gut to turn opening day South Africa's way",
     "summary": "Despite opening with 173 runs without loss, England failed to maintain their momentum. South African pacer Anrich Nortje took six wickets to turn the opening day in his team's favor."
-   }
-  },
-  {
-   "id": "c17975298716902",
-   "title": "మార్ష్, లివింగ్‌స్టోన్ రికార్డ్ ఒప్పందాలతో పీఎస్‌ఎఎల్ ఆర్థిక స్థిరత్వంపై ధీమా",
-   "summary": "భారీ మొత్తంలో ఆటగాళ్లను ఒప్పందం చేసుకోవడం వల్ల ఆదాయం పెరిగినట్లు పీఎస్‌ఎఎల్ సీఈవో తెలిపారు. ఈ పరిణామాల నేపథ్యంలో టోర్నమెంట్ ఆర్థిక స్థిరత్వంపై నిర్వాహకులు ధీమా వ్యక్తం చేస్తున్నారు.",
-   "fmt": [
-    "t20",
-    "domestic"
-   ],
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567480.html?ex_cid=OTC-RSS",
-   "time": "2026-12-17T14:51:49+00:00",
-   "orig_title": "PSL confident of financial sustainability after record deals for Marsh, Livingstone",
-   "en": {
-    "title": "PSL confident of financial sustainability after record deals for Marsh, Livingstone",
-    "summary": "The PSL CEO stated that revenues have increased due to high-value player signings. Following these developments, tournament organizers are confident about its financial sustainability."
-   }
-  },
-  {
-   "id": "c17975251244411",
-   "title": "మార్ష్, లివింగ్‌స్టోన్ రికార్డు ఒప్పందాలు: పీఎస్ఎల్ ఆర్థిక స్థిరత్వంపై ధీమా",
-   "summary": "ఆదాయం పెరగడం వల్లే భారీ మొత్తాలకు ఆటగాళ్లను తీసుకోగలుగుతున్నామని పాకిస్థాన్ సూపర్ లీగ్ (పీఎస్ఎల్) సీఈఓ తెలిపారు. లీగ్ ఆర్థికంగా నిలకడగా ఉంటుందని ధీమా వ్యక్తం చేశారు.",
-   "fmt": [
-    "t20",
-    "domestic"
-   ],
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567480.html",
-   "time": "2026-12-17T14:51:49+00:00",
-   "orig_title": "PSL confident of financial sustainability after record deals for Marsh, Livingstone",
-   "en": {
-    "title": "PSL confident of financial sustainability after record deals for Marsh, Livingstone",
-    "summary": "The Pakistan Super League (PSL) CEO stated that increased revenues enable them to acquire players for massive amounts, expressing confidence that the league will remain financially stable."
    }
   }
  ]
