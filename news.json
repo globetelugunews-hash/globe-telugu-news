@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-19T14:00:00+05:30",
+ "updated": "2026-12-19T15:00:00+05:30",
  "items": [
+  {
+   "id": "n17976738072242",
+   "title": "అమెరికా సప్లిమెంట్ల సంస్థలో 70% వాటా కొన్న అరబిందో ఫార్మా",
+   "summary": "హైదరాబాద్‌కు చెందిన అరబిందో ఫార్మా అమెరికాలోని సప్లిమెంట్ల తయారీ సంస్థ లైట్నింగ్ ఇంటర్మీడియట్‌లో 70 శాతం వాటాను సొంతం చేసుకుంది. ఈ వాటా కోసం సుమారు 115.5 మిలియన్ డాలర్లు చెల్లిస్తున్నట్లు సంస్థ తెలిపింది. అమెరికా మార్కెట్‌లో తన వ్యాపారాన్ని విస్తరించే దిశగా ఈ కొనుగోలు జరిగింది.",
+   "cat": "business",
+   "dist": "",
+   "src": "The Hindu (Business)",
+   "link": "https://www.thehindu.com/business/aurobindo-pharma-acquires-70-in-us-supplements-firm-lightning-intermediate-for-1155-million/article71834503.ece",
+   "img": "",
+   "credit": "",
+   "top": true,
+   "time": "2026-12-19T15:41:13+05:30"
+  },
+  {
+   "id": "n17976738501155",
+   "title": "సోనియా గాంధీపై ఎఫ్‌ఐఆర్ నమోదుకు ఢిల్లీ కోర్టు ఆదేశం",
+   "summary": "భారత పౌరసత్వం పొందకముందే ఓటర్ల జాబితాలో పేరు చేర్చారన్న ఫిర్యాదుపై కాంగ్రెస్ నేత సోనియా గాంధీపై ఎఫ్‌ఐఆర్ నమోదు చేయాలని ఢిల్లీ కోర్టు ఆదేశించింది. 1983లో పౌరసత్వం పొందడానికి ముందే ఆమె పేరు ఓటర్ల జాబితాలో ఉందని ఫిర్యాదుదారు ఆరోపించారు.",
+   "cat": "national",
+   "dist": "",
+   "src": "The Hindu (National)",
+   "link": "https://www.thehindu.com/news/national/delhi-court-orders-fir-against-sonia-gandhi-for-alleged-voter-roll-entry-before-citizenship/article71834588.ece",
+   "img": "",
+   "credit": "",
+   "top": true,
+   "time": "2026-12-19T15:41:12+05:30"
+  },
+  {
+   "id": "n17976737789191",
+   "title": "కర్ణాటకలో నలుగురిని చంపిన ఏనుగు పట్టివేత, దుబారే శిబిరానికి తరలింపు",
+   "summary": "కర్ణాటకలోని కొడగు జిల్లాలో నలుగురి ప్రాణాలు తీసిన ఏనుగును అటవీ శాఖ అధికారులు పట్టుకున్నారు. అనంతరం దాన్ని దుబారే ఏనుగుల శిబిరానికి తరలించారు. ఏనుగు దాడులతో భయపడుతున్న స్థానికులకు దీంతో కొంత ఊరట లభించింది.",
+   "cat": "national",
+   "dist": "",
+   "src": "The Hindu (National)",
+   "link": "https://www.thehindu.com/news/national/karnataka/tusker-that-killed-four-persons-in-kodagu-in-karnataka-captured-moved-to-dubare-elephant-camp/article71834192.ece",
+   "img": "",
+   "credit": "",
+   "top": false,
+   "time": "2026-12-19T15:41:11+05:30"
+  },
+  {
+   "id": "n17976738214224",
+   "title": "లైంగిక వేధింపుల కేసులో చైతన్యానంద సరస్వతికి బెయిల్",
+   "summary": "విద్యార్థినులపై లైంగిక వేధింపుల ఆరోపణల కేసులో స్వయం ప్రకటిత స్వామి చైతన్యానంద సరస్వతికి ఢిల్లీ కోర్టు బెయిల్ మంజూరు చేసింది. ఈ కేసులో ఇంతకుముందు ఆయన బెయిల్ పిటిషన్లు తిరస్కరణకు గురయ్యాయి.",
+   "cat": "national",
+   "dist": "",
+   "src": "The Hindu (National)",
+   "link": "https://www.thehindu.com/news/cities/Delhi/delhi-court-grants-bail-to-chaitanyananda-saraswati-in-sexual-harassment-case/article71834230.ece",
+   "img": "",
+   "credit": "",
+   "top": false,
+   "time": "2026-12-19T15:41:10+05:30"
+  },
   {
    "id": "n17976703555084",
    "title": "తెలంగాణలో వరుసగా ఆరో రోజూ కొత్త నిపా కేసు లేదు",
@@ -11,7 +63,7 @@
    "link": "https://www.thehindu.com/news/national/telangana/no-fresh-nipah-case-in-telangana-for-sixth-consecutive-day/article71832390.ece",
    "img": "",
    "credit": "",
-   "top": true,
+   "top": false,
    "time": "2026-12-19T14:41:33+05:30"
   },
   {
@@ -37,7 +89,7 @@
    "link": "https://www.thehindu.com/news/national/india-rides-out-historic-hormuz-oil-shock-through-deft-diplomacy-but-pays-41-billion-price/article71834520.ece",
    "img": "",
    "credit": "",
-   "top": true,
+   "top": false,
    "time": "2026-12-19T14:41:33+05:30"
   },
   {
@@ -50,7 +102,7 @@
    "link": "https://www.thehindu.com/news/national/west-bengal/at-asansols-chinakuri-mine-cheap-coal-cheaper-lives/article71830863.ece",
    "img": "",
    "credit": "",
-   "top": true,
+   "top": false,
    "time": "2026-12-19T14:41:33+05:30"
   },
   {
