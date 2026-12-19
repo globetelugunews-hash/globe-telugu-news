@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-19T13:51:58+00:00",
+ "updated": "2026-12-19T14:47:41+00:00",
  "items": [
+  {
+   "id": "c17976916635940",
+   "title": "విజయ్ హజారే ట్రోఫీలో తమిళనాడు విజయం, ఆండ్రీ అద్భుత శతకం",
+   "summary": "విజయ్ హజారే ట్రోఫీలో తమిళనాడు జట్టు వరుసగా మూడో విజయం సాధించింది. మధ్యప్రదేశ్‌తో జరిగిన పోరులో ఆండ్రీ అద్భుతమైన శతకంతో చెలరేగాడు. ఈ మ్యాచ్‌లో తమిళనాడు విజయం సాధించగా, శుభమ్ చేసిన పరుగుల ప్రయత్నం ఫలించలేదు.",
+   "fmt": [
+    "domestic"
+   ],
+   "en": {
+    "title": "Vijay Hazare Trophy: Andre shines as Tamil Nadu secures victory",
+    "summary": "Tamil Nadu achieved its third consecutive win in the Vijay Hazare Trophy. Andre played a brilliant innings to help his team triumph over Madhya Pradesh, while Shubham's notable knock went in vain."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-andre-stamps-his-authority-in-tns-victory-over-mp/article71835588.ece",
+   "time": "2026-12-19T14:35:07+00:00",
+   "orig_title": "Vijay Hazare Trophy: Andre stamps his authority in TN’s victory over MP"
+  },
+  {
+   "id": "c17976916703431",
+   "title": "విజయ్ హజారే ట్రోఫీలో ఉత్తర ప్రదేశ్ ఘన విజయం",
+   "summary": "విజయ్ హజారే ట్రోఫీలో గార్గ్, జుయల్ మరియు పేస్ బౌలర్ల ప్రదర్శనతో ఉత్తర ప్రదేశ్ జట్టు భారీ విజయాన్ని నమోదు చేసింది.",
+   "fmt": [
+    "domestic"
+   ],
+   "en": {
+    "title": "Uttar Pradesh secures massive victory in Hazare Trophy",
+    "summary": "Uttar Pradesh achieved a big win in the Hazare Trophy, driven by strong performances from Garg, Juyal, and their fast bowlers."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/hazare-trophy-garg-juyal-and-pacers-power-uttar-pradesh-to-big-win/article71835479.ece",
+   "time": "2026-12-19T14:14:01+00:00",
+   "orig_title": "Hazare Trophy: Garg, Juyal and pacers power Uttar Pradesh to big win"
+  },
+  {
+   "id": "c17976916772252",
+   "title": "అంతర్జాతీయ క్రికెట్ కు వీడ్కోలు పలికిన గ్రేమ్ క్రీమర్",
+   "summary": "జింబాబ్వే క్రికెట్ ను మరింత అభివృద్ధి చేయడానికి తన వంతు సహాయం అందిస్తానని గ్రేమ్ క్రీమర్ తెలిపారు. ఆయన అన్ని రకాల క్రికెట్ పోటీలకు ముగింపు పలికారు.",
+   "fmt": [
+    "intl"
+   ],
+   "en": {
+    "title": "Graeme Cremer announces retirement from all formats of cricket",
+    "summary": "Graeme Cremer has ended his career across all formats of cricket. He expressed hope of helping Zimbabwean cricket reach greater heights in the future."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567702.html?ex_cid=OTC-RSS",
+   "time": "2026-12-19T14:11:04+00:00",
+   "orig_title": "Graeme Cremer retires from all forms of cricket at 40"
+  },
   {
    "id": "c17976883202350",
    "title": "విజయ్ హజారే ట్రోఫీ: పంత్ శతకంతో ఢిల్లీ ఘన విజయం",
@@ -638,60 +686,6 @@
    "link": "https://www.thehindu.com/sport/cricket/ipl-mini-auction-record-bids-but-domestic-performers-dont-find-takers/article71827140.ece",
    "time": "2026-12-18T05:10:14+00:00",
    "orig_title": "IPL mini auction: record bids... but domestic performers don’t find takers"
-  },
-  {
-   "id": "c17975792952871",
-   "title": "పీఎస్‌ఎల్‌కు విదేశీ ఆటగాళ్ల తరలింపుపై బీసీసీఐ కఠిన నిర్ణయం",
-   "summary": "ఐపీఎల్ ఒప్పందాల తర్వాత పాకిస్థాన్ లీగ్‌కు వెళ్లే విదేశీ ఆటగాళ్లపై బీసీసీఐ చర్యలు తీసుకుంది. ఈ పరిణామంతో ఆ ఆటగాళ్లు ఇకపై భారత క్రికెట్‌లో భాగం కారమని స్పష్టమైంది.",
-   "fmt": [
-    "ipl",
-    "t20",
-    "domestic"
-   ],
-   "en": {
-    "title": "BCCI takes strict action against foreign players moving to PSL",
-    "summary": "The BCCI has reacted strongly to overseas players joining the Pakistan league after committing to the IPL. These individuals will no longer be involved in Indian cricket."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/ipl-vs-psl-the-cash-fuelled-off-field-battle/article71828486.ece",
-   "time": "2026-12-18T02:55:17+00:00",
-   "orig_title": "IPL vs. PSL: the cash-fuelled off-field battle"
-  },
-  {
-   "id": "c17975845894172",
-   "title": "ఐపీఎల్ వేలంలో కనీస ధరలు పెంచాలని ఫ్రాంచైజీల డిమాండ్",
-   "summary": "పీఎస్‌ఎల్ లీగ్‌కు విదేశీ ఆటగాళ్లు వెళుతుండటంతో, 2028 వేలానికి ముందు ఐపీఎల్ వేతన విధానాన్ని మార్చాలని ఫ్రాంచైజీ యాజమాన్యాలు కోరుతున్నాయి.",
-   "fmt": [
-    "ipl",
-    "t20",
-    "domestic"
-   ],
-   "en": {
-    "title": "IPL franchises demand higher base prices ahead of auction",
-    "summary": "Team officials are asking for a revised pay structure in the IPL before the 2028 auction because top overseas players are moving to other leagues like the PSL."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567504.html?ex_cid=OTC-RSS",
-   "time": "2026-12-18T02:39:58+00:00",
-   "orig_title": "IPL franchises want base prices raised after PSL poaching raises 'red flag'"
-  },
-  {
-   "id": "c17975340669570",
-   "title": "రాయల్ ఛాలెంజర్స్ బెంగళూరు జట్టును కొనుగోలు చేసిన కన్సార్టియం",
-   "summary": "రాయల్ ఛాలెంజర్స్ బెంగళూరు యాజమాన్య హక్కులను ఒక కన్సార్టియం చేజిక్కించుకుంది. ఈ ఒప్పందం విలువ పదిహేను వేల కోట్ల రూపాయలకు పైగా ఉంటుందని సమాచారం.",
-   "fmt": [
-    "ipl",
-    "t20",
-    "domestic"
-   ],
-   "en": {
-    "title": "Consortium successfully acquires Royal Challengers Bengaluru franchise",
-    "summary": "A consortium has completed the takeover of the Royal Challengers Bengaluru team. The total value of this major transaction amounts to thousands of crores."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/consortium-completes-acquisition-of-rcb/article71828576.ece",
-   "time": "2026-12-17T18:42:43+00:00",
-   "orig_title": "Consortium completes acquisition of RCB"
   }
  ]
 }
