@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:53:48+00:00",
+ "updated": "2026-12-19T09:50:56+00:00",
  "items": [
   {
    "id": "c17976704304120",
@@ -453,6 +453,24 @@
    "orig_title": "IPL 2027 auction: List of sold, unsold players"
   },
   {
+   "id": "c17976738740250",
+   "title": "లక్నో జట్టు నుంచి రికార్డు ధర దక్కించుకున్న జూన్",
+   "summary": "సీనియర్ దేశీయ క్రికెట్ ఆడకపోయినా, లక్నో సూపర్ జెయింట్స్ నుంచి అత్యధికంగా పందొమ్మిది కోట్ల డెబ్బై ఐదు లక్షల భారీ మొత్తాన్ని జూన్ సొంతం చేసుకున్నాడు.",
+   "fmt": [
+    "ipl",
+    "t20",
+    "domestic"
+   ],
+   "en": {
+    "title": "Joon secures record bid from Lucknow franchise",
+    "summary": "Despite lacking senior domestic cricket experience, Joon grabbed a massive deal worth nineteen point seven five crores from the Lucknow Super Giants."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/ipl-mini-auction-record-bids-but-domestic-performers-dont-find-takers/article71827140.ece",
+   "time": "2026-12-18T05:10:14+00:00",
+   "orig_title": "IPL mini auction: record bids... but domestic performers don’t find takers"
+  },
+  {
    "id": "c17975792952871",
    "title": "పీఎస్‌ఎల్‌కు విదేశీ ఆటగాళ్ల తరలింపుపై బీసీసీఐ కఠిన నిర్ణయం",
    "summary": "ఐపీఎల్ ఒప్పందాల తర్వాత పాకిస్థాన్ లీగ్‌కు వెళ్లే విదేశీ ఆటగాళ్లపై బీసీసీఐ చర్యలు తీసుకుంది. ఈ పరిణామంతో ఆ ఆటగాళ్లు ఇకపై భారత క్రికెట్‌లో భాగం కారమని స్పష్టమైంది.",
@@ -673,23 +691,6 @@
    "en": {
     "title": "PSL confident of financial sustainability after record deals for Marsh, Livingstone",
     "summary": "The Pakistan Super League (PSL) CEO stated that increased revenues enable them to acquire players for massive amounts, expressing confidence that the league will remain financially stable."
-   }
-  },
-  {
-   "id": "c17975270956322",
-   "title": "ఇషాన్ కిషన్ ప్రశంసలు: మహ్మద్ సిరాజ్ మానసిక దృఢత్వం అద్భుతం",
-   "summary": "శ్రీలంకతో జరిగిన రెండో వన్డే విజయం తర్వాత, మహ్మద్ సిరాజ్ ప్రదర్శించిన మానసిక దృఢత్వాన్ని ఇషాన్ కిషన్ కొనియాడారు. ఈ విషయాన్ని ది హిందూ క్రికెట్ వార్త వెల్లడించింది.",
-   "fmt": [
-    "intl",
-    "odi"
-   ],
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/ishan-kishan-praises-mohd-siraj-for-his-mental-fortitude-in-win-over-sri-lanka-in-second-odi/article71827505.ece",
-   "time": "2026-12-17T14:10:10+00:00",
-   "orig_title": "Ishan Kishan praises Mohd. Siraj for his mental fortitude in win over Sri Lanka in second ODI",
-   "en": {
-    "title": "Ishan Kishan praises Mohd. Siraj for his mental fortitude in win over Sri Lanka in second ODI",
-    "summary": "Following the victory in the second ODI against Sri Lanka, Ishan Kishan lauded Mohammad Siraj for his exceptional mental fortitude, as reported by The Hindu cricket news."
    }
   }
  ]
