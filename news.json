@@ -1,6 +1,84 @@
 {
- "updated": "2026-12-19T15:00:00+05:30",
+ "updated": "2026-12-19T16:00:00+05:30",
  "items": [
+  {
+   "id": "n17976772474009",
+   "title": "హైదరాబాద్‌లో తెలుగు మీడియా కార్యాలయంపై దాడి: ఖండించిన కాంగ్రెస్, బీజేపీ",
+   "summary": "హైదరాబాద్‌లోని ఒక తెలుగు మీడియా సంస్థ కార్యాలయంపై జరిగిన దాడిని కాంగ్రెస్, బీజేపీ పార్టీలు తీవ్రంగా ఖండించాయి. దాడికి పాల్పడిన వారిపై కఠిన చర్యలు తీసుకోవాలని ఆయా పార్టీల నేతలు డిమాండ్ చేశారు. పత్రికా స్వేచ్ఛపై దాడులను సహించేది లేదని వారు స్పష్టం చేశారు.",
+   "cat": "ts",
+   "dist": "hyd",
+   "src": "The Hindu (Telangana)",
+   "link": "https://www.thehindu.com/news/national/telangana/congress-bjp-condemn-attack-on-telugu-media-office-in-hyderabad-demand-stern-action/article71834608.ece",
+   "img": "",
+   "credit": "",
+   "top": true,
+   "time": "2026-12-19T16:41:41+05:30"
+  },
+  {
+   "id": "n17976771463711",
+   "title": "హైదరాబాద్‌లో పుస్తక ప్రదర్శన ప్రారంభం: డిసెంబర్ 28 వరకు",
+   "summary": "39వ హైదరాబాద్ జాతీయ పుస్తక ప్రదర్శన ప్రారంభమైంది. ప్రారంభోత్సవంలో రాష్ట్ర సాంస్కృతిక శాఖ మంత్రి మాట్లాడుతూ డబ్బు శాశ్వతం కాదని, జ్ఞానమే తెలంగాణ సంస్కృతి అని అన్నారు. పుస్తక ప్రియుల కోసం ఈ ప్రదర్శన డిసెంబర్ 28 వరకు కొనసాగుతుంది.",
+   "cat": "ts",
+   "dist": "hyd",
+   "src": "The Hindu (Telangana)",
+   "link": "https://www.thehindu.com/news/cities/Hyderabad/money-is-not-permanent-knowledge-is-telangana-culture-minister-at-book-fair-inauguration/article71832228.ece",
+   "img": "",
+   "credit": "",
+   "top": true,
+   "time": "2026-12-19T16:41:40+05:30"
+  },
+  {
+   "id": "n17976771966574",
+   "title": "ద్రవ్యోల్బణంపై దృఢమైన చర్యలు అవసరం: ఆర్‌బీఐ గవర్నర్",
+   "summary": "ద్రవ్యోల్బణాన్ని అదుపు చేయడానికి దృఢమైన, బలమైన చర్యలు అవసరమని రిజర్వ్ బ్యాంక్ గవర్నర్ అభిప్రాయపడ్డారు. డిసెంబర్ ద్రవ్య విధాన కమిటీ (ఎంపీసీ) సమావేశ వివరాలు విడుదలయ్యాయి. రెపో రేటును 50 బేసిస్ పాయింట్లు పెంచి 6 శాతానికి చేర్చే నిర్ణయానికి కమిటీలో 5-1 ఓట్లు వచ్చాయి.",
+   "cat": "business",
+   "dist": "",
+   "src": "The Hindu (Business)",
+   "link": "https://www.thehindu.com/business/Economy/rbi-governor-calls-for-firm-and-forceful-response-to-inflation-mpc-minutes-reveal-5-1-vote-for-50-bps-hike/article71834470.ece",
+   "img": "",
+   "credit": "",
+   "top": true,
+   "time": "2026-12-19T16:41:39+05:30"
+  },
+  {
+   "id": "n17976771897173",
+   "title": "శ్రీలంకతో మూడో వన్డే: టాస్ గెలిచి బౌలింగ్ ఎంచుకున్న భారత్",
+   "summary": "శ్రీలంకతో జరుగుతున్న మూడో, చివరి వన్డేలో టాస్ గెలిచిన టీమిండియా మొదట బౌలింగ్ ఎంచుకుంది. గత మ్యాచ్‌లో ఆడిన తుది జట్టునే భారత్ కొనసాగిస్తోంది. శ్రీలంక జట్టులోకి కమిందు మెండిస్ తిరిగి వచ్చాడు.",
+   "cat": "sports",
+   "dist": "",
+   "src": "The Hindu (Sport)",
+   "link": "https://www.thehindu.com/sport/cricket/india-sri-lanka-3rd-final-odi-match/article71834759.ece",
+   "img": "",
+   "credit": "",
+   "top": false,
+   "time": "2026-12-19T16:41:38+05:30"
+  },
+  {
+   "id": "n17976772333467",
+   "title": "మరణించిన కుటుంబ సభ్యుల ఆధార్ నంబర్ రద్దు ఎలా?",
+   "summary": "కుటుంబంలో మరణించిన వ్యక్తుల ఆధార్ నంబర్లను రద్దు చేయించాలని యూఐడీఏఐ ప్రజలను కోరుతోంది. మోసాలను అరికట్టడానికి, రికార్డులను తాజాగా ఉంచడానికి 'మై ఆధార్' పోర్టల్ ద్వారా కుటుంబ సభ్యులు మరణాన్ని నమోదు చేయవచ్చు.",
+   "cat": "tech",
+   "dist": "",
+   "src": "The Hindu (National)",
+   "link": "https://www.thehindu.com/news/national/how-can-you-deactivate-the-aadhaar-number-of-a-deceased-family-member/article71834315.ece",
+   "img": "",
+   "credit": "",
+   "top": false,
+   "time": "2026-12-19T16:41:37+05:30"
+  },
+  {
+   "id": "n179767725476010",
+   "title": "కేరళ అట్టప్పాడిలో పురాతన రాతి చెక్కడాలు గుర్తింపు",
+   "summary": "కేరళలోని అట్టప్పాడి గిరిజన కొండల్లో పరిశోధకులు పురాతన రాతి చెక్కడాలను (పెట్రోగ్లిఫ్స్) గుర్తించారు. కురుంబా గిరిజన వర్గానికి చెందిన ఒక వ్యక్తి ఇచ్చిన సమాచారంతో పరిశోధకుడు ఏ.డీ. మణికందన్ వీటిని కనుగొన్నారు. ఆ ప్రాంతంలో పూర్వ చారిత్రక మానవుల జీవనంపై ఇవి ఆధారాలు అందిస్తున్నాయి.",
+   "cat": "national",
+   "dist": "",
+   "src": "The Hindu (National)",
+   "link": "https://www.thehindu.com/news/national/kerala/petroglyphs-unearthed-in-keralams-attappady-offer-clues-to-prehistoric-life-in-the-tribal-hills/article71834437.ece",
+   "img": "",
+   "credit": "",
+   "top": false,
+   "time": "2026-12-19T16:41:36+05:30"
+  },
   {
    "id": "n17976738072242",
    "title": "అమెరికా సప్లిమెంట్ల సంస్థలో 70% వాటా కొన్న అరబిందో ఫార్మా",
@@ -11,7 +89,7 @@
    "link": "https://www.thehindu.com/business/aurobindo-pharma-acquires-70-in-us-supplements-firm-lightning-intermediate-for-1155-million/article71834503.ece",
    "img": "",
    "credit": "",
-   "top": true,
+   "top": false,
    "time": "2026-12-19T15:41:13+05:30"
   },
   {
@@ -24,7 +102,7 @@
    "link": "https://www.thehindu.com/news/national/delhi-court-orders-fir-against-sonia-gandhi-for-alleged-voter-roll-entry-before-citizenship/article71834588.ece",
    "img": "",
    "credit": "",
-   "top": true,
+   "top": false,
    "time": "2026-12-19T15:41:12+05:30"
   },
   {
