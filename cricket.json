@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-19T13:00:20+00:00",
+ "updated": "2026-12-19T13:51:58+00:00",
  "items": [
+  {
+   "id": "c17976883202350",
+   "title": "విజయ్ హజారే ట్రోఫీ: పంత్ శతకంతో ఢిల్లీ ఘన విజయం",
+   "summary": "విజయ్ హజారే ట్రోఫీలో ఢిల్లీ కెప్టెన్ శతకంతో అదరగొట్టి జట్టును విజయపథంలో నిలిపాడు. ఈ మ్యాచ్‌లో బదోని ఆల్‌రౌండ్ ప్రతిభ కనబరచగా, రాజస్థాన్ లక్ష్య ఛేదనలో వెనుకబడిపోయింది.",
+   "fmt": [
+    "domestic"
+   ],
+   "en": {
+    "title": "Vijay Hazare Trophy: Pant century guides Delhi to victory",
+    "summary": "In the Vijay Hazare Trophy, Delhi's captain bounced back with a brilliant century to lead his team to their first win. Badoni delivered an all-round show, while Rajasthan failed to chase the target."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-pants-belligerent-hundred-sets-up-delhis-first-win/article71835387.ece",
+   "time": "2026-12-19T13:42:33+00:00",
+   "orig_title": "Vijay Hazare Trophy: Pant’s belligerent hundred sets up Delhi’s first win"
+  },
+  {
+   "id": "c17976883269431",
+   "title": "పెద్ద స్కోర్లు సాధించడమే యశ్ ధుల్ లక్ష్యం",
+   "summary": "తాజా ఇన్నింగ్స్‌లలో మంచి ఆరంభాలను దక్కించుకున్న యశ్ ధుల్, వాటిని భారీ స్కోర్లుగా మలచాలని పట్టుదలగా ఉన్నారు.",
+   "fmt": [
+    "domestic"
+   ],
+   "en": {
+    "title": "Yash Dhull aims to convert recent starts into big scores",
+    "summary": "Yash Dhull is determined to convert his recent good starts into much larger scores."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/yash-dhull-keen-to-convert-his-recent-good-starts-into-bigger-scores/article71835290.ece",
+   "time": "2026-12-19T13:23:39+00:00",
+   "orig_title": "Yash Dhull keen to convert his recent good starts into bigger scores"
+  },
+  {
+   "id": "c17976883339412",
+   "title": "సిడ్నీ డెర్బీలో ఫెర్గూసన్ అద్భుత ప్రదర్శన, థండర్ విజయం",
+   "summary": "సిడ్నీ డెర్బీ పోరులో థండర్ జట్టు విజయం సాధించింది. ఈ మ్యాచ్‌లో ఫెర్గూసన్ అద్భుతమైన ఆటతీరుతో ఆకట్టుకున్నాడు. థండర్ ఆరు వికెట్ల నష్టానికి 163 పరుగులు చేసింది.",
+   "fmt": [
+    "t20",
+    "domestic"
+   ],
+   "en": {
+    "title": "Ferguson shines as Thunder triumphs in Sydney derby",
+    "summary": "Thunder secured a victory in the Sydney derby match. Ferguson starred with an impressive performance as Thunder posted 163 runs for the loss of six wickets."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567693.html?ex_cid=OTC-RSS",
+   "time": "2026-12-19T13:05:03+00:00",
+   "orig_title": "Ferguson stars as Thunder prevail in Sydney derby"
+  },
+  {
+   "id": "c17976883409443",
+   "title": "దక్షిణాఫ్రికాతో రెండో వన్డేలో టాస్ గెలిచి బ్యాటింగ్ ఎంచుకున్న భారత్",
+   "summary": "మూడు వన్డేల సిరీస్‌లో భాగంగా దక్షిణాఫ్రికాతో జరుగుతున్న రెండో మ్యాచ్‌లో భారత్ టాస్ గెలిచి బ్యాటింగ్ ఎంచుకుంది. తొలి మ్యాచ్‌లో నెగ్గి భారత్ ముందంజలో ఉంది.",
+   "fmt": [
+    "intl",
+    "odi"
+   ],
+   "en": {
+    "title": "India choose to bat first against South Africa in second ODI",
+    "summary": "India won the toss and decided to bat first in the second one-day match against South Africa. India currently leads the three-match series."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/india-south-africa-womens-one-day-cricket-match-december-19-2026/article71835166.ece",
+   "time": "2026-12-19T12:58:20+00:00",
+   "orig_title": "India elect to bat against South Africa in 2nd One-dayer"
+  },
   {
    "id": "c17976852223740",
    "title": "కేప్ టౌన్‌లో మహిళల వన్డే: టాస్ గెలిచి బ్యాటింగ్ ఎంచుకున్న భారత్",
@@ -626,74 +692,6 @@
    "link": "https://www.thehindu.com/sport/cricket/consortium-completes-acquisition-of-rcb/article71828576.ece",
    "time": "2026-12-17T18:42:43+00:00",
    "orig_title": "Consortium completes acquisition of RCB"
-  },
-  {
-   "id": "c17975341216661",
-   "title": "టెస్ట్ అరంగేట్రంలోనే అద్భుతమైన అర్ధశతకం సాధించిన బ్యాటర్",
-   "summary": "కుటుంబ వాట్సప్ గ్రూప్‌లో సమాచారం ఇచ్చి టెస్ట్ అరంగేట్రం చేసిన ఆటగాడు, మూడో స్థానంలో బ్యాటింగ్‌కు వచ్చి పోరాట పటిమతో హాఫ్ సెంచరీ పూర్తి చేసుకున్నాడు.",
-   "fmt": [
-    "test",
-    "intl"
-   ],
-   "en": {
-    "title": "Batter shines with brilliant half-century on Test debut",
-    "summary": "A player made their Test debut after updating a family WhatsApp group, coming in to bat at number three and scoring a hard-fought fifty."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567492.html?ex_cid=OTC-RSS",
-   "time": "2026-12-17T18:04:41+00:00",
-   "orig_title": "Tribe relishes Test debut, bat raise, bruises and all"
-  },
-  {
-   "id": "c17975341298682",
-   "title": "ఐపీఎల్ వేలంలో తమ లోపాలను పూడ్చుకున్నామని చెన్నై సూపర్ కింగ్స్ నమ్మకం",
-   "summary": "గత వేలంలో భారీ మొత్తాలు వెచ్చించిన చెన్నై సూపర్ కింగ్స్, ఈసారి నిరాడంబరంగా వ్యవహరించినప్పటికీ జట్టులోని ఖాళీలను విజయవంతంగా భర్తీ చేశామని భావిస్తోంది.",
-   "fmt": [
-    "ipl",
-    "t20",
-    "domestic"
-   ],
-   "en": {
-    "title": "Chennai Super Kings believes squad gaps are filled after IPL auction",
-    "summary": "Despite a modest approach in the latest auction compared to last year's big spending, Chennai Super Kings is confident that it has addressed all team requirements."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/ipl-auction-chennai-super-kings-believes-it-has-filled-the-gaps-despite-a-quiet-show/article71827583.ece",
-   "time": "2026-12-17T18:01:42+00:00",
-   "orig_title": "IPL auction: Chennai Super Kings believes it has filled the gaps despite a quiet show"
-  },
-  {
-   "id": "c17975341376593",
-   "title": "ఇంగ్లండ్ బోర్డు కౌంటీ జట్ల అధిక ఖర్చులను నిరోధించేందుకు కొత్త ఆర్థిక విధానం",
-   "summary": "కౌంటీ జట్ల ఆర్థిక వ్యయాన్ని నియంత్రించే కొత్త నిబంధనలను ఇంగ్లండ్ అండ్ వేల్స్ క్రికెట్ బోర్డు పరిచయం చేసింది. ఈ సరికొత్త ఆర్థిక విధానం చర్చల అనంతరం ఆమోదించబడింది.",
-   "fmt": [
-    "domestic"
-   ],
-   "en": {
-    "title": "ECB introduces new financial framework to prevent county overspending",
-    "summary": "The England and Wales Cricket Board has introduced new rules to control the financial spending of county teams. This fresh financial framework was approved following a consultation period."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567493.html?ex_cid=OTC-RSS",
-   "time": "2026-12-17T18:01:29+00:00",
-   "orig_title": "ECB introduce new financial framework to guard against county overspending"
-  },
-  {
-   "id": "c17975298577560",
-   "title": "పాకిస్థాన్ వన్డే పర్యటనకు ఐర్లాండ్ జట్టు ప్రకటన, బాల్‌బైర్నీకి దక్కని చోటు",
-   "summary": "పాకిస్థాన్ పర్యటన కోసం ప్రకటించిన ఐర్లాండ్ వన్డే జట్టు నుంచి బాల్‌బైర్నీకి చోటు దక్కలేదు. ఐర్లాండ్ వోల్వ్స్ తరఫున రాణించిన టిమ్ టెక్టర్, స్టీఫెన్ డోహెనీలను సెలెక్టర్లు ఎంపిక చేశారు.",
-   "fmt": [
-    "intl",
-    "odi"
-   ],
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567491.html?ex_cid=OTC-RSS",
-   "time": "2026-12-17T17:24:45+00:00",
-   "orig_title": "Balbirnie left out of Ireland's ODI squad for Pakistan tour",
-   "en": {
-    "title": "Balbirnie left out of Ireland's ODI squad for Pakistan tour",
-    "summary": "Balbirnie has been left out of Ireland's ODI squad for the upcoming tour of Pakistan. Selectors have included Tim Tector and Stephen Doheny following their strong performances for Ireland Wolves."
-   }
   }
  ]
 }
