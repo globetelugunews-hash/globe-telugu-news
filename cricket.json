@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-19T14:47:41+00:00",
+ "updated": "2026-12-19T15:47:28+00:00",
  "items": [
+  {
+   "id": "c17976952525340",
+   "title": "తమిళనాడు క్రికెటర్ ఆండ్రీ తన పాత్రపై హర్షం వ్యక్తం చేశారు",
+   "summary": "ఇరవై ఏళ్ల తమిళనాడు బ్యాటర్ ఆండ్రీ తన షాట్ ఎంపిక మెరుగుపడిందని మరియు ఆటగాడిగా పరిణితి చెందుతున్నానని ఆనందం వ్యక్తం చేశారు.",
+   "fmt": [
+    "domestic"
+   ],
+   "en": {
+    "title": "Tamil Nadu cricketer Andre is happy with his role",
+    "summary": "Twenty-year-old Tamil Nadu batter Andre expressed happiness that his shot selection has improved and he is maturing as a player."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/tamil-nadus-hero-andre-delighted-with-fulfilling-his-role/article71835799.ece",
+   "time": "2026-12-19T15:17:43+00:00",
+   "orig_title": "Tamil Nadu’s hero Andre delighted with fulfilling his role"
+  },
   {
    "id": "c17976916635940",
    "title": "విజయ్ హజారే ట్రోఫీలో తమిళనాడు విజయం, ఆండ్రీ అద్భుత శతకం",
@@ -583,6 +599,24 @@
    "orig_title": "Ollie Robinson frustrates South Africa on second morning"
   },
   {
+   "id": "c17976953049951",
+   "title": "పీఎస్‌ఎల్‌ వైపు విదేశీ ఆటగాళ్లు: బీసీసీఐ కఠిన నిర్ణయం",
+   "summary": "ఐపీఎల్ ఒప్పందాల తర్వాత పాకిస్థాన్ లీగ్‌కు వెళ్తున్న విదేశీ ఆటగాళ్లపై బీసీసీఐ ఆగ్రహం వ్యక్తం చేసింది. నిబంధనలు ఉల్లంఘించే ఆ ఆటగాళ్లకు భారత క్రికెట్‌లో ఇకపై ఎలాంటి అవకాశం ఉండదని స్పష్టం చేసింది.",
+   "fmt": [
+    "ipl",
+    "t20",
+    "domestic"
+   ],
+   "en": {
+    "title": "BCCI takes strict action against overseas players joining PSL",
+    "summary": "The BCCI expressed anger over foreign players moving to the Pakistan league after committing to the Indian Premier League. It made clear that such individuals will no longer be part of Indian cricket."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/ipl-vs-psl-the-cash-fuelled-off-field-battle/article71828486.ece",
+   "time": "2026-12-18T09:08:50+00:00",
+   "orig_title": "IPL vs. PSL: the cash-fuelled off-field battle"
+  },
+  {
    "id": "c17975881605671",
    "title": "ట్రావిస్ హెడ్ అర్ధ శతకం, ఆస్ట్రేలియా ఇన్నింగ్స్ నిలకడ",
    "summary": "న్యూజిలాండ్ 384 పరుగులు సాధించగా, ట్రావిస్ హెడ్ అర్ధ శతకంతో ఆస్ట్రేలియా ఇన్నింగ్స్‌ను నిలబెట్టాడు. ఈ ఇన్నింగ్స్‌లో కొన్ని అదృష్ట, దురదృష్టకర క్షణాలు చోటుచేసుకున్నాయి.",
@@ -650,42 +684,6 @@
    "link": "https://www.cricinfo.com/ci/content/story/1567530.html?ex_cid=OTC-RSS",
    "time": "2026-12-18T07:05:24+00:00",
    "orig_title": "Plimmer century aces chase as New Zealand take 1-0 lead"
-  },
-  {
-   "id": "c17976704747484",
-   "title": "ఐపీఎల్ 2027 మినీ వేలంలో అమ్ముడైన మరియు అమ్ముడుపోని ఆటగాళ్ల జాబితా",
-   "summary": "ఐపీఎల్ 2027 మినీ వేలంలో పది ఫ్రాంచైజీలు మొత్తం 68 మంది ఆటగాళ్లను దక్కించుకున్నాయి. ఈ వేలం కోసం జట్లు సంయుక్తంగా రూ. 223.20 కోట్లు వెచ్చించగా, ముంబై ఇండియన్స్ జట్టు మతిషా పతీరానాను అత్యధిక ధరకు కొనుగోలు చేసింది.",
-   "fmt": [
-    "ipl",
-    "t20",
-    "domestic"
-   ],
-   "en": {
-    "title": "List of sold and unsold players in the IPL 2027 auction",
-    "summary": "During the IPL 2027 mini auction, ten franchises picked a total of 68 players by spending a combined 223.20 crore rupees. Matheesha Pathirana was signed by the Mumbai Indians for the highest amount."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/ipl-auction-2027-list-of-sold-unsold-players-indian-premier-league/article71821815.ece",
-   "time": "2026-12-18T05:28:37+00:00",
-   "orig_title": "IPL 2027 auction: List of sold, unsold players"
-  },
-  {
-   "id": "c17976738740250",
-   "title": "లక్నో జట్టు నుంచి రికార్డు ధర దక్కించుకున్న జూన్",
-   "summary": "సీనియర్ దేశీయ క్రికెట్ ఆడకపోయినా, లక్నో సూపర్ జెయింట్స్ నుంచి అత్యధికంగా పందొమ్మిది కోట్ల డెబ్బై ఐదు లక్షల భారీ మొత్తాన్ని జూన్ సొంతం చేసుకున్నాడు.",
-   "fmt": [
-    "ipl",
-    "t20",
-    "domestic"
-   ],
-   "en": {
-    "title": "Joon secures record bid from Lucknow franchise",
-    "summary": "Despite lacking senior domestic cricket experience, Joon grabbed a massive deal worth nineteen point seven five crores from the Lucknow Super Giants."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/ipl-mini-auction-record-bids-but-domestic-performers-dont-find-takers/article71827140.ece",
-   "time": "2026-12-18T05:10:14+00:00",
-   "orig_title": "IPL mini auction: record bids... but domestic performers don’t find takers"
   }
  ]
 }
