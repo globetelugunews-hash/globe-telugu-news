@@ -1,6 +1,84 @@
 {
- "updated": "2026-12-19T16:00:00+05:30",
+ "updated": "2026-12-19T17:00:00+05:30",
  "items": [
+  {
+   "id": "n17976807540802",
+   "title": "ఖైరతాబాద్ ఉపఎన్నికకు హైకోర్టు గ్రీన్ సిగ్నల్",
+   "summary": "ఖైరతాబాద్ ఉపఎన్నిక నిర్వహణకు ఉన్న అడ్డంకులు తొలగిపోయాయి. విజయారెడ్డి వాదనను తోసిపుచ్చుతూ తెలంగాణ హైకోర్టు డిసెంబర్ 19న ఉత్తర్వులు ఇచ్చింది. దీంతో ఉపఎన్నిక నిర్వహణపై కేంద్ర ఎన్నికల సంఘం నిర్ణయం తీసుకునేందుకు మార్గం సుగమమైంది.",
+   "cat": "ts",
+   "dist": "hyd",
+   "src": "The Hindu (Telangana)",
+   "link": "https://www.thehindu.com/news/national/telangana/telangana-hc-order-rejects-vijaya-reddys-contention-clears-path-to-conduct-by-poll-in-khairatabad/article71834837.ece",
+   "img": "",
+   "credit": "",
+   "top": true,
+   "time": "2026-12-19T17:41:17+05:30"
+  },
+  {
+   "id": "n17976807472471",
+   "title": "గుంటూరు చలపతి యూనివర్సిటీలో ఇన్నోవర్స్-2026: 245 ఆవిష్కరణల ప్రదర్శన",
+   "summary": "గుంటూరులోని చలపతి యూనివర్సిటీలో ఇన్నోవర్స్-2026 పేరుతో ఆవిష్కరణల ప్రదర్శన జరుగుతోంది. వివిధ విభాగాల విద్యార్థులు రూపొందించిన మొత్తం 245 ప్రాజెక్టులను ఇందులో ప్రదర్శించారు. ఉమ్మడి జిల్లాలోని పలు విద్యాసంస్థల విద్యార్థులు పాల్గొంటున్నారు.",
+   "cat": "ap",
+   "dist": "gnt",
+   "src": "The Hindu (Andhra Pradesh)",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/chalapathi-university-showcases-245-innovations-at-innoverse-2026/article71834688.ece",
+   "img": "",
+   "credit": "",
+   "top": false,
+   "time": "2026-12-19T17:41:17+05:30"
+  },
+  {
+   "id": "n179768080952610",
+   "title": "బెంగాల్ చినకురి గని పేలుడు: కోర్టులో లొంగిపోయిన కంపెనీ డైరెక్టర్",
+   "summary": "పశ్చిమ బెంగాల్‌లోని చినకురి బొగ్గు గని పేలుడు ఘటనకు సంబంధించిన కంపెనీ డైరెక్టర్ డిసెంబర్ 19న అసన్సోల్ కోర్టులో లొంగిపోయారు. ప్రమాద స్థలంలో సహాయక చర్యలు కొనసాగుతున్నాయి. మృతుల సంఖ్య పెరుగుతోందని అధికారులు తెలిపారు.",
+   "cat": "national",
+   "dist": "",
+   "src": "The Hindu (National)",
+   "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece",
+   "img": "",
+   "credit": "",
+   "top": true,
+   "time": "2026-12-19T17:41:17+05:30"
+  },
+  {
+   "id": "n17976807610333",
+   "title": "పుల్వామాలో నలుగురు జైషే మహ్మద్ సహచరుల అరెస్ట్",
+   "summary": "జమ్మూకశ్మీర్‌లోని పుల్వామా జిల్లాలో జైషే మహ్మద్ ఉగ్రవాద సంస్థకు చెందిన నలుగురు సహచరులను భద్రతా బలగాలు అదుపులోకి తీసుకున్నాయి. వారి నుంచి ఏకే రైఫిళ్లు, చైనాలో తయారైన నాలుగు హ్యాండ్ గ్రెనేడ్లను స్వాధీనం చేసుకున్నారు.",
+   "cat": "national",
+   "dist": "",
+   "src": "The Hindu (National)",
+   "link": "https://www.thehindu.com/news/national/four-jem-associates-held-in-jks-pulwama-ak-rifles-four-chinese-hand-grenades-recovered/article71834909.ece",
+   "img": "",
+   "credit": "",
+   "top": false,
+   "time": "2026-12-19T17:41:17+05:30"
+  },
+  {
+   "id": "n17976807402900",
+   "title": "‘మా లీగ్‌లో ఆడితే కోహ్లీకి రూ.462 కోట్లు’: పాక్ ఫ్రాంచైజీ యజమాని ఆఫర్",
+   "summary": "పాకిస్తాన్ సూపర్ లీగ్ (పీఎస్ఎల్)లోని హైదరాబాద్ కింగ్స్‌మెన్ ఫ్రాంచైజీ యజమాని ఫవాద్ సర్వర్, తమ లీగ్‌లో ఆడితే భారత క్రికెటర్ విరాట్ కోహ్లీకి సుమారు రూ.462 కోట్లు చెల్లిస్తామని ప్రకటించారు. విదేశీ ఆటగాళ్లతో భారీ ఒప్పందాలపై పీఎస్ఎల్ ఫ్రాంచైజీల మధ్య భిన్నాభిప్రాయాలు ఉన్నాయి.",
+   "cat": "sports",
+   "dist": "",
+   "src": "BBC తెలుగు",
+   "link": "https://www.bbc.com/telugu/articles/cqx2e2l9ny2do?at_medium=RSS&at_campaign=rss",
+   "img": "",
+   "credit": "",
+   "top": false,
+   "time": "2026-12-19T17:41:17+05:30"
+  },
+  {
+   "id": "n17976807888117",
+   "title": "2047 నాటికి రోడ్డు ప్రమాద మరణాలు సున్నా: కేరళ లక్ష్యం",
+   "summary": "‘జీవ-సుయాత్ర మిషన్’ ద్వారా 2047 నాటికి రోడ్డు ప్రమాద మరణాలను పూర్తిగా నివారించాలని కేరళ లక్ష్యంగా పెట్టుకుంది. వైద్య, రవాణా, పోలీసు శాఖలు, స్థానిక సంస్థల మధ్య సమన్వయం పెంచాలని, అత్యవసర వైద్య సేవలు మెరుగుపరచాలని రాష్ట్ర మంత్రులు పిలుపునిచ్చారు.",
+   "cat": "national",
+   "dist": "",
+   "src": "The Hindu (National)",
+   "link": "https://www.thehindu.com/news/national/kerala/jeeva-suyathra-mission-keralam-targets-zero-road-fatalities-by-2047/article71834868.ece",
+   "img": "",
+   "credit": "",
+   "top": false,
+   "time": "2026-12-19T17:41:17+05:30"
+  },
   {
    "id": "n17976772474009",
    "title": "హైదరాబాద్‌లో తెలుగు మీడియా కార్యాలయంపై దాడి: ఖండించిన కాంగ్రెస్, బీజేపీ",
@@ -11,7 +89,7 @@
    "link": "https://www.thehindu.com/news/national/telangana/congress-bjp-condemn-attack-on-telugu-media-office-in-hyderabad-demand-stern-action/article71834608.ece",
    "img": "",
    "credit": "",
-   "top": true,
+   "top": false,
    "time": "2026-12-19T16:41:41+05:30"
   },
   {
@@ -24,7 +102,7 @@
    "link": "https://www.thehindu.com/news/cities/Hyderabad/money-is-not-permanent-knowledge-is-telangana-culture-minister-at-book-fair-inauguration/article71832228.ece",
    "img": "",
    "credit": "",
-   "top": true,
+   "top": false,
    "time": "2026-12-19T16:41:40+05:30"
   },
   {
@@ -37,7 +115,7 @@
    "link": "https://www.thehindu.com/business/Economy/rbi-governor-calls-for-firm-and-forceful-response-to-inflation-mpc-minutes-reveal-5-1-vote-for-50-bps-hike/article71834470.ece",
    "img": "",
    "credit": "",
-   "top": true,
+   "top": false,
    "time": "2026-12-19T16:41:39+05:30"
   },
   {
