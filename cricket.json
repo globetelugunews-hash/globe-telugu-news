@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-19T11:47:02+00:00",
+ "updated": "2026-12-19T13:00:20+00:00",
  "items": [
+  {
+   "id": "c17976852223740",
+   "title": "కేప్ టౌన్‌లో మహిళల వన్డే: టాస్ గెలిచి బ్యాటింగ్ ఎంచుకున్న భారత్",
+   "summary": "India chose to bat in the women's ODI held in Cape Town after seventeen years. India leads the three-match series one-nil, and both teams remained unchanged for this fixture.",
+   "fmt": [
+    "odi",
+    "intl",
+    "women"
+   ],
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567682.html?ex_cid=OTC-RSS",
+   "time": "2026-12-19T12:35:30+00:00",
+   "orig_title": "India opt to bat in Cape Town's first women's ODI in 17 years",
+   "en": {
+    "title": "Women's ODI in Cape Town: India win toss and opt to bat",
+    "summary": "India chose to bat in the women's ODI held in Cape Town after seventeen years. India leads the three-match series one-nil, and both teams remained unchanged for this fixture."
+   }
+  },
   {
    "id": "c17976808242390",
    "title": "బొటనవేలికి గాయమైనా బ్యాటింగ్ చేయనున్న లువాన్-డ్రే ప్రిటోరియస్",
@@ -675,22 +693,6 @@
    "en": {
     "title": "Balbirnie left out of Ireland's ODI squad for Pakistan tour",
     "summary": "Balbirnie has been left out of Ireland's ODI squad for the upcoming tour of Pakistan. Selectors have included Tim Tector and Stephen Doheny following their strong performances for Ireland Wolves."
-   }
-  },
-  {
-   "id": "c17975298649231",
-   "title": "సర్రీ చీఫ్ ఎగ్జిక్యూటివ్ పదవి నుంచి స్టీవ్ ఎల్వర్తీ తప్పుకోనున్నారు",
-   "summary": "సర్రీ సీఈఓ పదవికి స్టీవ్ ఎల్వర్తీ రాజీనామా చేయనున్నారు. ఐదేళ్ల సర్వీస్ పూర్తయిన తర్వాత ఆయన తన కెరీర్ లో భాగంగా కొంత విరామం తీసుకోనున్నారు.",
-   "fmt": [
-    "domestic"
-   ],
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567490.html?ex_cid=OTC-RSS",
-   "time": "2026-12-17T17:18:15+00:00",
-   "orig_title": "Steve Elworthy to step down as Surrey chief executive",
-   "en": {
-    "title": "Steve Elworthy to step down as Surrey chief executive",
-    "summary": "Steve Elworthy is set to step down as Surrey chief executive. After completing five years of service, he will take a career break."
    }
   }
  ]
