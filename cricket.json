@@ -1,6 +1,144 @@
 {
- "updated": "2026-12-20T07:20:33+00:00",
+ "updated": "2026-12-20T08:01:27+00:00",
  "items": [
+  {
+   "id": "c17977537062010",
+   "title": "మార్కస్ అకెర్మన్ అద్భుత శతకం, దక్షిణాఫ్రికా కోచ్ ప్రశంస",
+   "summary": "మూడో రోజు ఆట ముగిసే సమయానికి భారీ లక్ష్య ఛేదనలో బ్యాటర్ అకెర్మన్ అజేయంగా 87 బంతుల్లో శతకం సాధించాడు. ఈ ప్రదర్శనపై కోచ్ సంతోషం వ్యక్తం చేశారు.",
+   "fmt": [
+    "test",
+    "intl"
+   ],
+   "en": {
+    "title": "Marques Ackerman hits brilliant century, praised by South Africa coach",
+    "summary": "Chasing a massive target, batter Ackerman remained unbeaten on 87-ball century at stumps on day three, drawing high praise from the coach."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567733.html?ex_cid=OTC-RSS",
+   "time": "2026-12-20T07:30:10+00:00",
+   "orig_title": "'We've waited so long for a player like this' - SA coach on Marques Ackerman"
+  },
+  {
+   "id": "c17977537132581",
+   "title": "స్కాన్లకు అలె algunas కేరీ, స్టార్క్: ఆస్ట్రేలియాకు గాయాల టెన్షన్",
+   "summary": "వికెట్ కీపింగ్ చేస్తూ కేరీ, బౌలింగ్ చేస్తూ స్టార్క్ గాయపడ్డారు. దీంతో ఆస్ట్రేలియా జట్టుకు ఇబ్బందులు పెరిగాయి. ఇద్దరూ వైద్య పరీక్షల నిమిత్తం స్కానింగ్కు వెళ్తున్నారు.",
+   "fmt": [
+    "intl",
+    "test"
+   ],
+   "en": {
+    "title": "Carey and Starc head for scans amid injury concerns for Australia",
+    "summary": "Alex Carey and Mitchell Starc sustained injuries during the session, adding to Australia's fitness concerns. Both players are now heading for medical scans."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567751.html?ex_cid=OTC-RSS",
+   "time": "2026-12-20T05:46:40+00:00",
+   "orig_title": "Carey and Starc head for scans as Australia injury worries mount"
+  },
+  {
+   "id": "c17977537202552",
+   "title": "కాన్వే అర్ధ శతకం, ఆస్ట్రేలియాకు గాయాల టెన్షన్",
+   "summary": "న్యూజిలాండ్ ఆటగాడు కాన్వే అద్భుతమైన అర్ధ శతకంతో జట్టు ఆధిక్యాన్ని పెంచగా, ఆస్ట్రేలియా జట్టు ఆటగాళ్లు కేరీ మరియు స్టార్క్ గాయాల సమస్యలను ఎదుర్కొంటున్నారు.",
+   "fmt": [
+    "intl",
+    "test"
+   ],
+   "en": {
+    "title": "Conway's half-century extends New Zealand lead amidst Australia injury worries",
+    "summary": "New Zealand batter Conway scored a strong fifty to increase the team's lead, while Australian players Carey and Starc are dealing with injury concerns."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567753.html?ex_cid=OTC-RSS",
+   "time": "2026-12-20T05:32:18+00:00",
+   "orig_title": "Conway's 86 builds New Zealand's lead as Australia suffer injury concerns"
+  },
+  {
+   "id": "c17977537287583",
+   "title": "జింబాబ్వే వన్డేలకు ఆస్ట్రేలియా టెస్ట్ సిరీస్ ఆటగాళ్లు దూరం",
+   "summary": "ఆస్ట్రేలియాతో జరిగే టెస్ట్ సిరీస్‌లో ఆడే భారత జట్టు సభ్యులు జింబాబ్వేతో జరిగే వన్డేలకు ఆడే అవకాశం లేదని కెప్టెన్ తెలిపారు.",
+   "fmt": [
+    "intl",
+    "test",
+    "odi"
+   ],
+   "en": {
+    "title": "India's Test squad members unlikely to play Zimbabwe ODIs",
+    "summary": "The Indian captain indicated that players selected for the Test series against Australia are not expected to feature in the ODI matches against Zimbabwe."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567766.html?ex_cid=OTC-RSS",
+   "time": "2026-12-20T05:30:15+00:00",
+   "orig_title": "'Didn't want them to even have a sniff at the win' - Gill on partnership with Kohli"
+  },
+  {
+   "id": "c17977537362284",
+   "title": "ప్రపంచకప్ వరకు ఆడే ప్రధాన ఆటగాళ్ల బృందాన్ని ఎంపిక చేశాం: శుభ్‌మన్ గిల్",
+   "summary": "దక్షిణాఫ్రికాలో జరగనున్న ప్రపంచకప్ టోర్నీ కోసం భారత్ 20 మందితో కూడిన ప్రధాన ఆటగాళ్ల బృందాన్ని సిద్ధం చేసిందని శుభ్‌మన్ గిల్ తెలిపారు. ఆసియా కప్‌తో కలిపి భారత్ ఇకపై ఇరవై లోపు వన్డే మ్యాచ్‌లు ఆడే అవకాశం ఉంది.",
+   "fmt": [
+    "odi",
+    "intl"
+   ],
+   "en": {
+    "title": "We have finalized core group of twenty for World Cup, says Shubman Gill",
+    "summary": "Shubman Gill stated that India has zeroed in on a core group of twenty players for the upcoming World Cup. India is likely to play fewer than twenty ODIs, including the Asia Cup, before the tournament in South Africa."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/captain-shubman-gill-icc-world-cup-2027-india-preparation/article71837470.ece",
+   "time": "2026-12-20T05:05:09+00:00",
+   "orig_title": "We have zeroed in core group of 20 who will be playing ODIs till start of World Cup, says Shubman Gill"
+  },
+  {
+   "id": "c17977537431745",
+   "title": "మిచెల్ మార్ష్ ఐపీఎల్ తప్పుకోవడం సరియైనదే: ఏసీఏ చీఫ్",
+   "summary": "లక్నో జట్టు రిటైన్ చేసుకున్నప్పటికీ ఐపీఎల్ నుంచి మిచెల్ మార్ష్ తప్పుకోవడం నిబంధనల ప్రకారమే అని ఆస్ట్రేలియా క్రికెటర్స్ అసోసియేషన్ చీఫ్ పేర్కొన్నారు. ఆ తర్వాత అతడు పీఎస్ఎల్ ఫ్రాంచైజీతో ఒప్పందం చేసుకున్నాడు.",
+   "fmt": [
+    "ipl",
+    "t20",
+    "domestic"
+   ],
+   "en": {
+    "title": "Mitchell Marsh within rights to quit IPL, says ACA chief",
+    "summary": "The Australian Cricketers' Association chief stated that Mitchell Marsh was within his rights to leave the IPL despite being retained, before signing with a PSL franchise."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/mitchell-marsh-within-his-rights-to-quit-ipl-lifetime-ban-over-the-top-aca-chief/article71837449.ece",
+   "time": "2026-12-20T04:37:11+00:00",
+   "orig_title": "Mitchell Marsh within his rights to quit IPL, lifetime ban ‘over the top’: ACA chief"
+  },
+  {
+   "id": "c17977537521066",
+   "title": "కోహ్లీ, గిల్ శతకాలతో భారత్ సిరీస్ కైవసం",
+   "summary": "శుభ్‌మన్ గిల్ మరియు విరాట్ కోహ్లీ అజేయ శతకాలు సాధించి అద్భుతమైన భాగస్వామ్యాన్ని నెలకొల్పడంతో, మెరుగైన బ్యాటింగ్ పరిస్థితుల్లో భారత్ ఈ సిరీస్‌ను సొంతం చేసుకుంది.",
+   "fmt": [
+    "intl",
+    "odi"
+   ],
+   "en": {
+    "title": "Gill and Kohli centuries secure series win for India",
+    "summary": "Shubman Gill and Virat Kohli scored unbeaten centuries in improved batting conditions, forming a massive partnership to help India seal the series."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567719.html?ex_cid=OTC-RSS",
+   "time": "2026-12-20T04:10:52+00:00",
+   "orig_title": "Gill and Kohli hit tons as India sew up series"
+  },
+  {
+   "id": "c17977537597857",
+   "title": "నా ఇన్నింగ్స్‌లో సింగిల్స్ తీయడంపైనే దృష్టి పెట్టాను: కోహ్లీ",
+   "summary": "తన 57వ వన్డే శతకం అత్యంత అనాయాసంగా రాలేదని, కేవలం స్ట్రైక్ రొటేట్ చేయడానికే ప్రాధాన్యత ఇచ్చానని విరాట్ కోహ్లీ వెల్లడించారు. ఈ ప్రదర్శనతో జట్టు విజయం సాధించడం పట్ల ఆయన సంతోషం వ్యక్తం చేశారు.",
+   "fmt": [
+    "odi",
+    "intl"
+   ],
+   "en": {
+    "title": "Kohli states his focus was mainly on rotating the strike",
+    "summary": "Virat Kohli stated that his 57th ODI century was not his most fluent innings and his main focus was on rotating the strike. He expressed happiness about getting the job done."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567721.html?ex_cid=OTC-RSS",
+   "time": "2026-12-20T04:09:54+00:00",
+   "orig_title": "Kohli: 'I got into a template where I just wanted to rotate strike'"
+  },
   {
    "id": "c17977396261860",
    "title": "ఐపీఎల్ వదిలి పీఎస్ఎల్‌కు వెళ్లే పూర్తి హక్కు మిచెల్ మార్ష్‌కు ఉంది: ఏసీఏ సీఈఓ",
@@ -546,144 +684,6 @@
    "link": "https://www.cricinfo.com/ci/content/story/1567579.html?ex_cid=OTC-RSS",
    "time": "2026-12-18T12:30:47+00:00",
    "orig_title": "Maxwell fifty seals tense five-wicket chase for Melbourne Stars"
-  },
-  {
-   "id": "c17975948907910",
-   "title": "బీసీసీఐ పదవుల్లో కొనసాగాలని అధికారులను ఆదేశించిన సుప్రీంకోర్టు",
-   "summary": "బీసీసీఐలో పదవీకాలం ముగియనున్న అధికారులను తదుపరి ఆదేశాలు వచ్చే వరకు విధుల్లోనే కొనసాగాలని సర్వోన్నత న్యాయస్థానం స్పష్టం చేసింది. వైస్ ప్రెసిడెంట్ రాజీవ్ శుక్లాతో పాటు మరికొందరి పదవులను పొడిగించింది.",
-   "fmt": [
-    "domestic"
-   ],
-   "en": {
-    "title": "Supreme Court directs BCCI officials to continue in their roles",
-    "summary": "The Supreme Court has instructed BCCI officials whose tenures are ending, including Vice-President Rajiv Shukla, to remain in office until further orders."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/sc-extends-tenure-of-bcci-office-bearers-whose-terms-are-expiring/article71830902.ece",
-   "time": "2026-12-18T11:33:49+00:00",
-   "orig_title": "SC extends tenure of BCCI office-bearers whose terms are expiring"
-  },
-  {
-   "id": "c17975948998321",
-   "title": "న్యూజిలాండ్ పేసర్ మాట్ ఫిషర్ లీసెస్టర్షైర్ జట్టులోకి ఎంట్రీ",
-   "summary": "న్యూజిలాండ్ ఫాస్ట్ బౌలర్ మాట్ ఫిషర్ టీ20 బ్లాస్ట్ టోర్నమెంట్ కోసం లీసెస్టర్షైర్ జట్టుతో జతకట్టారు. ఇటీవల భారత్ తో జరిగిన వైట్-బాల్ సిరీస్ లో ఈ కివీస్ ఆటగాడు ఆకట్టుకున్నారు.",
-   "fmt": [
-    "t20",
-    "intl",
-    "domestic"
-   ],
-   "en": {
-    "title": "New Zealand fast bowler Matt Fisher joins Leicestershire",
-    "summary": "New Zealand fast bowler Matt Fisher has signed with Leicestershire for the T20 Blast tournament. The Kiwi player recently impressed during the white-ball series against India."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567566.html?ex_cid=OTC-RSS",
-   "time": "2026-12-18T11:33:39+00:00",
-   "orig_title": "New Zealand's Matt Fisher joins Leicestershire for T20 Blast"
-  },
-  {
-   "id": "c17975915477800",
-   "title": "ముంబై ఇండియన్స్ కు వీడ్కోలు పలికిన కీరన్ పొలార్డ్",
-   "summary": "ముంబై ఇండియన్స్ ఫ్రాంచైజీ తరఫున ఇకపై ఆటగాడిగా బరిలోకి దిగేది లేదని కీరన్ పొలార్డ్ స్పష్టం చేశాడు. అయితే కరీబియన్ ప్రీమియర్ లీగ్ లో ఆడే అవకాశంపై అతను ఎలాంటి స్పష్టత ఇవ్వలేదు.",
-   "fmt": [
-    "ipl",
-    "t20",
-    "domestic"
-   ],
-   "en": {
-    "title": "Kieron Pollard steps away from playing for Mumbai Indians",
-    "summary": "Kieron Pollard announced he will no longer play as a competitor for the Mumbai Indians franchise. However, his participation in future Caribbean Premier League tournaments remains uncertain."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567546.html?ex_cid=OTC-RSS",
-   "time": "2026-12-18T10:01:13+00:00",
-   "orig_title": "Pollard retires from Mumbai Indians franchises as a player"
-  },
-  {
-   "id": "c17975880615180",
-   "title": "సౌతాఫ్రికాపై అజేయంగా నిలిచిన ఓల్లీ రాబిన్సన్",
-   "summary": "సౌతాఫ్రికాతో జరిగిన మ్యాచ్‌లో ఇంగ్లాండ్ ఆటగాడు ఓల్లీ రాబిన్సన్ 47 పరుగులతో అజేయంగా నిలిచాడు. సోనీ బేకర్‌తో కలిసి అతను ముప్పై పరుగులు జోడించగా, ఇంగ్లాండ్ తొలి ఇన్నింగ్స్‌లో 372 పరుగులు సాధించింది.",
-   "fmt": [
-    "intl",
-    "test"
-   ],
-   "en": {
-    "title": "Ollie Robinson stays unbeaten against South Africa",
-    "summary": "England player Ollie Robinson remained not out on 47 against South Africa. He added thirty runs alongside Sonny Baker, helping England reach a first-innings total of 372."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567542.html?ex_cid=OTC-RSS",
-   "time": "2026-12-18T09:12:34+00:00",
-   "orig_title": "Ollie Robinson frustrates South Africa on second morning"
-  },
-  {
-   "id": "c17976953049951",
-   "title": "పీఎస్‌ఎల్‌ వైపు విదేశీ ఆటగాళ్లు: బీసీసీఐ కఠిన నిర్ణయం",
-   "summary": "ఐపీఎల్ ఒప్పందాల తర్వాత పాకిస్థాన్ లీగ్‌కు వెళ్తున్న విదేశీ ఆటగాళ్లపై బీసీసీఐ ఆగ్రహం వ్యక్తం చేసింది. నిబంధనలు ఉల్లంఘించే ఆ ఆటగాళ్లకు భారత క్రికెట్‌లో ఇకపై ఎలాంటి అవకాశం ఉండదని స్పష్టం చేసింది.",
-   "fmt": [
-    "ipl",
-    "t20",
-    "domestic"
-   ],
-   "en": {
-    "title": "BCCI takes strict action against overseas players joining PSL",
-    "summary": "The BCCI expressed anger over foreign players moving to the Pakistan league after committing to the Indian Premier League. It made clear that such individuals will no longer be part of Indian cricket."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/ipl-vs-psl-the-cash-fuelled-off-field-battle/article71828486.ece",
-   "time": "2026-12-18T09:08:50+00:00",
-   "orig_title": "IPL vs. PSL: the cash-fuelled off-field battle"
-  },
-  {
-   "id": "c17975881605671",
-   "title": "ట్రావిస్ హెడ్ అర్ధ శతకం, ఆస్ట్రేలియా ఇన్నింగ్స్ నిలకడ",
-   "summary": "న్యూజిలాండ్ 384 పరుగులు సాధించగా, ట్రావిస్ హెడ్ అర్ధ శతకంతో ఆస్ట్రేలియా ఇన్నింగ్స్‌ను నిలబెట్టాడు. ఈ ఇన్నింగ్స్‌లో కొన్ని అదృష్ట, దురదృష్టకర క్షణాలు చోటుచేసుకున్నాయి.",
-   "fmt": [
-    "intl",
-    "test"
-   ],
-   "en": {
-    "title": "Travis Head hits fifty to steady Australia after New Zealand totals 384",
-    "summary": "Travis Head scored a half-century to steady the Australian innings after New Zealand posted 384 runs, with both lucky and unlucky moments occurring during the match."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/australia-vs-new-zealand-second-test-in-adelaide-day-2/article71830496.ece",
-   "time": "2026-12-18T09:05:57+00:00",
-   "orig_title": "AUS vs NZ second Test: Travis Head’s half-century steadies Australia; New Zealand posts 384"
-  },
-  {
-   "id": "c17975845678540",
-   "title": "అడిలైడ్ టెస్టులో సమఉజ్జీగా ఆస్ట్రేలియా, న్యూజిలాండ్ పోరు",
-   "summary": "అడిలైడ్ టెస్టు మొదటి రోజు ఆట ముగిసే సమయానికి ఆస్ట్రేలియా రెండు వికెట్లు కోల్పోయింది. ట్రావిస్ హెడ్ 65 పరుగులతో క్రీజులో ఉండగా, జట్టు ఇంకా 276 పరుగులు వెనుకబడి ఉంది.",
-   "fmt": [
-    "intl",
-    "test"
-   ],
-   "en": {
-    "title": "Adelaide Test finely balanced after opening day action",
-    "summary": "At the close of play on the first day of the Adelaide Test, Australia lost two wickets. Travis Head remained unbeaten on 65 runs, while the team trailed by 276 runs."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567502.html?ex_cid=OTC-RSS",
-   "time": "2026-12-18T08:37:12+00:00",
-   "orig_title": "Nathan Smith and Travis Head leave Adelaide Test evenly poised"
-  },
-  {
-   "id": "c17975845776231",
-   "title": "వెస్ట్ ఇండీస్ విజయం, పాకిస్థాన్‌తో సిరీస్ సమం",
-   "summary": "పాకిస్థాన్‌తో జరిగిన రెండో వన్డేలో హెన్రీ శతకం, క్యాంప్‌బెల్ అర్ధశతకంతో రాణించారు. వీరిద్దరి భాగస్వామ్యంతో వెస్ట్ ఇండీస్ 39 పరుగుల తేడాతో విజయం సాధించి, సిరీస్‌ను సమం చేసింది.",
-   "fmt": [
-    "odi",
-    "intl"
-   ],
-   "en": {
-    "title": "West Indies secures victory to level series against Pakistan",
-    "summary": "In the second ODI against Pakistan, Henry scored a century and Campbelle made 97. Their partnership helped West Indies achieve a 39-run win to level the series."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567532.html?ex_cid=OTC-RSS",
-   "time": "2026-12-18T07:35:33+00:00",
-   "orig_title": "Henry ton, Campbelle 97 help West Indies level series against Pakistan"
   }
  ]
 }
