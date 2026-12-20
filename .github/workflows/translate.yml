@@ -1,11 +1,8 @@
 name: Translate news into Indian languages
 on:
-  push:
-    branches: [main]
-    paths: [news.json]
   schedule:
-    # once an hour: catch up on stories that failed earlier. Every 20 min used up the Gemini free quota (17 Dec)
-    - cron: "35 * * * *"
+    # every 6 hours (about 12:05, 6:05 IST). Hourly runs plus a run on every edition used up the Gemini free quota (20 Dec)
+    - cron: "35 */6 * * *"
   workflow_dispatch:
 permissions:
   contents: write
