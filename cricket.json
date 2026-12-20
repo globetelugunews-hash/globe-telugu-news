@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-20T03:01:51+00:00",
+ "updated": "2026-12-20T04:02:20+00:00",
  "items": [
+  {
+   "id": "c17977396261860",
+   "title": "ఐపీఎల్ వదిలి పీఎస్ఎల్‌కు వెళ్లే పూర్తి హక్కు మిచెల్ మార్ష్‌కు ఉంది: ఏసీఏ సీఈఓ",
+   "summary": "ఐపీఎల్ ఒప్పందాన్ని పరిశీలించిన ఆస్ట్రేలియా క్రికెటర్ల సంఘం, మిచెల్ మార్ష్ వేరే టోర్నీకి వెళ్లేందుకు పూర్తిగా అర్హుడని స్పష్టం చేసింది.",
+   "fmt": [
+    "ipl",
+    "t20",
+    "domestic"
+   ],
+   "en": {
+    "title": "Mitchell Marsh had every right to leave IPL for PSL, says ACA CEO",
+    "summary": "The Australian Cricketers' Association reviewed Mitchell Marsh's IPL contract and concluded that he was completely free to pursue opportunities elsewhere."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567723.html?ex_cid=OTC-RSS",
+   "time": "2026-12-19T23:28:04+00:00",
+   "orig_title": "Mitchell Marsh had 'every right' to leave IPL for PSL, says ACA CEO"
+  },
   {
    "id": "c17976952525340",
    "title": "తమిళనాడు క్రికెటర్ ఆండ్రీ తన పాత్రపై హర్షం వ్యక్తం చేశారు",
@@ -666,24 +684,6 @@
    "link": "https://www.cricinfo.com/ci/content/story/1567532.html?ex_cid=OTC-RSS",
    "time": "2026-12-18T07:35:33+00:00",
    "orig_title": "Henry ton, Campbelle 97 help West Indies level series against Pakistan"
-  },
-  {
-   "id": "c17975791467700",
-   "title": "సెంచరీతో చెలరేగిన ప్లిమ్మర్, బంగ్లాదేశ్‌పై న్యూజిలాండ్ విజయం",
-   "summary": "మొదటి వన్డేలో బంగ్లాదేశ్ నిర్దేశించిన లక్ష్యాన్ని న్యూజిలాండ్ జట్టు సులభంగా ఛేదించింది. ప్లిమ్మర్ సెంచరీతో రాణించడంతో, కివీస్ జట్టు సిరీస్‌లో ఆధిక్యంలో నిలిచింది.",
-   "fmt": [
-    "odi",
-    "intl",
-    "women"
-   ],
-   "en": {
-    "title": "Plimmer's Century Leads New Zealand to Victory Over Bangladesh",
-    "summary": "New Zealand easily chased the target set by Bangladesh in the opening ODI. Plimmer shined with a century, giving the Kiwi side a series lead."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567530.html?ex_cid=OTC-RSS",
-   "time": "2026-12-18T07:05:24+00:00",
-   "orig_title": "Plimmer century aces chase as New Zealand take 1-0 lead"
   }
  ]
 }
