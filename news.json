@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-19T23:00:00+05:30",
+ "updated": "2026-12-20T06:00:00+05:30",
  "items": [
+  {
+   "id": "n17977166637540",
+   "title": "హాలాండ్ జోరు.. హల్ సిటీపై మాంచెస్టర్ సిటీ విజయం",
+   "summary": "ఇంగ్లిష్ ఫుట్‌బాల్‌లో హల్ సిటీతో జరిగిన మ్యాచ్‌లో మాంచెస్టర్ సిటీ విజయం సాధించింది. నార్వే స్టార్ ఎర్లింగ్ హాలాండ్ గోల్స్‌తో జట్టును గెలిపించాడు. ఈ సీజన్‌లో అతను నిలకడగా గోల్స్ చేస్తూ అద్భుత ఫామ్‌ను కొనసాగిస్తున్నాడు. మరో మ్యాచ్‌లో లివర్‌పూల్ జట్టు టోటెన్‌హామ్‌పై గెలుపొందింది.",
+   "cat": "sports",
+   "dist": "",
+   "src": "The Hindu (Sport)",
+   "link": "https://www.thehindu.com/sport/football/haaland-fires-man-city-to-victory-over-hull-liverpool-sink-spurs/article71836345.ece",
+   "img": "",
+   "credit": "",
+   "top": true,
+   "time": "2026-12-20T06:03:21+05:30"
+  },
   {
    "id": "n17976990473681",
    "title": "భద్రాచలంలో ముక్కోటి ఏకాదశి సందర్భంగా తెప్పోత్సవం",
@@ -11,7 +24,7 @@
    "link": "https://www.thehindu.com/news/national/telangana/teppotsavam-in-bhadrachalam-on-eve-of-mukkoti-ekadasi/article71836009.ece",
    "img": "",
    "credit": "",
-   "top": true,
+   "top": false,
    "time": "2026-12-19T23:03:29+05:30"
   },
   {
@@ -24,7 +37,7 @@
    "link": "https://www.thehindu.com/news/national/andhra-pradesh/absence-of-economic-drivers-pushes-real-estate-sector-in-vijayawada-into-stagnant-mode/article71835077.ece",
    "img": "",
    "credit": "",
-   "top": true,
+   "top": false,
    "time": "2026-12-19T23:03:29+05:30"
   },
   {
@@ -1703,84 +1716,6 @@
    "credit": "",
    "top": false,
    "time": "2026-12-18T06:42:20+05:30"
-  },
-  {
-   "id": "n17975297723895",
-   "title": "రాష్ట్రపతి హైదరాబాద్ పర్యటన: సచివాలయం చుట్టూ 20 కి.మీ. పరిధిలో డ్రోన్లపై నిషేధం",
-   "summary": "రాష్ట్రపతి ద్రౌపది ముర్ము హైదరాబాద్ పర్యటన నేపథ్యంలో భద్రతా చర్యలు చేపట్టారు. డిసెంబర్ 21న సచివాలయం చుట్టూ 20 కిలోమీటర్ల పరిధిలో డ్రోన్లు, పారాగ్లైడర్లు ఎగరవేయడాన్ని నిషేధించినట్లు అధికారులు వెల్లడించారు.",
-   "cat": "ts",
-   "dist": "hyd",
-   "src": "The Hindu (Telangana)",
-   "link": "https://www.thehindu.com/news/national/telangana/president-visit-drones-paragliders-banned-across-20-km-radius-of-secretariat-on-dec-21/article71827972.ece",
-   "img": "",
-   "credit": "",
-   "top": false,
-   "time": "2026-12-17T23:41:24+05:30"
-  },
-  {
-   "id": "n17975297226190",
-   "title": "విజయవాడ విమానాశ్రయంలో పొగమంచు: పలు విమానాలు ఆలస్యం",
-   "summary": "విజయవాడ విమానాశ్రయంలో డిసెంబర్ 17న దట్టమైన పొగమంచు కారణంగా పలు విమానాల రాకపోకలు ఆలస్యమయ్యాయి. ప్రయాణికులు బయలుదేరే ముందు తమ విమాన సమయాలను సంబంధిత విమానయాన సంస్థ వద్ద సరిచూసుకోవడం మంచిది.",
-   "cat": "ap",
-   "dist": "vja",
-   "src": "The Hindu (Andhra Pradesh)",
-   "link": "https://www.thehindu.com/news/cities/Vijayawada/several-flights-delayed-due-to-fog-at-vijayawada-airport/article71828368.ece",
-   "img": "",
-   "credit": "",
-   "top": false,
-   "time": "2026-12-17T23:41:24+05:30"
-  },
-  {
-   "id": "n17975297365261",
-   "title": "తెలంగాణ, మేరీల్యాండ్ మధ్య కీలక రంగాల్లో భాగస్వామ్యంపై చర్చలు",
-   "summary": "అమెరికాలోని మేరీల్యాండ్ రాష్ట్ర లెఫ్టినెంట్ గవర్నర్ అరుణా మిల్లర్ హైదరాబాద్‌లో తెలంగాణ ముఖ్యమంత్రి రేవంత్ రెడ్డిని కలిశారు. కీలక రంగాల్లో తెలంగాణ, మేరీల్యాండ్ మధ్య వ్యూహాత్మక భాగస్వామ్యం, పరస్పర సహకారంపై ఇరువురు నేతలు చర్చించారు.",
-   "cat": "ts",
-   "dist": "hyd",
-   "src": "The Hindu (Telangana)",
-   "link": "https://www.thehindu.com/news/national/telangana/telangana-maryland-explore-strategic-partnership-in-key-sectors/article71828184.ece",
-   "img": "",
-   "credit": "",
-   "top": false,
-   "time": "2026-12-17T23:41:24+05:30"
-  },
-  {
-   "id": "n179752984276110",
-   "title": "ఫిబ్రవరి 15 నాటికి జీబీఏ ఎన్నికలు సాధ్యం కాదు: సుప్రీంకోర్టుకు కర్ణాటక ఎస్ఈసీ",
-   "summary": "గ్రేటర్ బెంగళూరు అథారిటీ (జీబీఏ) ఎన్నికలను ఫిబ్రవరి 15 నాటికి పూర్తి చేయడం సాధ్యం కాదని కర్ణాటక రాష్ట్ర ఎన్నికల సంఘం సుప్రీంకోర్టుకు తెలిపింది. ఓటర్ల జాబితాకు సంబంధించిన క్షేత్రస్థాయి పరిశీలనకు సమయం పడుతుందని పేర్కొంటూ, ఎన్నికల నిర్వహణకు రెండు వేర్వేరు షెడ్యూళ్లను కోర్టు ముందుంచింది.",
-   "cat": "national",
-   "dist": "",
-   "src": "The Hindu (National)",
-   "link": "https://www.thehindu.com/news/national/not-possible-to-complete-gba-polls-by-february-15-karnataka-sec-tells-supreme-court/article71827627.ece",
-   "img": "",
-   "credit": "",
-   "top": false,
-   "time": "2026-12-17T23:41:24+05:30"
-  },
-  {
-   "id": "n17975297952546",
-   "title": "బెంగళూరులో దారుణం: ఫ్లాట్‌లో మహిళ హత్య, మృతదేహానికి నిప్పు; చిన్నారి సురక్షితం",
-   "summary": "బెంగళూరులో ఓ మహిళను ఆమె ఫ్లాట్‌లోనే హత్య చేసి, మృతదేహానికి నిప్పంటించారు. అదే ఫ్లాట్‌లో ఉన్న చిన్నారిని సురక్షితంగా రక్షించారు. హత్యకు సంబంధించిన పూర్తి వివరాలు ఇంకా తెలియాల్సి ఉంది. పోలీసులు కేసు నమోదు చేసి దర్యాప్తు చేపట్టారు.",
-   "cat": "national",
-   "dist": "",
-   "src": "The Hindu (National)",
-   "link": "https://www.thehindu.com/news/cities/bangalore/woman-murdered-body-set-on-fire-at-her-flat-toddler-rescued/article71828466.ece",
-   "img": "",
-   "credit": "",
-   "top": false,
-   "time": "2026-12-17T23:41:24+05:30"
-  },
-  {
-   "id": "n17975297572523",
-   "title": "ఐఎస్ఎల్: పెరోవిచ్ రాణింపు, బెంగళూరు ఎఫ్‌సీ అజేయ పరంపర కొనసాగింపు",
-   "summary": "ఇండియన్ సూపర్ లీగ్ (ఐఎస్ఎల్) ఫుట్‌బాల్ టోర్నీలో బెంగళూరు ఎఫ్‌సీ తన అజేయ పరంపరను కొనసాగించింది. పెరోవిచ్ రాణించడంతో ఆ జట్టు ఈ సీజన్‌లో ఇప్పటివరకు ఓటమి ఎరుగని రికార్డును నిలబెట్టుకుంది.",
-   "cat": "sports",
-   "dist": "",
-   "src": "The Hindu (Sport)",
-   "link": "https://www.thehindu.com/sport/football/isl-perovic-helps-bengaluru-preserve-unbeaten-run/article71828498.ece",
-   "img": "",
-   "credit": "",
-   "top": false,
-   "time": "2026-12-17T23:41:24+05:30"
   }
  ]
 }
