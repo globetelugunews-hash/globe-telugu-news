@@ -1,0 +1,41 @@
+# Dependencies, build output, git
+node_modules/
+dist/
+build/
+.next/
+.git/
+.gradle/
+__pycache__/
+
+# Lockfiles and logs
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+bun.lockb
+*.lock
+*.log
+logs/
+
+# Generated translations (about 2.2 MB)
+i18n/news-*.json
+
+# Media and binaries
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.ico
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.ttf
+*.otf
+*.woff
+*.woff2
+*.pdf
+*.zip
+*.aab
+*.apk
+*.jks
