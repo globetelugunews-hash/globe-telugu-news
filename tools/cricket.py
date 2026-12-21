@@ -56,7 +56,7 @@ Return JSON only: a list of {"id", "title", "summary"} with the same ids.
 
 def add_english(items, key, n=20):
     """One Gemini call that writes the English version of stories that have none yet (older stories, or ones
-    whose rewrite came back without English). Failures are skipped: the next hourly run tries again."""
+    whose rewrite came back without English). Failures are skipped: the next run tries again."""
     todo = [x for x in items if not x.get("en")][:n]
     if not todo:
         return 0
