@@ -1,8 +1,8 @@
-name: Collect news every hour
+name: Collect news every 12 hours
 on:
   schedule:
-    # every hour at :15 (owner wants hourly updates, 17 Dec)
-    - cron: "15 * * * *"
+    # 4:15 AM and 4:15 PM IST, ahead of the 6 AM and 6 PM editions (GitHub often starts late)
+    - cron: "45 10,22 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -17,12 +17,12 @@ jobs:
       - name: Collect drafts
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python3 tools/collect.py --hours 2 --max 12
+        run: python3 tools/collect.py --hours 14 --max 24
       - name: Collect cricket news
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python3 tools/cricket.py --max 8
+        run: python3 tools/cricket.py --max 16
       - name: Save drafts
         run: |
           git config user.name "news-collector"
