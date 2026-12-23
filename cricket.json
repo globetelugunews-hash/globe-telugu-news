@@ -1,687 +1,277 @@
 {
- "updated": "2026-12-20T10:47:14+00:00",
+ "updated": "2026-12-23T18:27:57+00:00",
  "items": [
   {
-   "id": "c17977537062010",
-   "title": "మార్కస్ అకెర్మన్ అద్భుత శతకం, దక్షిణాఫ్రికా కోచ్ ప్రశంస",
-   "summary": "మూడో రోజు ఆట ముగిసే సమయానికి భారీ లక్ష్య ఛేదనలో బ్యాటర్ అకెర్మన్ అజేయంగా 87 బంతుల్లో శతకం సాధించాడు. ఈ ప్రదర్శనపై కోచ్ సంతోషం వ్యక్తం చేశారు.",
+   "id": "c17980504884750",
+   "title": "అద్భుత పునరాగమనంతో నంబర్ వన్ ర్యాంక్ సాధించిన రాబిన్సన్",
+   "summary": "టెస్ట్ క్రికెట్లోకి ఘనంగా తిరిగి వచ్చిన బౌలర్ రాబిన్సన్, తన ఫిట్‌నెస్ నిబద్ధతతో అగ్రస్థానాన్ని దక్కించుకున్నాడు. వేగం పెంచకపోయినా మెరుగైన ప్రదర్శనతో విజయం సాధించానని తెలిపాడు.",
    "fmt": [
     "test",
     "intl"
    ],
    "en": {
-    "title": "Marques Ackerman hits brilliant century, praised by South Africa coach",
-    "summary": "Chasing a massive target, batter Ackerman remained unbeaten on 87-ball century at stumps on day three, drawing high praise from the coach."
+    "title": "Robinson claims number one ranking following impressive Test return",
+    "summary": "Fast bowler Robinson achieved the top ranking after making a successful return to Test cricket through improved fitness, though he did not increase his bowling pace."
    },
    "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567733.html?ex_cid=OTC-RSS",
-   "time": "2026-12-20T07:30:10+00:00",
-   "orig_title": "'We've waited so long for a player like this' - SA coach on Marques Ackerman"
+   "link": "https://www.cricinfo.com/ci/content/story/1568130.html?ex_cid=OTC-RSS",
+   "time": "2026-12-23T14:26:18+00:00",
+   "orig_title": "Robinson savours \"surreal\" No.1 ranking after triumphant Test return"
   },
   {
-   "id": "c17977537132581",
-   "title": "స్కాన్లకు అలె algunas కేరీ, స్టార్క్: ఆస్ట్రేలియాకు గాయాల టెన్షన్",
-   "summary": "వికెట్ కీపింగ్ చేస్తూ కేరీ, బౌలింగ్ చేస్తూ స్టార్క్ గాయపడ్డారు. దీంతో ఆస్ట్రేలియా జట్టుకు ఇబ్బందులు పెరిగాయి. ఇద్దరూ వైద్య పరీక్షల నిమిత్తం స్కానింగ్కు వెళ్తున్నారు.",
-   "fmt": [
-    "intl",
-    "test"
-   ],
-   "en": {
-    "title": "Carey and Starc head for scans amid injury concerns for Australia",
-    "summary": "Alex Carey and Mitchell Starc sustained injuries during the session, adding to Australia's fitness concerns. Both players are now heading for medical scans."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567751.html?ex_cid=OTC-RSS",
-   "time": "2026-12-20T05:46:40+00:00",
-   "orig_title": "Carey and Starc head for scans as Australia injury worries mount"
-  },
-  {
-   "id": "c17977537202552",
-   "title": "కాన్వే అర్ధ శతకం, ఆస్ట్రేలియాకు గాయాల టెన్షన్",
-   "summary": "న్యూజిలాండ్ ఆటగాడు కాన్వే అద్భుతమైన అర్ధ శతకంతో జట్టు ఆధిక్యాన్ని పెంచగా, ఆస్ట్రేలియా జట్టు ఆటగాళ్లు కేరీ మరియు స్టార్క్ గాయాల సమస్యలను ఎదుర్కొంటున్నారు.",
-   "fmt": [
-    "intl",
-    "test"
-   ],
-   "en": {
-    "title": "Conway's half-century extends New Zealand lead amidst Australia injury worries",
-    "summary": "New Zealand batter Conway scored a strong fifty to increase the team's lead, while Australian players Carey and Starc are dealing with injury concerns."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567753.html?ex_cid=OTC-RSS",
-   "time": "2026-12-20T05:32:18+00:00",
-   "orig_title": "Conway's 86 builds New Zealand's lead as Australia suffer injury concerns"
-  },
-  {
-   "id": "c17977537287583",
-   "title": "జింబాబ్వే వన్డేలకు ఆస్ట్రేలియా టెస్ట్ సిరీస్ ఆటగాళ్లు దూరం",
-   "summary": "ఆస్ట్రేలియాతో జరిగే టెస్ట్ సిరీస్‌లో ఆడే భారత జట్టు సభ్యులు జింబాబ్వేతో జరిగే వన్డేలకు ఆడే అవకాశం లేదని కెప్టెన్ తెలిపారు.",
-   "fmt": [
-    "intl",
-    "test",
-    "odi"
-   ],
-   "en": {
-    "title": "India's Test squad members unlikely to play Zimbabwe ODIs",
-    "summary": "The Indian captain indicated that players selected for the Test series against Australia are not expected to feature in the ODI matches against Zimbabwe."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567766.html?ex_cid=OTC-RSS",
-   "time": "2026-12-20T05:30:15+00:00",
-   "orig_title": "'Didn't want them to even have a sniff at the win' - Gill on partnership with Kohli"
-  },
-  {
-   "id": "c17977537362284",
-   "title": "ప్రపంచకప్ వరకు ఆడే ప్రధాన ఆటగాళ్ల బృందాన్ని ఎంపిక చేశాం: శుభ్‌మన్ గిల్",
-   "summary": "దక్షిణాఫ్రికాలో జరగనున్న ప్రపంచకప్ టోర్నీ కోసం భారత్ 20 మందితో కూడిన ప్రధాన ఆటగాళ్ల బృందాన్ని సిద్ధం చేసిందని శుభ్‌మన్ గిల్ తెలిపారు. ఆసియా కప్‌తో కలిపి భారత్ ఇకపై ఇరవై లోపు వన్డే మ్యాచ్‌లు ఆడే అవకాశం ఉంది.",
-   "fmt": [
-    "odi",
-    "intl"
-   ],
-   "en": {
-    "title": "We have finalized core group of twenty for World Cup, says Shubman Gill",
-    "summary": "Shubman Gill stated that India has zeroed in on a core group of twenty players for the upcoming World Cup. India is likely to play fewer than twenty ODIs, including the Asia Cup, before the tournament in South Africa."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/captain-shubman-gill-icc-world-cup-2027-india-preparation/article71837470.ece",
-   "time": "2026-12-20T05:05:09+00:00",
-   "orig_title": "We have zeroed in core group of 20 who will be playing ODIs till start of World Cup, says Shubman Gill"
-  },
-  {
-   "id": "c17977537431745",
-   "title": "మిచెల్ మార్ష్ ఐపీఎల్ తప్పుకోవడం సరియైనదే: ఏసీఏ చీఫ్",
-   "summary": "లక్నో జట్టు రిటైన్ చేసుకున్నప్పటికీ ఐపీఎల్ నుంచి మిచెల్ మార్ష్ తప్పుకోవడం నిబంధనల ప్రకారమే అని ఆస్ట్రేలియా క్రికెటర్స్ అసోసియేషన్ చీఫ్ పేర్కొన్నారు. ఆ తర్వాత అతడు పీఎస్ఎల్ ఫ్రాంచైజీతో ఒప్పందం చేసుకున్నాడు.",
-   "fmt": [
-    "ipl",
-    "t20",
-    "domestic"
-   ],
-   "en": {
-    "title": "Mitchell Marsh within rights to quit IPL, says ACA chief",
-    "summary": "The Australian Cricketers' Association chief stated that Mitchell Marsh was within his rights to leave the IPL despite being retained, before signing with a PSL franchise."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/mitchell-marsh-within-his-rights-to-quit-ipl-lifetime-ban-over-the-top-aca-chief/article71837449.ece",
-   "time": "2026-12-20T04:37:11+00:00",
-   "orig_title": "Mitchell Marsh within his rights to quit IPL, lifetime ban ‘over the top’: ACA chief"
-  },
-  {
-   "id": "c17977537521066",
-   "title": "కోహ్లీ, గిల్ శతకాలతో భారత్ సిరీస్ కైవసం",
-   "summary": "శుభ్‌మన్ గిల్ మరియు విరాట్ కోహ్లీ అజేయ శతకాలు సాధించి అద్భుతమైన భాగస్వామ్యాన్ని నెలకొల్పడంతో, మెరుగైన బ్యాటింగ్ పరిస్థితుల్లో భారత్ ఈ సిరీస్‌ను సొంతం చేసుకుంది.",
-   "fmt": [
-    "intl",
-    "odi"
-   ],
-   "en": {
-    "title": "Gill and Kohli centuries secure series win for India",
-    "summary": "Shubman Gill and Virat Kohli scored unbeaten centuries in improved batting conditions, forming a massive partnership to help India seal the series."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567719.html?ex_cid=OTC-RSS",
-   "time": "2026-12-20T04:10:52+00:00",
-   "orig_title": "Gill and Kohli hit tons as India sew up series"
-  },
-  {
-   "id": "c17977537597857",
-   "title": "నా ఇన్నింగ్స్‌లో సింగిల్స్ తీయడంపైనే దృష్టి పెట్టాను: కోహ్లీ",
-   "summary": "తన 57వ వన్డే శతకం అత్యంత అనాయాసంగా రాలేదని, కేవలం స్ట్రైక్ రొటేట్ చేయడానికే ప్రాధాన్యత ఇచ్చానని విరాట్ కోహ్లీ వెల్లడించారు. ఈ ప్రదర్శనతో జట్టు విజయం సాధించడం పట్ల ఆయన సంతోషం వ్యక్తం చేశారు.",
-   "fmt": [
-    "odi",
-    "intl"
-   ],
-   "en": {
-    "title": "Kohli states his focus was mainly on rotating the strike",
-    "summary": "Virat Kohli stated that his 57th ODI century was not his most fluent innings and his main focus was on rotating the strike. He expressed happiness about getting the job done."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567721.html?ex_cid=OTC-RSS",
-   "time": "2026-12-20T04:09:54+00:00",
-   "orig_title": "Kohli: 'I got into a template where I just wanted to rotate strike'"
-  },
-  {
-   "id": "c17977396261860",
-   "title": "ఐపీఎల్ వదిలి పీఎస్ఎల్‌కు వెళ్లే పూర్తి హక్కు మిచెల్ మార్ష్‌కు ఉంది: ఏసీఏ సీఈఓ",
-   "summary": "ఐపీఎల్ ఒప్పందాన్ని పరిశీలించిన ఆస్ట్రేలియా క్రికెటర్ల సంఘం, మిచెల్ మార్ష్ వేరే టోర్నీకి వెళ్లేందుకు పూర్తిగా అర్హుడని స్పష్టం చేసింది.",
-   "fmt": [
-    "ipl",
-    "t20",
-    "domestic"
-   ],
-   "en": {
-    "title": "Mitchell Marsh had every right to leave IPL for PSL, says ACA CEO",
-    "summary": "The Australian Cricketers' Association reviewed Mitchell Marsh's IPL contract and concluded that he was completely free to pursue opportunities elsewhere."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567723.html?ex_cid=OTC-RSS",
-   "time": "2026-12-19T23:28:04+00:00",
-   "orig_title": "Mitchell Marsh had 'every right' to leave IPL for PSL, says ACA CEO"
-  },
-  {
-   "id": "c17977569421460",
-   "title": "ఇంగ్లండ్ భారీ లక్ష్యం ముందు దక్షిణాఫ్రికా పోరాటం",
-   "summary": "ఇంగ్లండ్ నిర్దేశించిన భారీ లక్ష్య ఛేదనలో భాగంగా దక్షిణాఫ్రికా ఆట ముగిసేసరికి రెండు వికెట్ల నష్టానికి 160 పరుగులు చేసింది. కెప్టెన్ టెంబా బవుమా అజేయంగా నిలిచాడు.",
-   "fmt": [
-    "intl",
-    "test"
-   ],
-   "en": {
-    "title": "South Africa fights back after England sets massive target",
-    "summary": "Chasing a massive target set by England, South Africa reached 160 for the loss of two wickets by stumps, with captain Temba Bavuma remaining not out."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/ackermans-aggressive-ton-leads-south-africa-to-160-2-after-england-sets-up-daunting-target-of-551/article71836344.ece",
-   "time": "2026-12-19T20:58:35+00:00",
-   "orig_title": "Ackerman's aggressive ton leads South Africa to 160-2 after England sets up daunting target of 551"
-  },
-  {
-   "id": "c17977569490951",
-   "title": "అండర్-19 మహిళల ఆసియా కప్ ఫైనల్లో భారత్, శ్రీలంక తలపడనున్నాయి",
-   "summary": "భారత జట్టు బ్యాటింగ్ బలంతో స్పిన్ సవాల్‌ను ఎదుర్కొనేందుకు సిద్ధమైంది. వికెట్ కీపర్ బ్యాటర్, కెప్టెన్ భావికా అహిరే భారత్ ఇన్నింగ్స్‌ను ప్రారంభిస్తారు.",
-   "fmt": [
-    "intl",
-    "t20",
-    "women"
-   ],
-   "en": {
-    "title": "India to face Sri Lanka in U19 Women's Asia Cup final",
-    "summary": "India relies on its batting strength to tackle the spin threat. Captain and wicketkeeper-batter Bhavika Ahire opens the innings for India."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/batting-might-meets-spin-threat-as-india-face-sri-lanka-in-u19-womens-asia-cup-final/article71836347.ece",
-   "time": "2026-12-19T20:48:35+00:00",
-   "orig_title": "Batting might meets spin threat as India face Sri Lanka in U19 Women's Asia Cup final"
-  },
-  {
-   "id": "c17977569562592",
-   "title": "ఇంగ్లాండ్‌తో ఏకైక టెస్టుకు భారత్ ఉమెన్స్ ఏ సిద్ధం",
-   "summary": "ఇంగ్లాండ్‌తో జరగనున్న ఏకైక టెస్టు మ్యాచ్‌లో ఆధిక్యం సాధించేందుకు భారత మహిళల ఏ జట్టు సన్నద్ధమవుతోంది. అంతకుముందు జరిగిన టీ20 సిరీస్‌ను భారత్ కైవసం చేసుకుంది.",
-   "fmt": [
-    "women",
-    "test",
-    "intl"
-   ],
-   "en": {
-    "title": "India Women A ready to face England in only Test",
-    "summary": "India Women A team is preparing to take the lead against England in the upcoming lone Test match. Earlier, India secured victories in the limited-overs series."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/india-womens-a-set-to-take-lead-against-england-in-one-off-test/article71836346.ece",
-   "time": "2026-12-19T20:48:34+00:00",
-   "orig_title": "India Women’s A set to take lead against England in one-off Test"
-  },
-  {
-   "id": "c17977569663073",
-   "title": "వసీమ్ అక్రమ్ ప్రశంసలు: సూర్యవంశీ శతాబ్దాలకోసారి వచ్చే అరుదైన ప్రతిభ",
-   "summary": "సూర్యవంశీ ప్రదర్శన శతాబ్దాలకోసారి కనిపించే అరుదైన ప్రతిభని పాకిస్థాన్ మాజీ పేసర్ వసీమ్ అక్రమ్ అభివర్ణించారు. అలాగే ఫిట్‌నెస్ విషయంలో యువ క్రికెటర్లకు ఆయన సూచనలు చేశారు.",
-   "fmt": [
-    "intl"
-   ],
-   "en": {
-    "title": "Wasim Akram praises Sooryavanshi as a once-in-a-century talent",
-    "summary": "Former fast bowler Wasim Akram described Sooryavanshi as a once-in-a-century talent and also gave a direct message regarding fitness to young cricketers."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/sooryavanshi-a-talent-that-comes-once-in-centuries-says-wasim-akram/article71836349.ece",
-   "time": "2026-12-19T20:38:36+00:00",
-   "orig_title": "Sooryavanshi a talent that comes once in centuries, says Wasim Akram"
-  },
-  {
-   "id": "c17977569739244",
-   "title": "సఫారీలపై భారత్ మహిళల జట్టు సిరీస్ విజయం",
-   "summary": "హర్మన్‌ప్రీత్, ఘోష్, మంధాన, షఫాలీ రాణించడంతో భారత్ భారీ స్కోరు సాధించింది. సాయలి సత్గరే నాలుగు వికెట్లు తీసి దక్షిణాఫ్రికా ఇన్నింగ్స్‌ను దెబ్బకొట్టడంతో భారత్ సిరీస్ కైవసం చేసుకుంది.",
+   "id": "c17980504959881",
+   "title": "సఫారీ గడ్డపై అద్భుత విజయాన్ని అందుకున్న స్మృతి సేన",
+   "summary": "ఆఫ్రికా పర్యటనలో స్మృతి మంధాన నేతృత్వంలోని జట్టు అద్భుత ప్రదర్శనతో తిరుగులేని విజయం సాధించిందని వార్తలు వస్తున్నాయి.",
    "fmt": [
     "intl",
     "women"
    ],
    "en": {
-    "title": "India women secure series victory against South Africa",
-    "summary": "Strong performances by Harmanpreet, Ghosh, Mandhana, and Shafali propelled India to a massive total. Sayali Satghare claimed four early wickets to dismantle South Africa and seal the series."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567738.html?ex_cid=OTC-RSS",
-   "time": "2026-12-19T20:09:19+00:00",
-   "orig_title": "Harmanpreet, Ghosh, Mandhana and Shafali power India to series victory"
-  },
-  {
-   "id": "c17977569808925",
-   "title": "వచ్చే పది నెలల పాటు ఫ్రాంచైజీ క్రికెట్ ఆడనని స్పష్టం చేసిన ట్రావిస్ హెడ్",
-   "summary": "ట్రావిస్ హెడ్ వచ్చే పది నెలల పాటు ఎలాంటి ఫ్రాంచైజీ క్రికెట్ మ్యాచ్‌లలో పాల్గొనబోరని సమాచారం వెలువడింది. ఈ వారంలో పీఎస్‌ఎల్‌ రిక్రూట్‌మెంట్‌ ప్రక్రియలో అతని పేరు చర్చకు వచ్చినట్లు తెలిసింది.",
-   "fmt": [
-    "t20",
-    "intl",
-    "domestic"
-   ],
-   "en": {
-    "title": "Travis Head to skip franchise cricket for the upcoming ten months",
-    "summary": "Reports indicate that Travis Head will not participate in any franchise cricket matches for the next ten months. His name was recently discussed during the PSL recruitment process this week."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567729.html?ex_cid=OTC-RSS",
-   "time": "2026-12-19T17:56:42+00:00",
-   "orig_title": "Head: No franchise cricket for next ten months"
-  },
-  {
-   "id": "c17977569879206",
-   "title": "విజయ Hazare ట్రోఫీలో ముంబై ఘనవిజయం, యశస్వి జైస్వాల్ మరియు సర్ఫరాజ్ మెరుపులు",
-   "summary": "విజయ Hazare ట్రోఫీలో ముంబై జట్టు వరుసగా మూడో విజయాన్ని నమోదు చేసింది. యశస్వి జైస్వాల్ మరియు సర్ఫరాజ్ ఖాన్ అజేయ భాగస్వామ్యంతో జట్టును గెలిపించారు.",
-   "fmt": [
-    "domestic"
-   ],
-   "en": {
-    "title": "Mumbai cruises to victory in Vijay Hazare Trophy powered by Jaiswal and Sarfaraz",
-    "summary": "Mumbai secured its third consecutive win in the Vijay Hazare Trophy. Yashasvi Jaiswal and Sarfaraz Khan formed an unbroken partnership to lead the team to victory."
+    "title": "Smriti and her squad secure a brilliant victory on African soil",
+    "summary": "Reports state that the team led by Smriti Mandhana delivered a stellar performance to achieve a remarkable win during their Africa tour."
    },
    "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-jaiswal-sarfaraz-make-it-a-stroll-in-the-park-for-mumbai/article71836239.ece",
-   "time": "2026-12-19T17:40:29+00:00",
-   "orig_title": "Vijay Hazare Trophy: Jaiswal, Sarfaraz make it a stroll in the park for Mumbai"
+   "link": "https://www.thehindu.com/sport/cricket/smriti-and-co-have-a-perfect-african-safari/article71849363.ece",
+   "time": "2026-12-23T14:15:43+00:00",
+   "orig_title": "Smriti and Co. have a perfect African safari"
   },
   {
-   "id": "c17976952525340",
-   "title": "తమిళనాడు క్రికెటర్ ఆండ్రీ తన పాత్రపై హర్షం వ్యక్తం చేశారు",
-   "summary": "ఇరవై ఏళ్ల తమిళనాడు బ్యాటర్ ఆండ్రీ తన షాట్ ఎంపిక మెరుగుపడిందని మరియు ఆటగాడిగా పరిణితి చెందుతున్నానని ఆనందం వ్యక్తం చేశారు.",
+   "id": "c17980505084662",
+   "title": "అండర్-23 పురుషుల టైటిల్‌ను గెలుచుకున్న పంజాబ్ జట్టు",
+   "summary": "జరిగిన అండర్-23 పురుషుల క్రికెట్ పోటీల్లో పంజాబ్ జట్టు విజేతగా నిలిచి టైటిల్‌ను సొంతం చేసుకుంది.",
    "fmt": [
     "domestic"
    ],
    "en": {
-    "title": "Tamil Nadu cricketer Andre is happy with his role",
-    "summary": "Twenty-year-old Tamil Nadu batter Andre expressed happiness that his shot selection has improved and he is maturing as a player."
+    "title": "Punjab clinches the men's under-23 championship title",
+    "summary": "The Punjab team emerged victorious and secured the title in the men's under-23 cricket tournament."
    },
    "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/tamil-nadus-hero-andre-delighted-with-fulfilling-his-role/article71835799.ece",
-   "time": "2026-12-19T15:17:43+00:00",
-   "orig_title": "Tamil Nadu’s hero Andre delighted with fulfilling his role"
+   "link": "https://www.thehindu.com/sport/cricket/punjab-wins-mens-under-23-title/article71849362.ece",
+   "time": "2026-12-23T14:14:02+00:00",
+   "orig_title": "Punjab wins men’s under-23 title"
   },
   {
-   "id": "c17976916635940",
-   "title": "విజయ్ హజారే ట్రోఫీలో తమిళనాడు విజయం, ఆండ్రీ అద్భుత శతకం",
-   "summary": "విజయ్ హజారే ట్రోఫీలో తమిళనాడు జట్టు వరుసగా మూడో విజయం సాధించింది. మధ్యప్రదేశ్‌తో జరిగిన పోరులో ఆండ్రీ అద్భుతమైన శతకంతో చెలరేగాడు. ఈ మ్యాచ్‌లో తమిళనాడు విజయం సాధించగా, శుభమ్ చేసిన పరుగుల ప్రయత్నం ఫలించలేదు.",
-   "fmt": [
-    "domestic"
-   ],
-   "en": {
-    "title": "Vijay Hazare Trophy: Andre shines as Tamil Nadu secures victory",
-    "summary": "Tamil Nadu achieved its third consecutive win in the Vijay Hazare Trophy. Andre played a brilliant innings to help his team triumph over Madhya Pradesh, while Shubham's notable knock went in vain."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-andre-stamps-his-authority-in-tns-victory-over-mp/article71835588.ece",
-   "time": "2026-12-19T14:35:07+00:00",
-   "orig_title": "Vijay Hazare Trophy: Andre stamps his authority in TN’s victory over MP"
-  },
-  {
-   "id": "c17976916703431",
-   "title": "విజయ్ హజారే ట్రోఫీలో ఉత్తర ప్రదేశ్ ఘన విజయం",
-   "summary": "విజయ్ హజారే ట్రోఫీలో గార్గ్, జుయల్ మరియు పేస్ బౌలర్ల ప్రదర్శనతో ఉత్తర ప్రదేశ్ జట్టు భారీ విజయాన్ని నమోదు చేసింది.",
-   "fmt": [
-    "domestic"
-   ],
-   "en": {
-    "title": "Uttar Pradesh secures massive victory in Hazare Trophy",
-    "summary": "Uttar Pradesh achieved a big win in the Hazare Trophy, driven by strong performances from Garg, Juyal, and their fast bowlers."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/hazare-trophy-garg-juyal-and-pacers-power-uttar-pradesh-to-big-win/article71835479.ece",
-   "time": "2026-12-19T14:14:01+00:00",
-   "orig_title": "Hazare Trophy: Garg, Juyal and pacers power Uttar Pradesh to big win"
-  },
-  {
-   "id": "c17976916772252",
-   "title": "అంతర్జాతీయ క్రికెట్ కు వీడ్కోలు పలికిన గ్రేమ్ క్రీమర్",
-   "summary": "జింబాబ్వే క్రికెట్ ను మరింత అభివృద్ధి చేయడానికి తన వంతు సహాయం అందిస్తానని గ్రేమ్ క్రీమర్ తెలిపారు. ఆయన అన్ని రకాల క్రికెట్ పోటీలకు ముగింపు పలికారు.",
-   "fmt": [
-    "intl"
-   ],
-   "en": {
-    "title": "Graeme Cremer announces retirement from all formats of cricket",
-    "summary": "Graeme Cremer has ended his career across all formats of cricket. He expressed hope of helping Zimbabwean cricket reach greater heights in the future."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567702.html?ex_cid=OTC-RSS",
-   "time": "2026-12-19T14:11:04+00:00",
-   "orig_title": "Graeme Cremer retires from all forms of cricket at 40"
-  },
-  {
-   "id": "c17976883202350",
-   "title": "విజయ్ హజారే ట్రోఫీ: పంత్ శతకంతో ఢిల్లీ ఘన విజయం",
-   "summary": "విజయ్ హజారే ట్రోఫీలో ఢిల్లీ కెప్టెన్ శతకంతో అదరగొట్టి జట్టును విజయపథంలో నిలిపాడు. ఈ మ్యాచ్‌లో బదోని ఆల్‌రౌండ్ ప్రతిభ కనబరచగా, రాజస్థాన్ లక్ష్య ఛేదనలో వెనుకబడిపోయింది.",
-   "fmt": [
-    "domestic"
-   ],
-   "en": {
-    "title": "Vijay Hazare Trophy: Pant century guides Delhi to victory",
-    "summary": "In the Vijay Hazare Trophy, Delhi's captain bounced back with a brilliant century to lead his team to their first win. Badoni delivered an all-round show, while Rajasthan failed to chase the target."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-pants-belligerent-hundred-sets-up-delhis-first-win/article71835387.ece",
-   "time": "2026-12-19T13:42:33+00:00",
-   "orig_title": "Vijay Hazare Trophy: Pant’s belligerent hundred sets up Delhi’s first win"
-  },
-  {
-   "id": "c17976883269431",
-   "title": "పెద్ద స్కోర్లు సాధించడమే యశ్ ధుల్ లక్ష్యం",
-   "summary": "తాజా ఇన్నింగ్స్‌లలో మంచి ఆరంభాలను దక్కించుకున్న యశ్ ధుల్, వాటిని భారీ స్కోర్లుగా మలచాలని పట్టుదలగా ఉన్నారు.",
-   "fmt": [
-    "domestic"
-   ],
-   "en": {
-    "title": "Yash Dhull aims to convert recent starts into big scores",
-    "summary": "Yash Dhull is determined to convert his recent good starts into much larger scores."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/yash-dhull-keen-to-convert-his-recent-good-starts-into-bigger-scores/article71835290.ece",
-   "time": "2026-12-19T13:23:39+00:00",
-   "orig_title": "Yash Dhull keen to convert his recent good starts into bigger scores"
-  },
-  {
-   "id": "c17976883339412",
-   "title": "సిడ్నీ డెర్బీలో ఫెర్గూసన్ అద్భుత ప్రదర్శన, థండర్ విజయం",
-   "summary": "సిడ్నీ డెర్బీ పోరులో థండర్ జట్టు విజయం సాధించింది. ఈ మ్యాచ్‌లో ఫెర్గూసన్ అద్భుతమైన ఆటతీరుతో ఆకట్టుకున్నాడు. థండర్ ఆరు వికెట్ల నష్టానికి 163 పరుగులు చేసింది.",
-   "fmt": [
-    "t20",
-    "domestic"
-   ],
-   "en": {
-    "title": "Ferguson shines as Thunder triumphs in Sydney derby",
-    "summary": "Thunder secured a victory in the Sydney derby match. Ferguson starred with an impressive performance as Thunder posted 163 runs for the loss of six wickets."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567693.html?ex_cid=OTC-RSS",
-   "time": "2026-12-19T13:05:03+00:00",
-   "orig_title": "Ferguson stars as Thunder prevail in Sydney derby"
-  },
-  {
-   "id": "c17976883409443",
-   "title": "దక్షిణాఫ్రికాతో రెండో వన్డేలో టాస్ గెలిచి బ్యాటింగ్ ఎంచుకున్న భారత్",
-   "summary": "మూడు వన్డేల సిరీస్‌లో భాగంగా దక్షిణాఫ్రికాతో జరుగుతున్న రెండో మ్యాచ్‌లో భారత్ టాస్ గెలిచి బ్యాటింగ్ ఎంచుకుంది. తొలి మ్యాచ్‌లో నెగ్గి భారత్ ముందంజలో ఉంది.",
-   "fmt": [
-    "intl",
-    "odi"
-   ],
-   "en": {
-    "title": "India choose to bat first against South Africa in second ODI",
-    "summary": "India won the toss and decided to bat first in the second one-day match against South Africa. India currently leads the three-match series."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/india-south-africa-womens-one-day-cricket-match-december-19-2026/article71835166.ece",
-   "time": "2026-12-19T12:58:20+00:00",
-   "orig_title": "India elect to bat against South Africa in 2nd One-dayer"
-  },
-  {
-   "id": "c17976852223740",
-   "title": "కేప్ టౌన్‌లో మహిళల వన్డే: టాస్ గెలిచి బ్యాటింగ్ ఎంచుకున్న భారత్",
-   "summary": "India chose to bat in the women's ODI held in Cape Town after seventeen years. India leads the three-match series one-nil, and both teams remained unchanged for this fixture.",
-   "fmt": [
-    "odi",
-    "intl",
-    "women"
-   ],
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567682.html?ex_cid=OTC-RSS",
-   "time": "2026-12-19T12:35:30+00:00",
-   "orig_title": "India opt to bat in Cape Town's first women's ODI in 17 years",
-   "en": {
-    "title": "Women's ODI in Cape Town: India win toss and opt to bat",
-    "summary": "India chose to bat in the women's ODI held in Cape Town after seventeen years. India leads the three-match series one-nil, and both teams remained unchanged for this fixture."
-   }
-  },
-  {
-   "id": "c17976808242390",
-   "title": "బొటనవేలికి గాయమైనా బ్యాటింగ్ చేయనున్న లువాన్-డ్రే ప్రిటోరియస్",
-   "summary": "బొటనవేలి విరిగినప్పటికీ లువాన్-డ్రే ప్రిటోరియస్ బ్యాటింగ్‌కు దిగనున్నట్లు క్రికెట్ సౌతాఫ్రికా ప్రకటన ద్వారా వెల్లడైంది. అయితే అతను మ్యాచ్‌లో మిగిలిన సమయంలో ఫీల్డింగ్ చేయడని స్పష్టమైంది.",
+   "id": "c17980505201493",
+   "title": "శ్రీలంకతో రెండో టీ20లో సిరీస్ కైవసం చేసుకునేందుకు భారత్ సిద్ధం",
+   "summary": "గురువారం శ్రీలంకతో జరగనున్న రెండో టీ20 మ్యాచ్‌లో సిరీస్ దక్కించుకోవాలని భారత్ భావిస్తోంది. స్పిన్నర్లు అక్షర్, వరుణ్ లతో పాటు శ్రేయస్, తిలక్ వర్మ, శివం తదితరులు ఈ పోరులో కీలక పాత్ర పోషించనున్నారు.",
    "fmt": [
     "intl",
     "t20"
    ],
    "en": {
-    "title": "Lhuan-dre Pretorius to bat despite a broken thumb",
-    "summary": "Cricket South Africa confirmed that Lhuan-dre Pretorius will bat despite fracturing his thumb, though he will not field for the rest of the match."
+    "title": "India aims to seal T20I series against Sri Lanka in second match",
+    "summary": "India aims to secure the T20I series against Sri Lanka in the second match on Thursday. Spinners Axar and Varun, along with batters Shreyas, Tilak Varma, and Shivam, are expected to play key roles."
    },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567670.html?ex_cid=OTC-RSS",
-   "time": "2026-12-19T11:38:00+00:00",
-   "orig_title": "Lhuan-dre Pretorius to bat despite fracturing thumb"
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/will-india-wrap-up-the-t20i-series-against-sri-lanka-in-the-second-game-on-thursday/article71849272.ece",
+   "time": "2026-12-23T14:12:41+00:00",
+   "orig_title": "Will India wrap up the T20I series against Sri Lanka in the second game on Thursday?"
   },
   {
-   "id": "c17976808311711",
-   "title": "జాన్సన్ మమ్మల్ని మోసం చేశాడన్న రికీ పాంటింగ్",
-   "summary": "పంజాబ్ కింగ్స్ హెడ్ కోచ్ రికీ పాంటింగ్ మాట్లాడుతూ, జాన్సన్ తమను ఇబ్బందుల్లో పడేశాడని తెలిపాడు. అలాగే తొడ కండరాల గాయంతో బాధపడుతున్న స్టోయినిస్ స్థానంలో చౌదరిని ప్రత్యామ్నాయంగా పరిశీలిస్తున్నట్లు పేర్కొన్నాడు.",
+   "id": "c17980505271684",
+   "title": "హర్ష్ దూబే సుదీర్ఘ వేచిచూసే ధోరణికి సిద్ధంగా ఉన్నాడు",
+   "summary": "క్రికెటర్ హర్ష్ దూబే తన అవకాశం కోసం వేచి చూసేందుకు మానసికంగా సిద్ధమయ్యాడు. ఈ విషయాన్ని ఒక కథనం ద్వారా వెల్లడించారు.",
    "fmt": [
-    "ipl",
+    "domestic"
+   ],
+   "en": {
+    "title": "Harsh Dubey prepared to wait patiently for his chance",
+    "summary": "Cricketer Harsh Dubey is ready to wait for his opportunity. This information was highlighted in a recent report."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/harsh-dubey-ready-to-play-the-waiting-game/article71848930.ece",
+   "time": "2026-12-23T14:07:40+00:00",
+   "orig_title": "Harsh Dubey ready to play the waiting game"
+  },
+  {
+   "id": "c17980505823145",
+   "title": "సజనా అద్భుత బౌలింగ్ ప్రదర్శన, ఉత్తరాఖండ్ విలవిల",
+   "summary": "ఉత్తరాఖండ్‌తో జరిగిన మ్యాచ్‌లో సజనా అద్భుతమైన బౌలింగ్ ప్రదర్శన కనబరిచింది. ఆమె తొమ్మిది ఓవర్లు వేసి ഒక్క పరుగు కూడా ఇవ్వకుండా మూడు వికెట్లు పడగొట్టింది.",
+   "fmt": [
+    "domestic",
+    "women"
+   ],
+   "en": {
+    "title": "Sajana delivers stunning bowling spell to dismantle Uttarakhand",
+    "summary": "Sajana put on an incredible bowling performance against Uttarakhand. She bowled nine overs, conceded zero runs, and managed to pick up three wickets."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/sajanas-incredible-spell-of-9-9-0-3-rocks-uttarakhand/article71849208.ece",
+   "time": "2026-12-23T13:34:27+00:00",
+   "orig_title": "Sajana’s incredible spell of 9-9-0-3 rocks Uttarakhand"
+  },
+  {
+   "id": "c17980505956886",
+   "title": "కటక్ వేదికగా రెండో టీ20కి భారత్ సిద్ధం, శ్రీలంక మార్పులపై ఆలోచన",
+   "summary": "మొదటి టీ20లో విజయం సాధించిన భారత జట్టు తుది జట్టులో మార్పులు కోరుకోవడం లేదు. శ్రీలంక మాత్రం మహేష్ తీక్షణ స్థానంలో పేసర్‌ను తీసుకునే అవకాశం ఉంది.",
+   "fmt": [
+    "intl",
     "t20"
    ],
    "en": {
-    "title": "Ricky Ponting says Jansen left them in a lurch",
-    "summary": "Punjab Kings head coach Ricky Ponting stated that Jansen has left them in trouble. He also mentioned that they are considering Chaudhary as a replacement for Stoinis, who is dealing with a hamstring injury."
+    "title": "India ready for second T20 in Cuttack, Sri Lanka weighing team changes",
+    "summary": "Having won the first T20I easily, India do not need to change their lineup. Meanwhile, Sri Lanka are considering adding a fast bowler to replace Maheesh Theekshana."
    },
    "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567665.html?ex_cid=OTC-RSS",
-   "time": "2026-12-19T11:10:37+00:00",
-   "orig_title": "Ponting: 'Jansen left us in the lurch'"
+   "link": "https://www.cricinfo.com/ci/content/story/1568108.html?ex_cid=OTC-RSS",
+   "time": "2026-12-23T13:21:20+00:00",
+   "orig_title": "India look for more of the same in Cuttack, Sri Lanka need much more"
   },
   {
-   "id": "c17976808381082",
-   "title": "పీఎస్‌ఎల్‌ కొత్త బిజినెస్ మోడల్, విదేశీ ఆటగాళ్లపై ఫ్రాంచైజీల మధ్య భిన్నాభిప్రాయాలు",
-   "summary": "కొత్త బిజినెస్ మోడల్‌పై పీఎస్‌ఎల్‌ ఫ్రాంచైజీల మధ్య విభేదాలు వచ్చాయి. ప్రముఖ విదేశీ ఆటగాళ్ల ఎంపిక విషయంలో ఈ భిన్నాభిప్రాయాలు వ్యక్తమయ్యాయని ఫవాద్ సర్వర్ తెలిపారు.",
+   "id": "c17980506089377",
+   "title": "డెర్బీ నైట్‌క్లబ్ ఘటనలో బౌలర్ కార్స్‌పై చర్యలు",
+   "summary": "డెర్బీ నైట్‌క్లబ్ ఘటన నేపథ్యంలో క్రికెట్ రెగ్యులేటర్ బౌలర్ కార్స్‌ను మందలించింది. ఆయనను సెలెక్షన్ నుంచి తప్పించకపోతే జరిమానా, సస్పెన్షన్ శిక్షలు పడేవని అధికారులు తెలిపారు.",
+   "fmt": [
+    "intl",
+    "domestic"
+   ],
+   "en": {
+    "title": "Bowler Carse reprimanded by Cricket Regulator after Derby nightclub incident",
+    "summary": "The Cricket Regulator has reprimanded bowler Carse following an incident at a Derby nightclub. Officials stated he would have faced a fine and suspension if he had not been dropped from selection."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568132.html?ex_cid=OTC-RSS",
+   "time": "2026-12-23T13:07:54+00:00",
+   "orig_title": "Carse issued with reprimand following Derby nightclub incident"
+  },
+  {
+   "id": "c17980506161378",
+   "title": "युవ క్రికెటర్లకు ఆర్థికాంశాలపై అవగాహన కల్పించాలి: అమేయ్ ఖురాసియా",
+   "summary": "యువ ఆటగాళ్లు ఆర్థిక విషయాలపై అవగాహన పెంపొందించుకునేలా బీసీసీఐ, రాష్ట్ర సంఘాలు ప్రత్యేక శిక్షణా కార్యక్రమాలు ఏర్పాటు చేయాలని మాజీ క్రికెటర్ అమేయ్ ఖురాసియా కోరారు.",
+   "fmt": [
+    "intl",
+    "domestic"
+   ],
+   "en": {
+    "title": "Khurasiya advises BCCI and state boards to hold financial literacy sessions for youth",
+    "summary": "Former cricketer Amay Khurasiya urged the BCCI and state cricket associations to conduct financial literacy classes for young players."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/amay-khurasiya-urges-bcci-state-associations-financial-literacy-sessions-young-cricketers/article71849001.ece",
+   "time": "2026-12-23T13:03:16+00:00",
+   "orig_title": "Khurasiya urges BCCI and State associations to conduct financial literacy sessions for young players"
+  },
+  {
+   "id": "c17980506238169",
+   "title": "లియామ్ స్కాట్ అద్భుత ప్రదర్శన, థండర్పై స్ట్రైకర్స్ విజయం",
+   "summary": "బాల్తో మూడు వికెట్లు తీసి, బ్యాట్తో అత్యధిక పరుగులు సాధించిన లియామ్ స్కాట్ ప్రతిభతో స్ట్రైకర్స్ జట్టు థండర్ను ఘనంగా ఓడించింది.",
    "fmt": [
     "t20",
     "domestic"
    ],
    "en": {
-    "title": "PSL franchises divided over new business model and overseas players",
-    "summary": "PSL franchises are divided over a new business model regarding major overseas player signings, according to franchise owner Fawad Sarwar."
+    "title": "Liam Scott shines as Strikers defeat Thunder",
+    "summary": "Liam Scott took three wickets and scored the most runs with the bat as the Strikers convincingly defeated the Thunder."
    },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/psl-franchises-divided-over-big-overseas-signings-as-pcb-works-on-new-business-model/article71834855.ece",
-   "time": "2026-12-19T11:08:10+00:00",
-   "orig_title": "PSL franchises divided over big overseas signings as PCB works on new business model"
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568133.html?ex_cid=OTC-RSS",
+   "time": "2026-12-23T12:40:41+00:00",
+   "orig_title": "Liam Scott too good as Strikers steamroll Thunder"
   },
   {
-   "id": "c17976772944260",
-   "title": "ఇంగ్లాండ్ భారీ ఆధిక్యం, హాఫ్ సెంచరీతో రాణించిన జో రూట్",
-   "summary": "మూడో రోజు ఉదయం మూడు వికెట్లు తీసినప్పటికీ, దక్షిణాఫ్రికా జట్టు ఓటమి నుంచి తప్పించుకోవడానికి చాలా కష్టపడాల్సి వస్తోంది. జో రూట్ అర్ధ శతకం సాధించి ఇంగ్లాండ్ జట్టుకు భారీ ఆధిక్యాన్ని అందించాడు.",
+   "id": "c179805063636910",
+   "title": "అక్షర్, అభిషేక్, కిషన్ అద్భుత ప్రదర్శనతో శ్రీలంకపై భారత్ విజయం",
+   "summary": "శ్రీలంక నిర్దేశించిన లక్ష్యాన్ని భారత్ సులభంగా ఛేదించింది. అక్షర్ పటేల్, అభిషేక్ శర్మ, ఇಶాన్ కిషన్ రాణించడంతో భారత్ తొలి విజయం సాధించి ఆధిక్యంలో నిలిచింది.",
+   "fmt": [
+    "intl",
+    "t20"
+   ],
+   "en": {
+    "title": "Axar, Abhishek and Kishan star as India take lead against Sri Lanka",
+    "summary": "India chased down the target successfully against Sri Lanka. Strong performances from Axar Patel, Abhishek Sharma, and Kishan helped India secure the opening win and the lead."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568073.html?ex_cid=OTC-RSS",
+   "time": "2026-12-23T12:26:16+00:00",
+   "orig_title": "Axar, Abhishek, Kishan help India cruise to 1-0 lead"
+  },
+  {
+   "id": "c179805064919011",
+   "title": "మెక్‌డొనాల్డ్, బెయిలీలపై ఆస్ట్రేలియా క్రికెట్ బోర్డుకు పూర్తి నమ్మకం ఉంది",
+   "summary": "ఆస్ట్రేలియా క్రికెట్ బోర్డు తమ కోచ్ మెక్‌డొనాల్డ్, సెలెక్టర్ బెయిలీలపై పూర్తి విశ్వాసం ఉంచింది. ఈ ఏడాది అన్ని ఫార్మాట్లలో ఆ జట్టు యాభై శాతத்திற்கும் తక్కువ విజయాలు నమోదు చేసింది.",
+   "fmt": [
+    "intl",
+    "test",
+    "odi",
+    "t20"
+   ],
+   "en": {
+    "title": "Cricket Australia expresses high confidence in McDonald and Bailey",
+    "summary": "Cricket Australia has strong confidence in coach McDonald and selector Bailey. The team enters their final match of the year after winning less than half of their matches across all formats in 2026."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568124.html?ex_cid=OTC-RSS",
+   "time": "2026-12-23T10:18:10+00:00",
+   "orig_title": "CA has 'lot of confidence' in McDonald and Bailey"
+  },
+  {
+   "id": "c179805066136812",
+   "title": "టెస్ట్ ర్యాంకింగ్స్‌లో జో రూట్, రాబిన్సన్ అగ్రస్థానం",
+   "summary": "జోహాన్నెస్‌బర్గ్ విజయం తర్వాత ఇంగ్లాండ్ ఆటగాళ్లు జో రూట్, రాబిన్సన్ టెస్ట్ బ్యాటింగ్, బౌలింగ్ జాబితాలలో ప్రథమ స్థానంలో నిలిచారు. 1959 తర్వాత ఇంగ్లాండ్ నుంచి ఇలా జరగడం ఇదే మొదటిసారి.",
    "fmt": [
     "intl",
     "test"
    ],
    "en": {
-    "title": "Joe Root fifty helps England build a massive lead against South Africa",
-    "summary": "Despite taking three wickets on the third morning, South Africa faces a massive challenge to avoid defeat. Joe Root scored a half-century to build a big lead for England."
+    "title": "Root and Robinson claim top spots in Test rankings",
+    "summary": "Following their triumph in Johannesburg, England players Joe Root and Robinson reached the top of the Test batting and bowling charts. This marks the first time since 1959 for England."
    },
    "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567664.html?ex_cid=OTC-RSS",
-   "time": "2026-12-19T10:30:53+00:00",
-   "orig_title": "Joe Root fifty builds big lead for England"
+   "link": "https://www.cricinfo.com/ci/content/story/1568122.html?ex_cid=OTC-RSS",
+   "time": "2026-12-23T09:15:28+00:00",
+   "orig_title": "Root, Robinson go top of Test rankings after Johannesburg triumph"
   },
   {
-   "id": "c17976773475891",
-   "title": "మూడో వన్డేలో శ్రీలంకపై టాస్ గెలిచిన భారత్ ఫీల్డింగ్ ఎంచుకుంది",
-   "summary": "శ్రీలంకతో జరుగుతున్న మూడో వన్డేలో భారత జట్టు టాస్ నెగ్గి బౌలింగ్ ఎంచుకుంది. బెంగళూరులో జరిగిన గత మ్యాచ్‌లోని తుది జట్టునే భారత్ కొనసాగించగా, లంక జట్టులోకి కమిందు మెండిస్ తిరిగి వచ్చాడు.",
-   "fmt": [
-    "odi",
-    "intl"
-   ],
-   "en": {
-    "title": "India elect to bowl after winning the toss against Sri Lanka in third ODI",
-    "summary": "India chose to field first after winning the toss in the third ODI against Sri Lanka. India kept the same playing eleven from the previous match in Bengaluru, while Kamindu Mendis came back into the Sri Lankan team."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/india-sri-lanka-3rd-final-odi-match/article71834759.ece",
-   "time": "2026-12-19T10:16:45+00:00",
-   "orig_title": "IND vs SL ODIs: India opt to bowl against Sri Lanka in 3rd ODI"
-  },
-  {
-   "id": "c17976704304120",
-   "title": "తడ హోరులో సిరీస్ విజేత తేల్చే పోరు: శ్రీలంక మార్పులు, భారత్ యథాతథం",
-   "summary": "అహ్మదాబాద్‌లో నిర్ణయాత్మక వన్డే పోరులో శ్రీలంక జట్టు అవిష్కా ఫెర్నాండో స్థానంలో కమిందు మెండిస్‌ను బరిలోకి దింపింది. గత మ్యాచ్‌లో విజయం సాధించిన భారత జట్టు మాత్రం ఎలాంటి మార్పులు లేకుండా అదే పదిహేకొకరితో ఆడుతోంది.",
-   "fmt": [
-    "odi",
-    "intl"
-   ],
-   "en": {
-    "title": "India keeps unchanged XI for series decider; Sri Lanka brings in Mendis",
-    "summary": "For the ODI series decider in Ahmedabad, Sri Lanka replaced Avishka Fernando with Kamindu Mendis in their lineup. Meanwhile, India fielded the exact same playing eleven that won their previous encounter."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567650.html?ex_cid=OTC-RSS",
-   "time": "2026-12-19T08:22:34+00:00",
-   "orig_title": "Unchanged India field in ODI series decider; Sri Lanka bring in Kamindu Mendis"
-  },
-  {
-   "id": "c17976673493860",
-   "title": "అడిలైడ్‌లో హెడ్ అద్భుత శతకం, ఉత్కంఠగా టెస్ట్ మ్యాచ్",
-   "summary": "మూడో రోజు టీ విరామ సమయానికి ఆస్ట్రేలియా ఏడు వికెట్లు కోల్పోయి 94 పరుగులు వెనుకంజలో ఉంది. నాథన్ స్మిత్ పోరాటంతో టెస్ట్ మ్యాచ్ సమఉజ్జీగా నిలిచింది.",
-   "fmt": [
-    "test",
-    "intl"
-   ],
-   "en": {
-    "title": "Head scores brilliant century in Adelaide as Test remains balanced",
-    "summary": "At tea on day three, Australia lost seven wickets and trailed by 94 runs, keeping the Test match evenly poised thanks to Nathan Smith."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567624.html?ex_cid=OTC-RSS",
-   "time": "2026-12-19T05:35:40+00:00",
-   "orig_title": "Head hits fifth Adelaide century but Nathan Smith keeps Test in the balance"
-  },
-  {
-   "id": "c17976673563361",
-   "title": "గాయాల కారణంగా బిబిఎల్ టోర్నీకి మిచెల్ ఓవెన్, రిలే మెరిడిత్ దూరం",
-   "summary": "హోబర్ట్ హరికేన్స్ తరఫున ఆడుతున్న మిచెల్ ఓవెన్ కాలి మణికట్టు గాయంతో, రిలే మెరిడిత్ భుజం గాయంతో బిగ్ బాష్ లీగ్ మిగతా మ్యాచ్‌లకు దూరమయ్యే అవకాశాలున్నాయి.",
-   "fmt": [
-    "t20",
-    "domestic"
-   ],
-   "en": {
-    "title": "Mitchell Owen and Riley Meredith set to miss remaining BBL matches due to injuries",
-    "summary": "Hobart Hurricanes players Mitchell Owen and Riley Meredith are likely to miss the rest of the Big Bash League season after sustaining ankle and shoulder injuries respectively during their opening match against Brisbane Heat."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567632.html?ex_cid=OTC-RSS",
-   "time": "2026-12-19T05:00:29+00:00",
-   "orig_title": "Owen and Meredith likely to miss rest of the BBL through injury"
-  },
-  {
-   "id": "c17976673633332",
-   "title": "మిడిల్సెక్స్ కౌంటీకి జరిమానా విధించిన క్రికట్ బోర్డు",
-   "summary": "గతంలో సీఈఓగా పనిచేసిన వ్యక్తి ప్రవర్తనా నియమావళిని ఉల్లంఘించడంతో మిడిల్సెక్స్ సంస్థకు జరిమానా దక్కింది. జూనియర్ ఉద్యోగుల పట్ల ఆయన అమర్యాదగా ప్రవర్తించినట్లు తేలింది.",
-   "fmt": [
-    "domestic"
-   ],
-   "en": {
-    "title": "Middlesex penalized following former chief executive's misconduct",
-    "summary": "Middlesex faced a fine after their former chief executive was found guilty of misconduct involving junior employees."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567607.html?ex_cid=OTC-RSS",
-   "time": "2026-12-18T18:23:50+00:00",
-   "orig_title": "Middlesex fined after former chief executive found guilty of misconduct"
-  },
-  {
-   "id": "c17976673706173",
-   "title": "రైల్వేస్ ఆటగాడు రషాన్ బేకర్ ఐపీఎల్ అనుభవంపై ఆసక్తి",
-   "summary": "ఆషెస్ సిరీస్‌కు ముందు టీ20 క్రికెట్ ఆడాలనే తన నిర్ణయం వెనుక కారణాలను ఇంగ్లండ్ పేసర్ రషాన్ బేకర్ వెల్లడించారు. భవిష్యత్తు టెస్ట్ సిరీస్‌ల కోసం ఐపీఎల్ నుంచి కొత్త విషయాలు నేర్చుకోవాలని ఆయన భావిస్తున్నారు.",
+   "id": "c179805067341413",
+   "title": "సౌతాఫ్రికా పర్యటన టెస్ట్ జట్టుకు ఓల్లీ పోప్ ఎంపిక",
+   "summary": "సౌతాఫ్రికా పర్యటన కోసం ఇంగ్లాండ్ టెస్ట్ జట్టుకు ఓల్లీ పోప్ బ్యాటింగ్, వికెట్ కీపింగ్ బ్యాకప్ గా ఎంపికయ్యాడు. స్వదేశానికి పయనమవ్వాల్సిన అతన్ని అక్కడే ఉంచాలని యాజమాన్యం నిర్ణయించింది.",
    "fmt": [
     "intl",
-    "ipl",
-    "t20",
     "test"
    ],
    "en": {
-    "title": "Baker excited for IPL experience ahead of Ashes",
-    "summary": "England fast bowler Rashan Baker explained his decision to play T20 cricket ahead of a major Test summer, looking forward to valuable learnings from the IPL for the upcoming Ashes."
+    "title": "Ollie Pope added to England Test squad for South Africa tour",
+    "summary": "Ollie Pope has been included in the England Test squad as batting and wicketkeeping cover for the South Africa tour after management decided against sending him home."
    },
    "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567605.html?ex_cid=OTC-RSS",
-   "time": "2026-12-18T18:12:15+00:00",
-   "orig_title": "Baker looks forward to 'phenomenal' IPL learnings ahead of the 2027 Ashes"
+   "link": "https://www.cricinfo.com/ci/content/story/1568119.html?ex_cid=OTC-RSS",
+   "time": "2026-12-23T08:02:29+00:00",
+   "orig_title": "Pope drafted into England Test squad as batting and wicketkeeping cover for South Africa tour"
   },
   {
-   "id": "c17977569974117",
-   "title": "బేకర్ అద్భుతమైన బౌలింగ్‌తో ఆధిక్యంలో ఇంగ్లండ్ జట్టు",
-   "summary": "వాండరర్స్ వేదికపై జరిగిన మ్యాచ్‌లో దక్షిణాఫ్రికా జట్టు బ్యాటింగ్‌లో విఫలమైంది. తొలి ఇన్నింగ్స్‌లో భారీ ఆధిక్యాన్ని కోల్పోయిన ఆ జట్టుపై ఇంగ్లండ్ జట్టు పట్టు సాధించింది.",
+   "id": "c179805069754914",
+   "title": "జింబాబ్వే వన్డేలకు భారత జట్టు కెప్టెన్ గా శ్రేయస్ అయ్యర్",
+   "summary": "జింబాబ్వే వన్డే సిరీస్ కు శ్రేయస్ అయ్యర్ నాయకత్వం వహించనున్నారు. ఇషాన్ కిషన్ వైస్ కెప్టెన్ గా ఎంపికయ్యారు. రోహిత్ శర్మ, విరాట్ కోహ్లీ కూడా ఈ జట్టులో స్థానం దక్కించుకున్నారు.",
+   "fmt": [
+    "odi",
+    "intl"
+   ],
+   "en": {
+    "title": "Shreyas Iyer to captain India in Zimbabwe ODI series",
+    "summary": "Shreyas Iyer will lead India in the upcoming ODI series against Zimbabwe. Ishan Kishan has been chosen as the vice-captain, while Rohit Sharma and Virat Kohli are also included."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568097.html?ex_cid=OTC-RSS",
+   "time": "2026-12-23T07:39:07+00:00",
+   "orig_title": "Shreyas Iyer to lead India in Zimbabwe ODIs as Test regulars prepare for BGT"
+  },
+  {
+   "id": "c179805070441415",
+   "title": "ఆస్ట్రేలియా స్పిన్ అవకాశాలపై టాడ్ మర్ఫీ కీలక వ్యాఖ్యలు",
+   "summary": "ఆస్ట్రేలియా స్పిన్నర్ టాడ్ మర్ఫీ భవిష్యత్తు గురించి ఎక్కువగా ఆలోచించకూడదని నేర్చుకున్నట్లు తెలిపారు. నాలుగు టెస్టుల్లో నాల్గవ స్పిన్నర్‌గా స్థానం దక్కించుకునేందుకు ఆయన పోటీ పడుతున్నారు.",
    "fmt": [
     "test",
     "intl"
    ],
    "en": {
-    "title": "England takes control after strong bowling performance by Baker",
-    "summary": "England established a strong lead after South Africa struggled with their batting performance during the first innings at the Wanderers."
+    "title": "Todd Murphy speaks out on Australia spin opportunities",
+    "summary": "Australia spinner Todd Murphy stated he has learned not to get too far ahead regarding his future. He is currently contending for a spot as Australia's fourth spinner in four Tests."
    },
    "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567542.html?ex_cid=OTC-RSS",
-   "time": "2026-12-18T17:20:32+00:00",
-   "orig_title": "England in control after Baker spearheads ruthless bowling display"
-  },
-  {
-   "id": "c17976673779794",
-   "title": "ఇస్లామాబాద్ యునైటెడ్‌తో చాప్మాన్ ఒప్పందం; సుల్తాన్స్ కెప్టెన్‌గా టర్నర్ కొనసాగింపు",
-   "summary": "ఇస్లామాబాద్ యునైటెడ్ జట్టుతో మార్క్ చాప్మాన్ ఒక సంవత్సరానికి ఒప్పందం కుదుర్చుకున్నారు. ముల్తాన్ సుల్తాన్స్ జట్టుకు టర్నర్ కెప్టెన్‌గా యథావిధిగా కొనసాగుతున్నారు.",
-   "fmt": [
-    "t20",
-    "domestic"
-   ],
-   "en": {
-    "title": "Chapman extends stay with Islamabad United; Turner retained as Sultans captain",
-    "summary": "Mark Chapman signed a one-year deal with Islamabad United. Turner has been retained as the captain of the Sultans."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567599.html?ex_cid=OTC-RSS",
-   "time": "2026-12-18T15:35:13+00:00",
-   "orig_title": "Chapman stays with United; Turner retained as Sultans captain"
-  },
-  {
-   "id": "c17976673850975",
-   "title": "మార్ష్ వివాదంపై మద్దతు పలికిన సీఏ చీఫ్ టాడ్ గ్రీన్ బర్గ్",
-   "summary": "ఐపీఎల్ వర్సెస్ పీఎస్ఎల్ వివాదం నేపథ్యంలో మిచెల్ మార్ష్‌కు క్రికెట్ ఆస్ట్రేలియా అధిపతి మద్దతు తెలిపారు. ఇలాంటి సవాళ్లు భవిష్యత్తులో మరింత వస్తాయని, వాటిని ఎదుర్కొనేందుకు సిద్ధంగా ఉండాలని ఆయన పేర్కొన్నారు.",
-   "fmt": [
-    "t20",
-    "intl"
-   ],
-   "en": {
-    "title": "CA chief Todd Greenberg backs Marsh amid IPL and PSL row",
-    "summary": "Cricket Australia head Todd Greenberg offered support to Mitchell Marsh amidst the IPL versus PSL conflict. He stated that similar challenges will likely increase and they must stay prepared for them."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567596.html?ex_cid=OTC-RSS",
-   "time": "2026-12-18T15:07:04+00:00",
-   "orig_title": "CA chief offers support to Marsh amid IPL vs PSL power struggle"
-  },
-  {
-   "id": "c17976673919856",
-   "title": "మార్కో జాన్సెన్ ఐపీఎల్ ప్రదర్శన టెస్ట్ క్రికెట్ పై ప్రభావం చూపిందని పీటర్సన్ వ్యాఖ్య",
-   "summary": "ఐపీఎల్ గురించి వస్తున్న ఊహాగానాల వల్ల మార్కో జాన్సెన్ టెస్ట్ ప్రదర్శన చెడిపోయిందని కెవిన్ పీటర్సన్ తెలిపారు.",
-   "fmt": [
-    "test",
-    "ipl",
-    "t20",
-    "intl"
-   ],
-   "en": {
-    "title": "Pietersen claims IPL speculation negatively impacted Jansen's Test form",
-    "summary": "Kevin Pietersen stated that ongoing speculation about the IPL has negatively affected Marco Jansen's performance in Test matches."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567583.html?ex_cid=OTC-RSS",
-   "time": "2026-12-18T13:56:18+00:00",
-   "orig_title": "Pietersen: Jansen IPL speculation has affected his Test performance"
-  },
-  {
-   "id": "c17976673988707",
-   "title": "భారత్‌లో వన్డే సిరీస్ గెలిచేందుకు ఇది మంచి అవకాశం: కుశాల్ మెండిస్",
-   "summary": "ప్రపంచంలోని అత్యుత్తమ జట్లతో సమానంగా తలపడేలా జట్టులో నూతన విశ్వాసాన్ని నింపడంలో కోచ్ గ్యారీ కిర్స్టన్ పాత్ర కీలకమని శ్రీలంక కెప్టెన్ కుశాల్ మెండిస్ అభిప్రాయపడ్డారు.",
-   "fmt": [
-    "intl",
-    "odi"
-   ],
-   "en": {
-    "title": "Great chance to win ODI series in India, says captain Kusal Mendis",
-    "summary": "Sri Lanka captain Kusal Mendis stated that head coach Gary Kirsten played a crucial role in helping the team believe they can compete equally with top global teams."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/a-good-opportunity-to-win-odi-series-in-india-sri-lanka-captain-kusal-mendis/article71831431.ece",
-   "time": "2026-12-18T13:35:39+00:00",
-   "orig_title": "A good opportunity to win ODI series in India: Sri Lanka captain Kusal Mendis"
+   "link": "https://www.cricinfo.com/ci/content/story/1568116.html?ex_cid=OTC-RSS",
+   "time": "2026-12-23T07:19:24+00:00",
+   "orig_title": "Todd Murphy stays grounded as he steps into Australia's spin merry-go-round"
   }
  ]
 }
