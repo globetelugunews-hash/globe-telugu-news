@@ -63,7 +63,9 @@
   "c_sports": "క్రీడలు",
   "c_cinema": "సినిమా",
   "c_business": "బిజినెస్",
-  "c_tech": "టెక్నాలజీ"
+  "c_tech": "టెక్నాలజీ",
+  "contact_h": "సంప్రదించండి",
+  "contact_p": "వార్తా సమాచారం, సవరణలు లేదా ప్రశ్నలు ఉంటే మాకు రాయండి."
  },
  "bn": {
   "brand": "Globe Telugu News",
@@ -129,7 +131,9 @@
   "c_sports": "খেলাধুলা",
   "c_cinema": "সিনেমা",
   "c_business": "ব্যবসা",
-  "c_tech": "প্রযুক্তি"
+  "c_tech": "প্রযুক্তি",
+  "contact_h": "যোগাযোগ করুন",
+  "contact_p": "খবরের তথ্য, সংশোধন বা প্রশ্ন আমাদের পাঠান।"
  },
  "gu": {
   "brand": "Globe Telugu News",
@@ -195,7 +199,9 @@
   "c_sports": "રમતગમત",
   "c_cinema": "સિનેમા",
   "c_business": "બિઝનેસ",
-  "c_tech": "ટેક્નોલોજી"
+  "c_tech": "ટેક્નોલોજી",
+  "contact_h": "સંપર્ક કરો",
+  "contact_p": "સમાચારની માહિતી, સુધારા કે પ્રશ્નો અમને મોકલો."
  },
  "pa": {
   "brand": "Globe Telugu News",
@@ -261,7 +267,9 @@
   "c_sports": "ਖੇਡਾਂ",
   "c_cinema": "ਸਿਨੇਮਾ",
   "c_business": "ਕਾਰੋਬਾਰ",
-  "c_tech": "ਤਕਨਾਲੋਜੀ"
+  "c_tech": "ਤਕਨਾਲੋਜੀ",
+  "contact_h": "ਸੰਪਰਕ ਕਰੋ",
+  "contact_p": "ਖ਼ਬਰਾਂ ਦੀ ਜਾਣਕਾਰੀ, ਸੋਧਾਂ ਜਾਂ ਸਵਾਲ ਸਾਨੂੰ ਭੇਜੋ।"
  },
  "kok": {
   "brand": "Globe Telugu News",
@@ -327,7 +335,9 @@
   "c_sports": "खेळ",
   "c_cinema": "सिनेमा",
   "c_business": "व्यापार",
-  "c_tech": "तंत्रज्ञान"
+  "c_tech": "तंत्रज्ञान",
+  "contact_h": "संपर्क करचो",
+  "contact_p": "खबरांची म्हायती, दुरुस्ती वा प्रस्न आमकां धाडचे."
  },
  "ne": {
   "brand": "Globe Telugu News",
@@ -393,7 +403,9 @@
   "c_sports": "खेलकुद",
   "c_cinema": "सिनेमा",
   "c_business": "व्यापार",
-  "c_tech": "प्रविधि"
+  "c_tech": "प्रविधि",
+  "contact_h": "सम्पर्क गर्नुहोस्",
+  "contact_p": "समाचारको जानकारी, सच्याइ वा प्रश्न हामीलाई पठाउनुहोस्।"
  },
  "mai": {
   "brand": "Globe Telugu News",
@@ -459,7 +471,9 @@
   "c_sports": "खेलकूद",
   "c_cinema": "सिनेमा",
   "c_business": "बिजनेस",
-  "c_tech": "प्रविधि"
+  "c_tech": "प्रविधि",
+  "contact_h": "संपर्क करू",
+  "contact_p": "समाचारक जानकारी, सुधार वा प्रश्न हमरा सभ केँ पठाउ।"
  },
  "doi": {
   "brand": "Globe Telugu News",
@@ -525,7 +539,9 @@
   "c_sports": "खेल",
   "c_cinema": "सिनेमा",
   "c_business": "कारोबार",
-  "c_tech": "तकनीक"
+  "c_tech": "तकनीक",
+  "contact_h": "संपर्क करो",
+  "contact_p": "खबरें दी जानकारी, सुधार जां सुआल असेंगी भेजो।"
  },
  "brx": {
   "brand": "Globe Telugu News",
@@ -591,7 +607,9 @@
   "c_sports": "खालि",
   "c_cinema": "सिनेमा",
   "c_business": "बाणिजय",
-  "c_tech": "टेकनोलजि"
+  "c_tech": "टेकनोलजि",
+  "contact_h": "Contact us",
+  "contact_p": "Send us news tips, corrections or questions."
  },
  "en": {
   "brand": "Globe Telugu News",
@@ -657,7 +675,9 @@
   "c_sports": "Sports",
   "c_cinema": "Cinema",
   "c_business": "Business",
-  "c_tech": "Technology"
+  "c_tech": "Technology",
+  "contact_h": "Contact us",
+  "contact_p": "Send us news tips, corrections or questions."
  },
  "hi": {
   "brand": "Globe Telugu News",
@@ -723,7 +743,9 @@
   "c_sports": "खेल",
   "c_cinema": "सिनेमा",
   "c_business": "बिजनेस",
-  "c_tech": "तकनीक"
+  "c_tech": "तकनीक",
+  "contact_h": "संपर्क करें",
+  "contact_p": "समाचार की जानकारी, सुधार या सवाल हमें भेजें।"
  },
  "ta": {
   "brand": "Globe Telugu News",
@@ -789,7 +811,9 @@
   "c_sports": "விளையாட்டு",
   "c_cinema": "சினிமா",
   "c_business": "பிசினஸ்",
-  "c_tech": "தொழில்நுட்பம்"
+  "c_tech": "தொழில்நுட்பம்",
+  "contact_h": "தொடர்பு கொள்ளுங்கள்",
+  "contact_p": "செய்தித் தகவல்கள், திருத்தங்கள் அல்லது கேள்விகளை எங்களுக்கு அனுப்புங்கள்."
  },
  "mni": {
   "brand": "Globe Telugu News",
@@ -855,7 +879,9 @@
   "c_sports": "স্পোর্টস",
   "c_cinema": "সিনেমা",
   "c_business": "বিজিনেস",
-  "c_tech": "টেকনোলজি"
+  "c_tech": "টেকনোলজি",
+  "contact_h": "Contact us",
+  "contact_p": "Send us news tips, corrections or questions."
  },
  "sat": {
   "brand": "Globe Telugu News",
@@ -921,7 +947,9 @@
   "c_sports": "ᱠᱷᱮᱞᱚᱸᱰ",
   "c_cinema": "ᱥᱤᱱᱮᱢᱟ",
   "c_business": "ᱵᱤᱡᱽᱱᱮᱥ",
-  "c_tech": "ᱴᱮᱠᱱᱚᱞᱚᱡᱤ"
+  "c_tech": "ᱴᱮᱠᱱᱚᱞᱚᱡᱤ",
+  "contact_h": "Contact us",
+  "contact_p": "Send us news tips, corrections or questions."
  },
  "kn": {
   "brand": "Globe Telugu News",
@@ -987,7 +1015,9 @@
   "c_sports": "ಕ್ರೀಡೆ",
   "c_cinema": "ಸಿನಿಮಾ",
   "c_business": "ಬಿಸಿನೆಸ್",
-  "c_tech": "ತಂತ್ರಜ್ಞಾನ"
+  "c_tech": "ತಂತ್ರಜ್ಞಾನ",
+  "contact_h": "ಸಂಪರ್ಕಿಸಿ",
+  "contact_p": "ಸುದ್ದಿ ಮಾಹಿತಿ, ತಿದ್ದುಪಡಿ ಅಥವಾ ಪ್ರಶ್ನೆಗಳನ್ನು ನಮಗೆ ಕಳುಹಿಸಿ."
  },
  "ml": {
   "brand": "Globe Telugu News",
@@ -1053,7 +1083,9 @@
   "c_sports": "കായികം",
   "c_cinema": "സിനിമ",
   "c_business": "ബിസിനസ്",
-  "c_tech": "ടെക്നോളജി"
+  "c_tech": "ടെക്നോളജി",
+  "contact_h": "ബന്ധപ്പെടുക",
+  "contact_p": "വാർത്താ വിവരങ്ങളും തിരുത്തലുകളും ചോദ്യങ്ങളും ഞങ്ങൾക്ക് അയയ്ക്കുക."
  },
  "mr": {
   "brand": "Globe Telugu News",
@@ -1119,7 +1151,9 @@
   "c_sports": "खेळ",
   "c_cinema": "सिनेमा",
   "c_business": "व्यवसाय",
-  "c_tech": "तंत्रज्ञान"
+  "c_tech": "तंत्रज्ञान",
+  "contact_h": "संपर्क करा",
+  "contact_p": "बातम्यांची माहिती, दुरुस्त्या किंवा प्रश्न आम्हाला पाठवा."
  },
  "or": {
   "brand": "Globe Telugu News",
@@ -1185,7 +1219,9 @@
   "c_sports": "କ୍ରୀଡ଼ା",
   "c_cinema": "ସିନେମା",
   "c_business": "ବ୍ୟାବସାୟିକ",
-  "c_tech": "ଟେକ୍ନୋଲୋଜି"
+  "c_tech": "ଟେକ୍ନୋଲୋଜି",
+  "contact_h": "ଯୋଗାଯୋଗ କରନ୍ତୁ",
+  "contact_p": "ଖବର ସୂଚନା, ସଂଶୋଧନ କିମ୍ବା ପ୍ରଶ୍ନ ଆମକୁ ପଠାନ୍ତୁ।"
  },
  "ur": {
   "brand": "Globe Telugu News",
@@ -1251,7 +1287,9 @@
   "c_sports": "کھیل",
   "c_cinema": "سنما",
   "c_business": "کاروبار",
-  "c_tech": "ٹیکنالوجی"
+  "c_tech": "ٹیکنالوجی",
+  "contact_h": "رابطہ کریں",
+  "contact_p": "خبروں کی معلومات، تصحیح یا سوالات ہمیں بھیجیں۔"
  },
  "as": {
   "brand": "Globe Telugu News",
@@ -1317,7 +1355,9 @@
   "c_sports": "ক্ৰীড়া",
   "c_cinema": "চিনেমা",
   "c_business": "ব্যৱসায়",
-  "c_tech": "প্ৰযুক্তিবিদ্যা"
+  "c_tech": "প্ৰযুক্তিবিদ্যা",
+  "contact_h": "যোগাযোগ কৰক",
+  "contact_p": "খবৰৰ তথ্য, সংশোধন বা প্ৰশ্ন আমালৈ পঠিয়াওক।"
  },
  "ks": {
   "brand": "Globe Telugu News",
@@ -1383,7 +1423,9 @@
   "c_sports": "کھیل",
   "c_cinema": "سینما",
   "c_business": "کاروبار",
-  "c_tech": "ٹیکنالوجی"
+  "c_tech": "ٹیکنالوجی",
+  "contact_h": "Contact us",
+  "contact_p": "Send us news tips, corrections or questions."
  },
  "sd": {
   "brand": "Globe Telugu News",
@@ -1449,7 +1491,9 @@
   "c_sports": "رانديون",
   "c_cinema": "سنيما",
   "c_business": "ڪاروبار",
-  "c_tech": "ٽيڪنالاجي"
+  "c_tech": "ٽيڪنالاجي",
+  "contact_h": "رابطو ڪريو",
+  "contact_p": "خبرن جي معلومات، درستي يا سوال اسان کي موڪليو."
  },
  "sa": {
   "brand": "Globe Telugu News",
@@ -1515,6 +1559,8 @@
   "c_sports": "क्रीडाः",
   "c_cinema": "चलच्चित्रम्",
   "c_business": "वाणिज्यम्",
-  "c_tech": "प्रौद्योगिकी"
+  "c_tech": "प्रौद्योगिकी",
+  "contact_h": "सम्पर्कं कुर्वन्तु",
+  "contact_p": "वार्तासूचनाः, संशोधनानि प्रश्नान् वा अस्मभ्यं प्रेषयन्तु।"
  }
 }
