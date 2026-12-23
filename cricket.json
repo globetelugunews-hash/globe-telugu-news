@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-23T18:27:57+00:00",
+ "updated": "2026-12-23T23:22:08+00:00",
  "items": [
+  {
+   "id": "c17980681307400",
+   "title": "ఐసీసీ ప్రవర్తనా నియమావళి ఉల్లంఘన: నమన్ ధీర్‌కు జరిమానా",
+   "summary": "ఐసీసీ నియమావళిని ఉల్లంఘించినందుకు క్రికెటర్ నమన్ ధీర్ మ్యాచ్ ఫీజులో 15 శాతం కోత పడింది. అలాగే అతని క్రమశిక్షణ రికార్డులో ఒక డీమెరిట్ పాయింట్ చేర్చారు.",
+   "fmt": [
+    "intl"
+   ],
+   "en": {
+    "title": "Naman Dhir fined 15% of match fee for breaching ICC code",
+    "summary": "Cricketer Naman Dhir was penalized with a 15 percent match fee fine for violating the ICC code of conduct. A demerit point was also added to his disciplinary record."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/naman-dhir-fined-15-of-match-fee-for-icc-code-of-conduct-breach/article71850380.ece",
+   "time": "2026-12-23T21:31:49+00:00",
+   "orig_title": "Naman Dhir fined 15% of match fee for ICC Code of Conduct breach"
+  },
   {
    "id": "c17980504884750",
    "title": "అద్భుత పునరాగమనంతో నంబర్ వన్ ర్యాంక్ సాధించిన రాబిన్సన్",
@@ -272,6 +288,266 @@
    "link": "https://www.cricinfo.com/ci/content/story/1568116.html?ex_cid=OTC-RSS",
    "time": "2026-12-23T07:19:24+00:00",
    "orig_title": "Todd Murphy stays grounded as he steps into Australia's spin merry-go-round"
+  },
+  {
+   "id": "c17980681409191",
+   "title": "బంగ్లాదేశ్‌పై వైట్‌వాష్ సాధించిన న్యూజిలాండ్ మహిళల జట్టు",
+   "summary": "బంగ్లాదేశ్‌తో జరిగిన పరిమిత ఓవర్ల సిరీస్‌లో న్యూజిలాండ్ అద్భుత ప్రదర్శన చేసింది. మెలీ కెర్, జెస్ కెర్, నెంసి పటేల్ సాయంతో మూడు మ్యాచ్‌ల టీ20 సిరీస్‌ను కైవసం చేసుకుని, మొత్తం పర్యటనను క్లీన్ స్వీప్ చేసింది.",
+   "fmt": [
+    "intl",
+    "women",
+    "t20"
+   ],
+   "en": {
+    "title": "New Zealand Women Complete Clean Sweep Against Bangladesh",
+    "summary": "New Zealand secured a comprehensive series sweep against Bangladesh. Powered by Melie Kerr, Jess Kerr, and Nensi Patel, the team won the final match to seal a three-nil whitewash."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568112.html?ex_cid=OTC-RSS",
+   "time": "2026-12-23T05:42:41+00:00",
+   "orig_title": "Melie and Jess Kerr, Nensi Patel combine to seal 3-0 sweep over Bangladesh"
+  },
+  {
+   "id": "c17980681478192",
+   "title": "రాయల్ ఛాలెంజర్స్ మరియు రాజస్థాన్ రాయల్స్ నూతన యాజమాన్య విధానానికి ఐపీఎల్ ఆమోదం",
+   "summary": "ఐపీఎల్ పాలకవర్గం రాయల్ ఛాలెంజర్స్ మరియు రాజస్థాన్ రాయల్స్ జట్ల నూతన యాజమాన్య నిర్మాణాలను అధికారికంగా ఆమోదించింది. ఈ నూతన కన్సార్టియమ్‌లు ఏప్రిల్ నెలలో ఈ జట్ల కొనుగోలు ప్రక్రియను పూర్తి చేశాయి.",
+   "fmt": [
+    "ipl",
+    "t20",
+    "domestic"
+   ],
+   "en": {
+    "title": "IPL officially ratifies new ownership structures for Royal Challengers and Rajasthan Royals",
+    "summary": "The IPL governing body has approved the new ownership structures for Royal Challengers and Rajasthan Royals. The new consortiums completed the acquisition process of these teams in April."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568115.html?ex_cid=OTC-RSS",
+   "time": "2026-12-23T05:36:16+00:00",
+   "orig_title": "IPL ratifies new RCB and Royals ownership structure"
+  },
+  {
+   "id": "c17980681577783",
+   "title": "జింబాబ్వే వన్డే సిరీస్‌కు భారత జట్టు కెప్టెన్‌గా శ్రేయస్ అయ్యర్ ఎంపిక",
+   "summary": "జనవరి 3న కోల్‌కతాలో ప్రారంభం కానున్న వన్డే సిరీస్‌కు శ్రేయస్ అయ్యర్‌ను భారత జట్టు కెప్టెన్‌గా బీసీసీఐ ప్రకటించింది. ఇషాన్ కిషన్‌ను వైస్ కెప్టెన్‌గా ఎంపిక చేశారు.",
+   "fmt": [
+    "intl",
+    "odi"
+   ],
+   "en": {
+    "title": "Shreyas Iyer Chosen to Lead India in Upcoming ODI Series Against Zimbabwe",
+    "summary": "BCCI has appointed Shreyas Iyer as captain of the Indian team for the ODI series starting January 3 in Kolkata. Ishan Kishan was named vice-captain."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/indian-team-for-zimbabwe-odi-series-shreyas-iyer/article71847674.ece",
+   "time": "2026-12-23T04:18:56+00:00",
+   "orig_title": "IND vs ZIM: Shreyas Iyer named India captain for ODI series"
+  },
+  {
+   "id": "c17980681647344",
+   "title": "ఐపీఎల్ కీలక మలుపులో ఉంది: మెరుగైన సీట్లు స్వాగతించదగ్గవి",
+   "summary": "ఐపీఎల్ ఒక కీలక దశలో నిలిచింది. ఈ లీగ్‌లో మెరుగైన సీట్లు అందుబాటులోకి రావడం ఎంతో స్వాగతించదగిన పరిణామం అని నివేదించబడింది.",
+   "fmt": [
+    "ipl",
+    "t20",
+    "domestic"
+   ],
+   "en": {
+    "title": "IPL reaches a turning point as better seats are welcomed",
+    "summary": "The Indian Premier League stands at a crucial turning point, and the introduction of better seating options is warmly welcomed."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/the-ipl-is-at-an-inflexion-point-but-better-seats-are-welcome/article71845778.ece",
+   "time": "2026-12-23T02:11:51+00:00",
+   "orig_title": "The IPL is at an inflexion point, but better seats are welcome"
+  },
+  {
+   "id": "c17980681740845",
+   "title": "ఫ్రేజర్-మెక్‌గుర్క్ మెరుపు శతకం, రెనెగేడ్స్ ఘనవిజయం",
+   "summary": "కేవలం 32 బంతుల్లోనే అద్భుతమైన సెంచరీ సాధించిన ఫ్రేజర్-మెక్‌గుర్క్ ప్రదర్శనతో రెనెగేడ్స్ జట్టు విజయం సాధించింది. సిడ్నీ సిక్సర్స్ జట్టు లక్ష్య ఛేదనలో గట్టిగా ప్రయత్నించినా, విజయానికి దూరంగా నిలిచింది.",
+   "fmt": [
+    "t20",
+    "domestic"
+   ],
+   "en": {
+    "title": "Fraser-McGurk smashes record century to lead Renegades to victory",
+    "summary": "Fraser-McGurk scored a remarkable century in just 32 balls, securing a win for the Renegades. Despite a strong start in their chase, the Sydney Sixers fell short of the target."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568086.html?ex_cid=OTC-RSS",
+   "time": "2026-12-22T23:21:52+00:00",
+   "orig_title": "Fraser-McGurk's record BBL hundreds sets up Renegades victory"
+  },
+  {
+   "id": "c17980681808626",
+   "title": "దక్షిణాఫ్రికాపై సిరీస్ కైవసం చేసుకున్న భారత్",
+   "summary": "దక్షిణాఫ్రికాతో జరిగిన మ్యాచ్‌లో స్మృతి మంధాన, షెఫాలీ అద్భుతమైన శతకాలు సాధించారు. దీంతో భారత్ భారీ స్కోరు సాధించి మూడు సున్నా తేడాతో సిరీస్‌ను కైవసం చేసుకుంది.",
+   "fmt": [
+    "intl",
+    "odi",
+    "women"
+   ],
+   "en": {
+    "title": "India completes series sweep against South Africa",
+    "summary": "Smriti Mandhana and Shafali scored brilliant centuries against South Africa. India posted a massive total and secured a three-nil series sweep."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/mandhana-shafalis-hit-centuries-as-india-complete-3-0-clean-sweep-of-south-africa/article71846820.ece",
+   "time": "2026-12-22T22:53:42+00:00",
+   "orig_title": "Mandhana, Shafali's hit centuries as India complete 3-0 clean sweep of South Africa"
+  },
+  {
+   "id": "c17980681877117",
+   "title": "దూకుడుగా ఆడి శతకాలు బాదిన స్మృతి, షఫాలీ",
+   "summary": "భారత మహిళల క్రికెట్ జట్టు అద్భుత ప్రదర్శన చేసింది. స్మృతి మంధాన, షఫాలీ వర్మ సెంచరీలతో కదం తొక్కి జట్టు విజయంలో కీలక పాత్ర పోషించారు.",
+   "fmt": [
+    "intl",
+    "odi",
+    "women"
+   ],
+   "en": {
+    "title": "Smriti and Shafali shine with brilliant centuries",
+    "summary": "Smriti Mandhana and Shafali Verma delivered stellar performances with magnificent centuries, powering the Indian women's team to a comprehensive victory."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568069.html?ex_cid=OTC-RSS",
+   "time": "2026-12-22T19:42:33+00:00",
+   "orig_title": "Mandhana and Shafali star with tons as India blank SA 3-0"
+  },
+  {
+   "id": "c17980681964298",
+   "title": "భారత్, శ్రీలంక తొలి టీ20: అక్షర్ రాణించడంతో భారత్ విజయం",
+   "summary": "శ్రీలంకతో జరిగిన తొలి టీ20 మ్యాచ్‌లో అక్షర్ నాలుగు వికెట్లు తీశాడు. అభిషేక్, కిషన్, సూర్యవంశీ రాణించడంతో భారత్ ఆధిక్యంలో నిలిచింది.",
+   "fmt": [
+    "intl",
+    "t20"
+   ],
+   "en": {
+    "title": "India vs Sri Lanka T20: Axar and batters lead hosts to victory",
+    "summary": "Axar took four wickets against Sri Lanka in the opening T20 match. Abhishek, Kishan, and Sooryavanshi performed well to help India secure the lead."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/india-vs-sri-lanka-first-t20i-axar-top-order-help-men-in-blue-go-one-up/article71846524.ece",
+   "time": "2026-12-22T19:08:50+00:00",
+   "orig_title": "India vs. Sri Lanka first T20I: Axar, top-order fire Men in Blue to a 1-0 lead"
+  },
+  {
+   "id": "c17980682189869",
+   "title": "గుజరాత్ టైటాన్స్ జట్టులో అద్భుతమైన వాతావరణం ఉంది:షాన్ మెహతా",
+   "summary": "ఫ్రాంచైజీ డైరెక్టర్ షాన్ మెహతా మాట్లాడుతూ, మైదానంలో జట్టు ప్రదర్శన అభిమానులను పెంచడానికి దోహదపడిందని, బృందంలో నమ్మకం, కొనసాగింపు చాలా ముఖ్యమని తెలిపారు.",
+   "fmt": [
+    "ipl",
+    "t20"
+   ],
+   "en": {
+    "title": "Great atmosphere created for team to thrive: Shaan Mehta",
+    "summary": "Franchise director Shaan Mehta stated that on-field performances boosted the fan base and emphasized the significance of trust and continuity within the group."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/gt-has-created-a-great-atmosphere-and-culture-for-the-team-to-thrive-shaan-mehta/article71846628.ece",
+   "time": "2026-12-22T19:05:42+00:00",
+   "orig_title": "GT has created a great atmosphere and culture for the team to thrive: Shaan Mehta"
+  },
+  {
+   "id": "c179806822575410",
+   "title": "వరుణ్ స్థానాన్ని భర్తీ చేస్తూ అద్భుత ప్రదర్శన చేసిన జాతవేద్",
+   "summary": "వరుణ్ స్థానంలో బరిలోకి దిగిన జాతవేద్ జట్టు విజయంలో కీలక పాత్ర పోషించి అద్భుతమైన ఆటతీరును కనబరిచారు.",
+   "fmt": [
+    "domestic"
+   ],
+   "en": {
+    "title": "Jhathavedh delivers match-winning performance filling in for Varun",
+    "summary": "Stepping into Varun's position, Jhathavedh played a crucial role in securing the victory with a remarkable display on the field."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/stepping-into-varuns-shoes-jhathavedh-puts-on-a-match-winning-show/article71846289.ece",
+   "time": "2026-12-22T16:01:10+00:00",
+   "orig_title": "Stepping into Varun’s shoes, Jhathavedh puts on a match-winning show"
+  },
+  {
+   "id": "c179806823629611",
+   "title": "ఐపీఎల్ 2027 సీజన్‌కు లక్నో సూపర్‌జెయింట్స్ కెప్టెన్‌గా నికోలస్ పూరన్ నియామకం",
+   "summary": "ఢిల్లీ క్యాపిటల్స్‌కు వెళ్లిన రిషబ్ పంత్ స్థానంలో నికోలస్ పూరన్ ఐపీఎల్ 2027 కోసం లక్నో సూపర్‌జెయింట్స్ జట్టు సారథిగా బాధ్యతలు స్వీకరించారు.",
+   "fmt": [
+    "ipl",
+    "t20",
+    "domestic"
+   ],
+   "en": {
+    "title": "Nicholas Pooran appointed as captain of Lucknow Super Giants for IPL 2027",
+    "summary": "Nicholas Pooran has taken over as the captain of Lucknow Super Giants for IPL 2027, replacing Rishabh Pant who moved to Delhi Capitals."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567915.html?ex_cid=OTC-RSS",
+   "time": "2026-12-22T14:30:11+00:00",
+   "orig_title": "Nicholas Pooran named LSG captain for IPL 2027"
+  },
+  {
+   "id": "c179806824333012",
+   "title": "శ్రీలంకతో టీ20 మ్యాచ్‌లో అరంగేట్రం చేసిన వైభవ్ సూర్యవంశీ",
+   "summary": "శ్రీలంకతో జరుగుతున్న టీ20 సిరీస్‌లో వైభవ్ సూర్యవంశీ భారత్ తరఫున సొంతగడ్డపై అరంగేట్రం చేశాడు. సంజూ శాంసన్ స్థానంలో అతనికి జట్టులో చోటు దక్కింది. ఈ మ్యాచ్‌లో భారత్ మొదట బౌలింగ్ ఎంచుకుంది.",
+   "fmt": [
+    "t20",
+    "intl"
+   ],
+   "en": {
+    "title": "Vaibhav Sooryavanshi makes home T20I debut against Sri Lanka",
+    "summary": "Vaibhav Sooryavanshi made his home T20I debut for India in the series against Sri Lanka. He replaced Sanju Samson in the lineup, and India chose to bowl first."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568047.html?ex_cid=OTC-RSS",
+   "time": "2026-12-22T13:46:50+00:00",
+   "orig_title": "Vaibhav Sooryavanshi makes home T20I debut as India bowl first"
+  },
+  {
+   "id": "c179806825293613",
+   "title": "యాస్మీన్ ఖాన్ దక్షిణాఫ్రికా తరఫున తొలి అంతర్జాతీయ వన్డే ఆడింది",
+   "summary": "నమీబియా మాజీ కెప్టెన్ యాస్మీన్ ఖాన్ మరియు ఓపెనర్ అలెగ్జాండ్రా క్యాండ్లర్ దక్షిణాఫ్రికా జట్టు తరఫున వన్డేల్లో అరంగేట్రం చేశారు. భారత్ జట్టు తొలుత బ్యాటింగ్ ఎంచుకుంది.",
+   "fmt": [
+    "odi",
+    "intl",
+    "women"
+   ],
+   "en": {
+    "title": "Yasmeen Khan makes her ODI debut for South Africa as India bats",
+    "summary": "Former Namibia captain Yasmeen Khan and opener Alexandra Candler made their ODI debuts for South Africa. India elected to bat first."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568033.html?ex_cid=OTC-RSS",
+   "time": "2026-12-22T13:30:58+00:00",
+   "orig_title": "Former Namibia captain Yasmeen Khan debuts for SA as India bat"
+  },
+  {
+   "id": "c179806826015414",
+   "title": "ముల్తాన్ సుల్తాన్స్ జట్టులో స్మిత్ నిలుపుదల",
+   "summary": "ముల్తాన్ సుల్తాన్స్ ఫ్రాంచైజీ స్మిత్‌ను రూ. 7 లక్షల డాలర్లకు రెండు సంవత్సరాల ఒప్పందానికి అట్టిపెట్టుకుంది. మూడేళ్ల వరకు పొడిగించే వెసులుబాటు ఉంది.",
+   "fmt": [
+    "t20",
+    "domestic"
+   ],
+   "en": {
+    "title": "Smith retained by Multan Sultans for two years",
+    "summary": "Multan Sultans kept Smith on a two-year contract for USD 700,000 per season, with an option to extend for a third year."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568040.html?ex_cid=OTC-RSS",
+   "time": "2026-12-22T13:27:21+00:00",
+   "orig_title": "Multan Sultans retain Smith for USD 700,000 per season"
+  },
+  {
+   "id": "c179806826706915",
+   "title": "దేశం కోసం ఆడటమే లక్ష్యంగా ఫిట్‌నెస్‌పై నికిన్ జోస్ దృష్టి",
+   "summary": "ఐపీఎల్ ఒప్పందం దక్కలేదని నికిన్ జోస్ ఎలాంటి నిరుత్సాహానికి గురికావడం లేదు. ఉన్నత స్థాయి మ్యాచ్‌లు ఆడటం, దేశానికి ప్రాతినిధ్యం వహించడం కోసం ఫిట్‌నెస్‌కు అత్యంత ప్రాధాన్యత ఇస్తున్నట్లు అతను తెలిపాడు.",
+   "fmt": [
+    "domestic"
+   ],
+   "en": {
+    "title": "Nikin Jose prioritizes fitness with an aim to represent the country",
+    "summary": "Nikin Jose is not disappointed about missing out on an IPL contract. He stated that he has made fitness a priority in order to play high-level matches and represent the nation."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/nikin-jose-cricket-turning-into-sixes-game-reinventing-on-and-off-field/article71845262.ece",
+   "time": "2026-12-22T13:22:30+00:00",
+   "orig_title": "Cricket is slowly turning into a sixes game: Nikin Jose reinventing on and off the field"
   }
  ]
 }
