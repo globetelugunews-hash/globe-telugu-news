@@ -167,6 +167,7 @@ function render(){
   <a class="wa" href="https://wa.me/?text=${encodeURIComponent(a.title+'\n\n'+(a.summary?a.summary+'\n\n':'')+t('wa_tag')+' https://globetelugunews.com/cricket.html')}" target="_blank" rel="noopener">${esc(t('wa'))}</a></div></article>`}).join('')
   :`<div class="empty">${esc(t('none'))} <a href="#all" style="color:var(--a)">${esc(t('see_all'))}</a></div>`;
 }
+$('news').addEventListener('error',e=>e.target.closest('figure')?.remove(),true);
 addEventListener('hashchange',render);
 stat();
 fetch('cricket.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{loaded=true;items=d.items||[];upd=d.updated;if(upd)$('upd').textContent=t('upd')+ago(upd);render()}).catch(()=>{loaded=true;render()});

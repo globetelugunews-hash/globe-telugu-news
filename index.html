@@ -186,6 +186,8 @@ const FI=['<path d="M4 6h16M4 12h16M4 18h10"/>','<circle cx="12" cy="12" r="9"/>
 const art=id=>{const k=[...id].reduce((s,c)=>s+c.charCodeAt(0),0);return `<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="180" fill="#0A1628"/><circle cx="${50+k*19%220}" cy="${45+k*7%35}" r="30" fill="#E7C26A"/><path d="M0 ${130-k%3*8} Q80 ${90+k%4*6} 160 125 T320 ${110+k%3*6} V180H0Z" fill="#13233D"/><g fill="#263A5C">${[...Array(9)].map((_,j)=>{const hh=30+(k*13+j*29)%60;return `<rect x="${j*36+6}" y="${150-hh}" width="26" height="${hh+30}"/>`}).join('')}</g><path d="M0 158 Q160 140 320 160V180H0Z" fill="#13233D"/></svg>`};
 const ok=u=>/^(data:image\/(png|jpe?g|webp|gif);base64,|https:\/\/|img\/)/i.test(u||'');
 $('yr').textContent=new Date().getFullYear();
+// a photo that does not load: show the drawing instead
+$('grid').addEventListener('error',e=>{const c=e.target.closest('.tile');if(!c||e.target.tagName!=='IMG')return;c.querySelector('.cr')?.remove();e.target.outerHTML=art(c.hash.slice(3))},true);
 
 // Language: Telugu is the original; other languages are translated by tools/translate.py into i18n/.
 let LANGS=[{code:'te',name:'తెలుగు'}],UI={},NEWS=null,lang=sessionStorage.getItem('gtn_lang')||'en';
