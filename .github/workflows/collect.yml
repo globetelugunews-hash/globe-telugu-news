@@ -14,22 +14,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Collect drafts
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python3 tools/collect.py --hours 5 --max 12
-      - name: Collect cricket news
-        continue-on-error: true
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python3 tools/cricket.py --max 4
-      - name: TEMP photos for the current edition
-        run: python3 tools/images.py news.json
-      - name: Save drafts
+      - name: TEMP photos
         run: |
+          pip install -q pillow
+          (python3 tools/images.py news.json && python3 tools/images.py --sheet tmp-n.jpg news.json) &
+          (sleep 5; python3 tools/images.py tmp-cricket.json && python3 tools/images.py --sheet tmp-c.jpg tmp-cricket.json) &
+          wait
           git config user.name "news-collector"
           git config user.email "actions@users.noreply.github.com"
-          git add drafts.json cricket.json news.json
-          git diff --cached --quiet || git commit -m "Drafts $(date -u +%Y-%m-%dT%H:%MZ)"
-          git pull --rebase -q || true
+          git add -A . ':!tools/__pycache__'
+          git commit -qm "TEMP photos"
           git push

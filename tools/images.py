@@ -1,12 +1,13 @@
 """Finds a freely licensed photo on Wikimedia Commons for each story that has none.
 
-Used by collect.py and cricket.py. Only public domain, CC0, CC BY and CC BY-SA photos are taken, and the
+Used by collect.py. Only public domain, CC0, CC BY and CC BY-SA photos are taken, and the
 photographer and licence go into "credit". Photos are file photos of the subject, not of the event, so
 an editor checks each one before publishing.
 
-Run:  python3 tools/images.py drafts.json     (stories need "img_q": ["search phrase", ...])
+Run:  python3 tools/images.py drafts.json            add photos (stories need "img_q": ["search phrase", ...])
+      python3 tools/images.py --sheet out.jpg drafts.json   picture sheet: one row per story, its photo then its img_options
 """
-import json, re, sys, time, urllib.error, urllib.parse
+import io, json, re, sys, time, urllib.error, urllib.parse
 from collect import get, strip
 
 API = "https://commons.wikimedia.org/w/api.php?"
@@ -18,7 +19,6 @@ FALLBACK = {
     "national": ["Parliament of India building", "India Gate", "Rashtrapati Bhavan"],
     "world": ["United Nations headquarters", "world leaders summit"],
     "sports": ["stadium India", "cricket stadium India"],
-    "cricket": ["cricket stadium", "cricket ground match", "cricket bat ball", "cricket pitch", "cricket stadium India"],
     "cinema": ["cinema hall India", "film camera"],
     "business": ["Bombay Stock Exchange building", "Reserve Bank of India building", "Indian rupee notes"],
     "tech": ["HITEC City", "data center servers", "laptop computer"],
@@ -54,7 +54,7 @@ def search(q):
                 or (year and int(year.group()) < 2005) or not i.get("thumburl", "").startswith("https://")):
             continue
         artist = m.get("Artist", "")[:50] or "Wikimedia Commons"
-        out.append({"img": i["thumburl"], "img_link": i.get("descriptionurl", ""), "credit": f"{artist} / {lic}, Wikimedia Commons"})
+        out.append({"img": i["thumburl"].split("?")[0], "img_link": i.get("descriptionurl", "").split("?")[0], "credit": f"{artist} / {lic}, Wikimedia Commons"})
     return out
 
 def queries(x):
@@ -66,34 +66,61 @@ def add_images(items, used=(), gap=1.5):
     Up to 4 other matches go into "img_options", for the editor to swap in when the first one does not fit."""
     used = set(used) | {x.get("img") for x in items if x.get("img")}
     cache, n, busy = {}, 0, 0
+    def hits(q):
+        nonlocal busy
+        if q not in cache:
+            if busy >= 6:  # Commons keeps refusing: leave the rest to the next run
+                return []
+            try:
+                cache[q] = search(q)
+                busy = 0
+            except Exception as e:
+                print(f"! photo search failed for {q}: {e}", file=sys.stderr)
+                cache[q] = []
+                busy += 1
+            time.sleep(gap)
+        return [h for h in cache[q] if h["img"] not in used]
     for x in items:
         if x.get("img"):
             continue
-        for q in queries(x) + FALLBACK.get("cricket" if "fmt" in x else x.get("cat"), []):
-            if q not in cache:
-                if busy >= 3:  # Commons keeps refusing: leave the rest to the next run
-                    return n
-                try:
-                    cache[q] = search(q)
-                    busy = 0
-                except Exception as e:
-                    print(f"! photo search failed for {q}: {e}", file=sys.stderr)
-                    cache[q] = []
-                    busy += 1
-                time.sleep(gap)
-            hits = [h for h in cache[q] if h["img"] not in used]
-            if hits:
-                x.update(hits[0])
-                if "fmt" not in x:
-                    x["img_options"] = hits[1:5]
-                used.add(hits[0]["img"])
-                n += 1
-                break
+        found = [hits(q) for q in queries(x)]
+        # best match of each phrase first, then the second best of each...
+        opts = [f[k] for k in range(5) for f in found if k < len(f)]
+        opts = [h for k, h in enumerate(opts) if h not in opts[:k]][:5]
+        if not opts:
+            opts = next((h for h in map(hits, FALLBACK.get(x.get("cat"), [])) if h), [])[:5]
+        if opts:
+            x.update(opts[0])
+            x["img_options"] = opts[1:]
+            used.add(opts[0]["img"])
+            n += 1
     return n
 
+def sheet(items, out, w=300, h=190):
+    from PIL import Image, ImageDraw  # only needed for the sheet
+    im = Image.new("RGB", (5 * w, max(1, len(items)) * (h + 20)), "white")
+    draw = ImageDraw.Draw(im)
+    for r, x in enumerate(items):
+        draw.text((4, r * (h + 20) + 4), f"{r}  {x.get('id')}  {x.get('orig_title', '')[:120]}", fill="black")
+        for c, u in enumerate(([x["img"]] if x.get("img") else []) + [o["img"] for o in x.get("img_options", [])]):
+            try:
+                pic = Image.open(io.BytesIO(get(u))).convert("RGB")
+                pic.thumbnail((w - 6, h))
+                im.paste(pic, (c * w, r * (h + 20) + 20))
+            except Exception as e:
+                draw.text((c * w + 8, r * (h + 20) + 90), f"no photo: {e}"[:45], fill="red")
+            time.sleep(0.5)
+    im.save(out, quality=75)
+
+def load(path):
+    d = json.load(open(path, encoding="utf-8"))
+    return d, d["items"] if isinstance(d, dict) else d
+
 if __name__ == "__main__":
-    for path in sys.argv[1:]:
-        d = json.load(open(path, encoding="utf-8"))
-        items = d["items"] if isinstance(d, dict) else d
-        print(f"{add_images(items)} photos added -> {path}")
-        json.dump(d, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    if sys.argv[1:2] == ["--sheet"]:
+        sheet(load(sys.argv[3])[1], sys.argv[2])
+    else:
+        for path in sys.argv[1:]:
+            d, items = load(path)
+            print(f"{add_images(items)} photos added -> {path}")
+            json.dump(d, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
