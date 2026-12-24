@@ -9,12 +9,11 @@
    "dist": "hyd",
    "src": "The Hindu (Telangana)",
    "link": "https://www.thehindu.com/news/national/telangana/revanth-meets-khattar-seeking-immediate-nod-for-hyderabad-metro-phase-ii/article71850134.ece",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Hyderabad_Metro_Blue_Line_14042019.jpg/960px-Hyderabad_Metro_Blue_Line_14042019.jpg",
+   "credit": "Nikhil B / CC BY 3.0, Wikimedia Commons",
    "top": true,
    "time": "2026-12-24T06:05:05+05:30",
-   "img_q": [
-    "Hyderabad Metro train",
-    "Hyderabad Metro station"
-   ]
+   "img_link": "https://commons.wikimedia.org/wiki/File:Hyderabad_Metro_Blue_Line_14042019.jpg"
   },
   {
    "id": "n179806811521922",
@@ -24,12 +23,11 @@
    "dist": "",
    "src": "The Hindu (Telangana)",
    "link": "https://www.thehindu.com/news/national/telangana/telangana-seeks-30000-crore-central-aid-to-mitigate-super-el-nino-impact/article71848849.ece",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Mahabubnagar_District_farmer.jpg/960px-Mahabubnagar_District_farmer.jpg",
+   "credit": "Saibhaskar at English Wikipedia / Public domain, Wikimedia Commons",
    "top": true,
    "time": "2026-12-24T06:05:05+05:30",
-   "img_q": [
-    "dry cracked farmland India",
-    "drought field India"
-   ]
+   "img_link": "https://commons.wikimedia.org/wiki/File:Mahabubnagar_District_farmer.jpg"
   },
   {
    "id": "n17980679617377",
@@ -39,12 +37,10 @@
    "dist": "",
    "src": "Telangana Today",
    "link": "https://telanganatoday.com/indian-professionals-gain-ground-as-us-moves-green-card-cut-off-dates",
+   "img": "",
+   "credit": "",
    "top": true,
-   "time": "2026-12-24T06:05:05+05:30",
-   "img_q": [
-    "USCIS office building",
-    "US visa passport"
-   ]
+   "time": "2026-12-24T06:05:05+05:30"
   },
   {
    "id": "n179805017408210",
@@ -54,11 +50,11 @@
    "dist": "hyd",
    "src": "The Hindu (Telangana)",
    "link": "https://www.thehindu.com/news/national/telangana/ktrs-wife-moves-hc-over-police-memo-arraying-her-as-accused-in-oocyte-racket/article71849978.ece",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/High_Court_of_Telangana_in_Hyderabad.jpg/960px-High_Court_of_Telangana_in_Hyderabad.jpg",
+   "credit": "iMahesh / CC BY-SA 4.0, Wikimedia Commons",
    "top": false,
    "time": "2026-12-24T06:05:05+05:30",
-   "img_q": [
-    "High Court Hyderabad building"
-   ]
+   "img_link": "https://commons.wikimedia.org/wiki/File:High_Court_of_Telangana_in_Hyderabad.jpg"
   },
   {
    "id": "n179806810126020",
@@ -68,12 +64,10 @@
    "dist": "hyd",
    "src": "Telangana Today",
    "link": "https://telanganatoday.com/80-lakh-worth-gold-stolen-in-himayatnagar",
+   "img": "",
+   "credit": "",
    "top": false,
-   "time": "2026-12-24T06:05:05+05:30",
-   "img_q": [
-    "gold bangles jewellery shop",
-    "gold jewellery India"
-   ]
+   "time": "2026-12-24T06:05:05+05:30"
   },
   {
    "id": "n179805026467718",
@@ -83,12 +77,11 @@
    "dist": "krn",
    "src": "The Hindu (Telangana)",
    "link": "https://www.thehindu.com/news/national/telangana/arrangements-reviewed-for-chief-minister-revantn-reddys-visit-to-kondagattu-on-december-26/article71848352.ece",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/A_Road_near_Karimnagar_city.jpg/960px-A_Road_near_Karimnagar_city.jpg",
+   "credit": "ShashiBellamkonda / CC BY 2.0, Wikimedia Commons",
    "top": false,
    "time": "2026-12-24T06:05:05+05:30",
-   "img_q": [
-    "Kondagattu Anjaneya Swamy temple",
-    "Karimnagar"
-   ]
+   "img_link": "https://commons.wikimedia.org/wiki/File:A_Road_near_Karimnagar_city.jpg"
   },
   {
    "id": "n17980501486379",
@@ -98,12 +91,11 @@
    "dist": "tpt",
    "src": "The Hindu (Andhra Pradesh)",
    "link": "https://www.thehindu.com/news/national/andhra-pradesh/sugarcane-fields-shrink-as-mills-close-farmers-switch-crops-in-chittoor-district/article71848690.ece",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Harvesting_sugarcane_4.jpg/960px-Harvesting_sugarcane_4.jpg",
+   "credit": "Danjuma Anthony / CC BY-SA 4.0, Wikimedia Commons",
    "top": false,
    "time": "2026-12-24T06:05:05+05:30",
-   "img_q": [
-    "sugarcane field India",
-    "sugarcane harvest"
-   ]
+   "img_link": "https://commons.wikimedia.org/wiki/File:Harvesting_sugarcane_4.jpg"
   },
   {
    "id": "n179806810841621",
@@ -113,12 +105,11 @@
    "dist": "",
    "src": "The Hindu (Andhra Pradesh)",
    "link": "https://www.thehindu.com/news/national/andhra-pradesh/cpim-seeks-price-control-measures-financial-relief-for-farmers-hit-by-drought-cyclones/article71849392.ece",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Stepfarming.jpg/960px-Stepfarming.jpg",
+   "credit": "DrRohithgurugubelli / CC BY-SA 4.0, Wikimedia Commons",
    "top": false,
    "time": "2026-12-24T06:05:05+05:30",
-   "img_q": [
-    "paddy field Andhra Pradesh farmer",
-    "farmers India field"
-   ]
+   "img_link": "https://commons.wikimedia.org/wiki/File:Stepfarming.jpg"
   },
   {
    "id": "n179806803696814",
@@ -128,12 +119,11 @@
    "dist": "",
    "src": "The Hindu (Andhra Pradesh)",
    "link": "https://www.thehindu.com/news/national/andhra-pradesh/apsche-announces-financial-assistance-for-university-seminars-and-student-hackathons/article71849772.ece",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Indic_Hackathon_2022_Hyderabad%2C_India_28.jpg/960px-Indic_Hackathon_2022_Hyderabad%2C_India_28.jpg",
+   "credit": "Suyash Dwivedi / CC BY-SA 4.0, Wikimedia Commons",
    "top": false,
    "time": "2026-12-24T06:05:05+05:30",
-   "img_q": [
-    "hackathon India",
-    "university seminar hall India"
-   ]
+   "img_link": "https://commons.wikimedia.org/wiki/File:Indic_Hackathon_2022_Hyderabad,_India_28.jpg"
   },
   {
    "id": "n179805025592817",
@@ -143,12 +133,11 @@
    "dist": "",
    "src": "The Hindu (Andhra Pradesh)",
    "link": "https://www.thehindu.com/news/national/andhra-pradesh/sfi-criticises-ppp-model-for-government-medical-colleges/article71849845.ece",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Andhra_Medical_College_%26_Hospital_in_Vishakhapatnam_04.jpg/960px-Andhra_Medical_College_%26_Hospital_in_Vishakhapatnam_04.jpg",
+   "credit": "Pinakpani / CC BY 4.0, Wikimedia Commons",
    "top": false,
    "time": "2026-12-24T06:05:05+05:30",
-   "img_q": [
-    "Andhra Medical College",
-    "government hospital Andhra Pradesh"
-   ]
+   "img_link": "https://commons.wikimedia.org/wiki/File:Andhra_Medical_College_%26_Hospital_in_Vishakhapatnam_04.jpg"
   },
   {
    "id": "n17980679842268",
@@ -158,12 +147,11 @@
    "dist": "gnt",
    "src": "The Hindu (Andhra Pradesh)",
    "link": "https://www.thehindu.com/news/national/andhra-pradesh/anu-to-host-south-zone-inter-university-womens-cricket-tournament-from-dec-27/article71849002.ece",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Acharya_Nagarjuna_University.jpg/960px-Acharya_Nagarjuna_University.jpg",
+   "credit": "Pavancivilian / CC BY-SA 3.0, Wikimedia Commons",
    "top": false,
    "time": "2026-12-24T06:05:05+05:30",
-   "img_q": [
-    "women cricket match India",
-    "Acharya Nagarjuna University"
-   ]
+   "img_link": "https://commons.wikimedia.org/wiki/File:Acharya_Nagarjuna_University.jpg"
   },
   {
    "id": "n17980679262222",
@@ -173,12 +161,11 @@
    "dist": "hyd",
    "src": "The Hindu (Telangana)",
    "link": "https://www.thehindu.com/news/cities/Hyderabad/telangana-govt-elevenlabs-ink-pact-for-voice-ai-telugu-services/article71849358.ece",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Microphone_poised_above_drums_in_a_cozy_studio_setting_undefined.jpg/960px-Microphone_poised_above_drums_in_a_cozy_studio_setting_undefined.jpg",
+   "credit": "Shixart1985 / CC BY 2.0, Wikimedia Commons",
    "top": false,
    "time": "2026-12-24T06:05:05+05:30",
-   "img_q": [
-    "studio microphone",
-    "voice recording microphone"
-   ]
+   "img_link": "https://commons.wikimedia.org/wiki/File:Microphone_poised_above_drums_in_a_cozy_studio_setting_undefined.jpg"
   },
   {
    "id": "n17980679911349",
@@ -188,12 +175,11 @@
    "dist": "",
    "src": "The Hindu (Telangana)",
    "link": "https://www.thehindu.com/news/national/telangana/telangana-ranks-fourth-in-use-of-ai-tool-to-document-gram-panchayat-meetings/article71848490.ece",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Maravanthe_Gram_Panchayat_Office.jpg/960px-Maravanthe_Gram_Panchayat_Office.jpg",
+   "credit": "Rohan Pinto / CC BY-SA 4.0, Wikimedia Commons",
    "top": false,
    "time": "2026-12-24T06:05:05+05:30",
-   "img_q": [
-    "gram panchayat office",
-    "village meeting India"
-   ]
+   "img_link": "https://commons.wikimedia.org/wiki/File:Maravanthe_Gram_Panchayat_Office.jpg"
   },
   {
    "id": "n179806804685615",
@@ -203,12 +189,11 @@
    "dist": "",
    "src": "The Hindu (Telangana)",
    "link": "https://www.thehindu.com/news/national/telangana/138th-foundation-day-held-across-singareni-mines-offices/article71849999.ece",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Singareni_opencast_coal_mines_at_Manuguru_04.jpg/960px-Singareni_opencast_coal_mines_at_Manuguru_04.jpg",
+   "credit": "Adityamadhav83 / CC BY-SA 3.0, Wikimedia Commons",
    "top": false,
    "time": "2026-12-24T06:05:05+05:30",
-   "img_q": [
-    "Singareni coal mine",
-    "opencast coal mine Telangana"
-   ]
+   "img_link": "https://commons.wikimedia.org/wiki/File:Singareni_opencast_coal_mines_at_Manuguru_04.jpg"
   },
   {
    "id": "n17980500166124",
@@ -218,12 +203,11 @@
    "dist": "",
    "src": "The Hindu (National)",
    "link": "https://www.thehindu.com/news/national/coal-mine-tragedy-nhrc-issues-notices-to-coal-ministry-west-bengal-government-ecl-cmd-dg-mines-safety/article71850259.ece",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Coal_mine_in_West_bengal.jpg/960px-Coal_mine_in_West_bengal.jpg",
+   "credit": "Choti hussain / CC BY-SA 4.0, Wikimedia Commons",
    "top": false,
    "time": "2026-12-24T06:05:05+05:30",
-   "img_q": [
-    "coal mine West Bengal",
-    "coal mine India"
-   ]
+   "img_link": "https://commons.wikimedia.org/wiki/File:Coal_mine_in_West_bengal.jpg"
   },
   {
    "id": "n179806802926713",
@@ -233,12 +217,11 @@
    "dist": "",
    "src": "Telangana Today",
    "link": "https://telanganatoday.com/indigo-warns-of-flight-delays-in-delhi-due-to-dense-fog",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/IndiGo_DEL_CBE.jpg/960px-IndiGo_DEL_CBE.jpg",
+   "credit": "Magentic Manifestations / CC BY-SA 3.0, Wikimedia Commons",
    "top": false,
    "time": "2026-12-24T06:05:05+05:30",
-   "img_q": [
-    "Delhi airport fog",
-    "IndiGo Airbus A320 Delhi"
-   ]
+   "img_link": "https://commons.wikimedia.org/wiki/File:IndiGo_DEL_CBE.jpg"
   },
   {
    "id": "n17980679471185",
@@ -248,12 +231,11 @@
    "dist": "",
    "src": "The Hindu (Business)",
    "link": "https://www.thehindu.com/business/Industry/pm-surya-ghar-covers-75-lakh-households-subsidy-payout-tops-39522-crore/article71849851.ece",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Solar_Panel_Mounted_Main_Auditorium_Lower_Rooftop_-_Convention_Centre_Complex_-_Science_City_-_Calcutta_1996-10-11_867.JPG/960px-Solar_Panel_Mounted_Main_Auditorium_Lower_Rooftop_-_Convention_Centre_Complex_-_Science_City_-_Calcutta_1996-10-11_867.JPG",
+   "credit": "Biswarup Ganguly / CC BY 3.0, Wikimedia Commons",
    "top": false,
    "time": "2026-12-24T06:05:05+05:30",
-   "img_q": [
-    "solar panels roof India",
-    "rooftop solar house"
-   ]
+   "img_link": "https://commons.wikimedia.org/wiki/File:Solar_Panel_Mounted_Main_Auditorium_Lower_Rooftop_-_Convention_Centre_Complex_-_Science_City_-_Calcutta_1996-10-11_867.JPG"
   },
   {
    "id": "n17980500937276",
@@ -263,12 +245,11 @@
    "dist": "",
    "src": "The Hindu (Business)",
    "link": "https://www.thehindu.com/news/national/gst-bills-will-reduce-compliance-costs-further-ease-of-doing-business-sitharaman/article71850171.ece",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/BSE_-_Bombay_Stock_Exchange_Building.jpg/960px-BSE_-_Bombay_Stock_Exchange_Building.jpg",
+   "credit": "Niyantha Shekhar / CC BY 2.0, Wikimedia Commons",
    "top": false,
    "time": "2026-12-24T06:05:05+05:30",
-   "img_q": [
-    "Nirmala Sitharaman",
-    "GST council India meeting"
-   ]
+   "img_link": "https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg"
   },
   {
    "id": "n17980499613581",
@@ -278,12 +259,11 @@
    "dist": "",
    "src": "Telangana Today",
    "link": "https://telanganatoday.com/dhir-fined-for-mendis-send-off",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Barsapara_Cricket_Stadium_match_under_floodlights.jpg/960px-Barsapara_Cricket_Stadium_match_under_floodlights.jpg",
+   "credit": "Javs1233 / CC BY-SA 4.0, Wikimedia Commons",
    "top": false,
    "time": "2026-12-24T06:05:05+05:30",
-   "img_q": [
-    "cricket umpire",
-    "cricket stadium night"
-   ]
+   "img_link": "https://commons.wikimedia.org/wiki/File:Barsapara_Cricket_Stadium_match_under_floodlights.jpg"
   },
   {
    "id": "n179805024768716",
@@ -293,12 +273,10 @@
    "dist": "hyd",
    "src": "Telangana Today",
    "link": "https://telanganatoday.com/anikait-fifth-at-king-s-cup",
+   "img": "",
+   "credit": "",
    "top": false,
-   "time": "2026-12-24T06:05:05+05:30",
-   "img_q": [
-    "Optimist dinghy sailing",
-    "Optimist class sailing race"
-   ]
+   "time": "2026-12-24T06:05:05+05:30"
   }
  ]
 }

@@ -15,7 +15,7 @@ FREE = re.compile(r"^(cc0|public domain|pd\b|cc by(-sa)? \d)", re.I)
 SKIP = re.compile(r"\b(logo|map|diagram|chart|poster|stamp|cover|screenshot|seal|emblem|flag|icon|scan|banner)\b", re.I)
 FALLBACK = {
     "ap": ["Vijayawada city", "Visakhapatnam city", "Andhra Pradesh village", "Amaravati Andhra Pradesh"],
-    "ts": ["Hyderabad skyline", "Telangana Secretariat", "Charminar", "Telangana village"],
+    "ts": ["Telangana Secretariat building", "Charminar", "Telangana village"],
     "national": ["Parliament of India building", "India Gate", "Rashtrapati Bhavan"],
     "world": ["United Nations headquarters", "world leaders summit"],
     "sports": ["stadium India", "cricket stadium India"],
