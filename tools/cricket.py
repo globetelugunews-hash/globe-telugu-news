@@ -129,6 +129,13 @@ def main():
         print(f"+ {src['name']}: {w['title']} {w['fmt']}")
         time.sleep(a.gap)
     items = sorted(new + old, key=lambda x: x["time"], reverse=True)[:a.keep]
+    # these stories go live without an editor, so they only get general ground photos from a checked list
+    photos = json.load(open(os.path.join(HERE, "cricket_photos.json"), encoding="utf-8"))
+    used = [x.get("img") for x in items]
+    for x in items:
+        if not x.get("img"):
+            x.update(min(photos, key=lambda p: used.count(p["img"])))
+            used.append(x["img"])
     print(f"{add_english(items, key)} older stories given English")
     json.dump({"updated": now.replace(microsecond=0).isoformat(), "items": items},
               open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

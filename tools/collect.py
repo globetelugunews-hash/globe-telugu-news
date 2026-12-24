@@ -1,11 +1,11 @@
 """Globe Telugu News collector.
 
-Every 12 hours: read the RSS feeds in sources.json, take stories from the last
-14 hours, have Gemini write a fresh Telugu headline and a summary of at most 60
+Every 3 hours: read the RSS feeds in sources.json, take stories from the last
+5 hours, have Gemini write a fresh Telugu headline and a summary of at most 60
 words in our own words, and save them to drafts.json for an editor to review
 in admin.html. Nothing is published without an editor.
 
-Run:  GEMINI_API_KEY=... python3 collect.py  [--hours 14] [--max 24]
+Run:  GEMINI_API_KEY=... python3 collect.py  [--hours 5] [--max 12]
 """
 import argparse, email.utils, html, json, os, re, sys, time, urllib.error, urllib.request
 import xml.etree.ElementTree as ET
@@ -82,11 +82,12 @@ def read_feed(src):
 
 PROMPT = """You are a sub-editor at Globe Telugu News, a Telugu short-news outlet.
 From the source item below, write ORIGINAL Telugu copy in your own words. Do not copy sentences from the source.
-Return JSON only: {"title": "...", "summary": "...", "cat": "...", "dist": "..."}
+Return JSON only: {"title": "...", "summary": "...", "cat": "...", "dist": "...", "img_q": ["...", "..."]}
 - title: a Telugu headline, at most 12 words.
 - summary: Telugu, 40 to 60 words, only facts stated in the source; no opinions, no invented details.
 - cat: one of %s (best fit).
 - dist: one of %s if the story is clearly about that district/city or a town/mandal in it (e.g. Kothagudem -> kmm, Sangareddy -> mdk, Ongole -> ong), else "".
+- img_q: two English search phrases (1 to 4 words each) for a file photo of the story's main subject: first the main public figure, place, building or organisation named, then the general subject (e.g. ["Revanth Reddy", "Hyderabad Metro"]). Never name a crime victim, accused person, child or private person.
 Source name: %s
 Headline: %s
 Text: %s"""
@@ -171,10 +172,16 @@ def main():
         new.append({"id": "d" + str(int(time.time() * 1000)) + str(len(new)), "title": w["title"], "summary": w["summary"],
                     "cat": w["cat"], "dist": w["dist"], "src": src["name"], "link": it["link"],
                     "img": it["img"] if src.get("images_allowed") else "", "credit": src["name"] if src.get("images_allowed") and it["img"] else "",
-                    "top": False, "time": (it["date"] or datetime.now(timezone.utc)).isoformat(),
+                    "img_q": w.get("img_q") or [], "top": False, "time": (it["date"] or datetime.now(timezone.utc)).isoformat(),
                     "orig_title": it["title"]})
         print(f"+ {src['name']}: {w['title']}")
         time.sleep(a.gap)
+    from images import add_images
+    try:
+        live = json.load(open(os.path.join(SITE, "news.json"), encoding="utf-8"))["items"]
+    except Exception:
+        live = []
+    print(f"{add_images(old + new, {x.get('img') for x in live})} photos added")
     json.dump(old + new, open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"{len(new)} new drafts -> {a.out}")
 

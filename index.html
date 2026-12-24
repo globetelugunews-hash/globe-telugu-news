@@ -5,8 +5,8 @@
 <meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Globe Telugu News</title>
-<meta name="claude:search" content="Landing page for Globe Telugu News, a Telugu short-news service where every story fits in 60 words and new editions arrive every 12 hours. It has a sticky navbar, a hero with a live phone preview of the news app, a grid of latest stories, feature highlights and a footer, in deep navy with gold accents and a gradient G globe logo, with follow links to the YouTube, Instagram and Facebook channels. It resembles a modern app landing page.">
-<meta name="description" content="గ్లోబ్ తెలుగు న్యూస్ - 60 పదాల్లో తాజా తెలుగు వార్తలు. ప్రతి 12 గంటలకు కొత్త ఎడిషన్.">
+<meta name="claude:search" content="Landing page for Globe Telugu News, a Telugu short-news service where every story fits in 60 words and new editions arrive every 3 hours. It has a sticky navbar, a hero with a live phone preview of the news app, a grid of latest stories, feature highlights and a footer, in deep navy with gold accents and a gradient G globe logo, with follow links to the YouTube, Instagram and Facebook channels. It resembles a modern app landing page.">
+<meta name="description" content="గ్లోబ్ తెలుగు న్యూస్ - 60 పదాల్లో తాజా తెలుగు వార్తలు. ప్రతి 3 గంటలకు కొత్త ఎడిషన్.">
 <meta name="theme-color" content="#0A1628">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png">
@@ -77,7 +77,8 @@ section.sec{padding-block:72px;border-top:1px solid var(--b)}
 .tile .m span{position:absolute;left:12px;bottom:10px;background:var(--a);color:var(--bg);font-size:13px;padding:0 10px;border-radius:4px}
 .tile div.t{padding:14px 16px 18px}
 .tile h3{font-size:19px;line-height:1.45}
-.tile small{font-size:13px}
+.tile small{font-size:13px;display:block}
+.tile small.cr{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .grid .tile:first-child{grid-column:span 2}
 .grid .tile:first-child h3{font-size:26px}
 @media(max-width:620px){.grid .tile:first-child{grid-column:auto}.grid .tile:first-child h3{font-size:21px}}
@@ -128,12 +129,12 @@ footer p{font-size:15px;margin:12px 0 0;max-width:30em}
 <section class="hero"><div class="w">
  <div>
   <h1><span data-t="hero_1">60 పదాల్లో</span><br><em data-t="hero_2">ప్రపంచం.</em></h1>
-  <p data-t="hero_p">మీ జిల్లా నుంచి ప్రపంచం దాకా, ప్రతి వార్త ఒక్క స్క్రీన్‌లో. ప్రతి 12 గంటలకు కొత్త ఎడిషన్, ప్రతి వార్తకు అసలు మూలం లింక్.</p>
+  <p data-t="hero_p">మీ జిల్లా నుంచి ప్రపంచం దాకా, ప్రతి వార్త ఒక్క స్క్రీన్‌లో. ప్రతి 3 గంటలకు కొత్త ఎడిషన్, ప్రతి వార్తకు అసలు మూలం లింక్.</p>
   <div class="cta">
    <a class="btn p" href="app.html"><span data-t="read_now">ఇప్పుడే చదవండి</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
    <a class="btn" href="#features"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 9.5l1.8-3.1a.4.4 0 0 0-.7-.4l-1.8 3.1a11 11 0 0 0-9.8 0L5.3 6a.4.4 0 0 0-.7.4l1.8 3.1A10 10 0 0 0 1 18h22a10 10 0 0 0-5.4-8.5zM7 15.3a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm10 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"/></svg><span data-t="android_soon">Android యాప్ త్వరలో</span></a>
   </div>
-  <div class="stats"><div><b>60</b><span data-t="stat_words">పదాల్లో ప్రతి వార్త</span></div><div><b>2×</b><span data-t="stat_editions">రోజుకు ఎడిషన్లు</span></div><div><b id="nst">0</b><span data-t="stat_stories">ఈ ఎడిషన్‌లో వార్తలు</span></div></div>
+  <div class="stats"><div><b>60</b><span data-t="stat_words">పదాల్లో ప్రతి వార్త</span></div><div><b>8×</b><span data-t="stat_editions">రోజుకు ఎడిషన్లు</span></div><div><b id="nst">0</b><span data-t="stat_stories">ఈ ఎడిషన్‌లో వార్తలు</span></div></div>
  </div>
  <div class="phone"><iframe id="pv" src="app.html" title="గ్లోబ్ తెలుగు న్యూస్ యాప్ ప్రివ్యూ" loading="lazy"></iframe></div>
 </div></section>
@@ -149,7 +150,7 @@ footer p{font-size:15px;margin:12px 0 0;max-width:30em}
 </div></section>
 
 <section class="sec" id="editions"><div class="w"><div class="band">
- <div><h2 data-t="ed_h">ప్రతి 12 గంటలకు కొత్త ఎడిషన్</h2><p style="margin:8px 0 0" data-t="ed_p">మా ఎడిటర్లు వివిధ వార్తా సంస్థల నుంచి వార్తలు సేకరించి, చదివి, 60 పదాల్లో మీకు అందిస్తారు.</p>
+ <div><h2 data-t="ed_h">ప్రతి 3 గంటలకు కొత్త ఎడిషన్</h2><p style="margin:8px 0 0" data-t="ed_p">మా ఎడిటర్లు వివిధ వార్తా సంస్థల నుంచి వార్తలు సేకరించి, చదివి, 60 పదాల్లో మీకు అందిస్తారు.</p>
   <div class="slots" id="slots"></div></div>
  <a class="btn p" href="app.html" data-t="ed_btn">తాజా ఎడిషన్ చదవండి</a>
 </div></div></section>
@@ -185,19 +186,21 @@ const FI=['<path d="M4 6h16M4 12h16M4 18h10"/>','<circle cx="12" cy="12" r="9"/>
 const art=id=>{const k=[...id].reduce((s,c)=>s+c.charCodeAt(0),0);return `<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="180" fill="#0A1628"/><circle cx="${50+k*19%220}" cy="${45+k*7%35}" r="30" fill="#E7C26A"/><path d="M0 ${130-k%3*8} Q80 ${90+k%4*6} 160 125 T320 ${110+k%3*6} V180H0Z" fill="#13233D"/><g fill="#263A5C">${[...Array(9)].map((_,j)=>{const hh=30+(k*13+j*29)%60;return `<rect x="${j*36+6}" y="${150-hh}" width="26" height="${hh+30}"/>`}).join('')}</g><path d="M0 158 Q160 140 320 160V180H0Z" fill="#13233D"/></svg>`};
 const ok=u=>/^(data:image\/(png|jpe?g|webp|gif);base64,|https:\/\/|img\/)/i.test(u||'');
 $('yr').textContent=new Date().getFullYear();
+// a photo that does not load: show the drawing instead
+$('grid').addEventListener('error',e=>{const c=e.target.closest('.tile');if(!c||e.target.tagName!=='IMG')return;c.querySelector('.cr')?.remove();e.target.outerHTML=art(c.hash.slice(3))},true);
 
 // Language: Telugu is the original; other languages are translated by tools/translate.py into i18n/.
 let LANGS=[{code:'te',name:'తెలుగు'}],UI={},NEWS=null,lang=sessionStorage.getItem('gtn_lang')||'en';
 const TE={};document.querySelectorAll('[data-t]').forEach(e=>{TE[e.dataset.t]=TE[e.dataset.t]||e.textContent});
 const t=k=>(UI[lang]&&UI[lang][k])||(UI.te&&UI.te[k])||TE[k]||'';
-const IST=5.5*36e5,istHr=new Date(Date.now()+IST).getUTCHours(),cur=istHr>=6&&istHr<18?2:6;
+const IST=5.5*36e5,istHr=new Date(Date.now()+IST).getUTCHours(),cur=Math.floor(istHr/3);
 function paint(){
  const L=LANGS.find(l=>l.code===lang)||LANGS[0];
  document.documentElement.lang=lang;document.documentElement.dir=L.rtl?'rtl':'ltr';
  document.querySelectorAll('[data-t]').forEach(e=>{const v=t(e.dataset.t);if(v&&e.id!=='edl')e.textContent=v});
  document.title=t('brand')+(lang==='te'?' - 60 పదాల్లో ప్రపంచం':' - '+t('hero_1')+' '+t('hero_2'));
  $('feat').innerHTML=FI.map((d,i)=>`<div class="f"><i>${ic(d)}</i><h3>${esc(t('f'+(i+1)+'_h'))}</h3><p>${esc(t('f'+(i+1)+'_p'))}</p></div>`).join('');
- $('slots').innerHTML=[2,6].map(i=>`<span class="${i===cur?'on':''}">${esc(t('s'+i))}${i===cur?' · '+esc(t('now')):''}</span>`).join('');
+ $('slots').innerHTML=[0,1,2,3,4,5,6,7].map(i=>`<span class="${i===cur?'on':''}">${esc(t('s'+i))}${i===cur?' · '+esc(t('now')):''}</span>`).join('');
  $('pv').title=t('preview_title');
  if(NEWS)news();
 }
@@ -208,7 +211,7 @@ function news(){
  let loc=lang+'-IN';try{new Intl.DateTimeFormat(loc)}catch(e){loc='en-IN'}
  $('edl').textContent=t('edition')+': '+new Intl.DateTimeFormat(loc,{dateStyle:'long',timeStyle:'short',timeZone:'Asia/Kolkata'}).format(new Date(d.updated||Date.now()));
  $('auto').hidden=lang==='te';
- $('grid').innerHTML=top.map(a=>{const x=tr[a.id];return `<a class="tile" href="app.html#a-${esc(a.id)}"><div class="m">${ok(a.img)?`<img src="${esc(a.img)}" alt="" loading="lazy">`:art(String(a.id))}<span>${esc(t('c_'+a.cat))}</span></div><div class="t"><h3${x?'':' lang="te" dir="ltr"'}>${esc(x?x.title:a.title)}</h3><small>${esc(a.src||t('brand'))}</small></div></a>`}).join('');
+ $('grid').innerHTML=top.map(a=>{const x=tr[a.id];return `<a class="tile" href="app.html#a-${esc(a.id)}"><div class="m">${ok(a.img)?`<img src="${esc(a.img)}" alt="" loading="lazy">`:art(String(a.id))}<span>${esc(t('c_'+a.cat))}</span></div><div class="t"><h3${x?'':' lang="te" dir="ltr"'}>${esc(x?x.title:a.title)}</h3><small>${esc(a.src||t('brand'))}</small>${ok(a.img)&&a.credit?`<small class="cr">📷 ${esc(a.credit)}</small>`:''}</div></a>`}).join('');
 }
 function loadLang(){
  const jobs=[];

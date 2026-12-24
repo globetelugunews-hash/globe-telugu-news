@@ -1,8 +1,8 @@
 name: Translate news into Indian languages
 on:
   schedule:
-    # every 6 hours (6:45 and 12:45 IST), so two runs follow the 6 AM and 6 PM editions. Hourly runs plus a run on every edition used up the Gemini free quota (20 Dec)
-    - cron: "15 1,7,13,19 * * *"
+    # 15 min after each 3-hourly edition. Hourly runs plus a run on every edition used up the Gemini free quota (20 Dec), so do not run more often
+    - cron: "45 */3 * * *"
   workflow_dispatch:
 permissions:
   contents: write

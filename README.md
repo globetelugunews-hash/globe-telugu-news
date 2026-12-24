@@ -1,6 +1,6 @@
 # Globe Telugu News
 
-Telugu short-news website: every story in 60 words, a new edition every 12 hours (6 AM and 6 PM IST).
+Telugu short-news website: every story in 60 words, a new edition every 3 hours (from midnight IST).
 
 | File | What it is |
 |---|---|
@@ -8,13 +8,14 @@ Telugu short-news website: every story in 60 words, a new edition every 12 hours
 | `app.html` | News reader (swipe cards, districts, save, share) |
 | `admin.html` | Editor: write stories, review collected drafts, export `news.json` |
 | `cricket.html` | Cricket dashboard: live scores (SportScore widgets, keep the "Powered by SportScore" link), Telugu cricket news with tabs (international, IPL, Test, T20, ODI, women) |
-| `cricket.json` | Cricket news shown on cricket.html, written every 12 hours by `tools/cricket.py` from `tools/cricket_sources.json` |
+| `cricket.json` | Cricket news shown on cricket.html, written every 3 hours by `tools/cricket.py` from `tools/cricket_sources.json` |
 | `i18n/` | Languages: `languages.json` (menu order: Telugu, English, then 21 Indian languages), `ui-te.json` (home page text, Telugu original), `ui.json` (all languages, made by `tools/translate.py ui`), `news-<code>.json` (translated stories) |
-| `tools/translate.py` | Gemini translation of news (`news`, run by `.github/workflows/translate.yml` every 6 hours, two of the runs just after the editions) and of home page text (`ui`, run by hand) |
+| `tools/translate.py` | Gemini translation of news (`news`, run by `.github/workflows/translate.yml` every 3 hours, just after each edition) and of home page text (`ui`, run by hand) |
 | `news.json` | The live edition the site shows |
 | `drafts.json` | Stories collected automatically, waiting for an editor |
 | `tools/collect.py` | Reads RSS feeds in `tools/sources.json`, writes Telugu drafts with Gemini |
-| `.github/workflows/collect.yml` | Runs the collector every 12 hours, about 1 to 2 hours before each edition |
+| `.github/workflows/collect.yml` | Runs the collector every 3 hours, about 1 to 2 hours before each edition |
+| `tools/images.py` | Adds a freely licensed Wikimedia Commons photo, with credit, to each collected story |
 
 ## Posting an edition
 1. Open `admin.html`, go to the drafts tab, check each draft, add a photo you own or have a licence for, and press ✓.
