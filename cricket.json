@@ -1,6 +1,65 @@
 {
- "updated": "2026-12-24T17:33:24+00:00",
+ "updated": "2026-12-24T20:33:02+00:00",
  "items": [
+  {
+   "id": "c17981443884720",
+   "title": "పీఎస్ఎల్ ఒప్పందంపై స్పందించిన మిచెల్ మార్ష్",
+   "summary": "పీఎస్ఎల్ ఒప్పందం తనకు, తన కుటుంబానికి ఆర్థికంగా గొప్ప అవకాశమని మిచెల్ మార్ష్ తెలిపారు. ప్రపంచకప్‌లు, ఒలింపిక్స్ కోసం ప్రణాళికలు రచిస్తున్నట్లు ఆయన వెల్లడించారు.",
+   "fmt": [
+    "t20",
+    "domestic"
+   ],
+   "en": {
+    "title": "Mitchell Marsh speaks out on his PSL deal",
+    "summary": "Mitchell Marsh stated that the PSL contract is a fantastic financial opportunity for himself and his family. He also mentioned planning ahead for upcoming World Cups and the Olympics."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568260.html?ex_cid=OTC-RSS",
+   "time": "2026-12-24T17:56:14+00:00",
+   "orig_title": "Marsh on PSL deal: 'Commercially, it's an amazing opportunity for me and my family'",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Sher-e-Bangla_National_Cricket_Stadium_at_night.jpg/960px-Sher-e-Bangla_National_Cricket_Stadium_at_night.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:Sher-e-Bangla_National_Cricket_Stadium_at_night.jpg",
+   "credit": "Xkalponik / CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "c17981444118691",
+   "title": "ఇషాన్ అజేయ ఇన్నింగ్స్‌తో భారత్ సిరీస్ విజయం",
+   "summary": "ఇషాన్ కిషన్ అద్భుతమైన ప్రదర్శనతో శ్రీలంకపై భారత్ మరో పొట్టి సిరీస్‌ను కైవసం చేసుకుంది. స్వదేశంలో భారత్ ఏడేళ్లుగా పొట్టి ఫార్మాట్ సిరీస్‌ను కోల్పోలేదు.",
+   "fmt": [
+    "intl",
+    "t20"
+   ],
+   "en": {
+    "title": "Ishan's brilliant knock guides India to series victory",
+    "summary": "Driven by a strong performance from Ishan Kishan, India secured yet another series victory against Sri Lanka. India has maintained an undefeated home record in the shortest format for seven years."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568258.html?ex_cid=OTC-RSS",
+   "time": "2026-12-24T17:56:14+00:00",
+   "orig_title": "Kishan's 82 leads India to yet another series win",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Rajiv_Gandhi_International_Cricket_Stadium.jpg/960px-Rajiv_Gandhi_International_Cricket_Stadium.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:Rajiv_Gandhi_International_Cricket_Stadium.jpg",
+   "credit": "Naren.Ayinala / CC BY 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "c17981444227812",
+   "title": "సజనా పొదుపుగా బౌలింగ్ చేయడంపై ప్రత్యేక కథనం",
+   "summary": "సజనా తన బౌలింగ్‌లో పరుగులను నియంత్రించడంలో తనదైన శైలిని ప్రదర్శిస్తున్న తీరుపై ఒక ప్రత్యేక విశ్లేషణ వెలువడింది.",
+   "fmt": [
+    "women"
+   ],
+   "en": {
+    "title": "An exclusive report on Sajana and her disciplined bowling skill",
+    "summary": "A special analysis highlights how Sajana excels in keeping her bowling figures tight and controlling runs."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/sajana-and-the-art-of-keeping-it-tight/article71854319.ece",
+   "time": "2026-12-24T17:55:53+00:00",
+   "orig_title": "Sajana and the art of keeping it tight",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Shaheed_Veer_Narayan_Singh_International_Cricket_Stadium_%28outside_view%29.jpg/960px-Shaheed_Veer_Narayan_Singh_International_Cricket_Stadium_%28outside_view%29.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:Shaheed_Veer_Narayan_Singh_International_Cricket_Stadium_(outside_view).jpg",
+   "credit": "MohitSingh / CC BY-SA 3.0, Wikimedia Commons"
+  },
   {
    "id": "c17981336100190",
    "title": "టీ20ల్లో తమిళనాడు బ్యాటర్ల స్ట్రైక్ రేట్ మెరుగవ్వాలి: శ్రీనివాసరాజ్",
@@ -78,6 +137,25 @@
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/MA_Chidambaram_Stadium_In_the_Night_during_a_CSK_Game.jpg/960px-MA_Chidambaram_Stadium_In_the_Night_during_a_CSK_Game.jpg",
    "img_link": "https://commons.wikimedia.org/wiki/File:MA_Chidambaram_Stadium_In_the_Night_during_a_CSK_Game.jpg",
    "credit": "BCCI/Sportzpics / CC BY-SA 3.0, Wikimedia Commons"
+  },
+  {
+   "id": "c17981444456093",
+   "title": "విజయ్ హజారే ట్రోఫీ: బెంగాల్ జట్టు ఘన విజయం, అభిషేక్ పోరెల్ అద్భుత శతకం",
+   "summary": "విజయ్ హజారే ట్రోఫీ టోర్నమెంట్‌లో కేరళపై బెంగాల్ ఘన విజయం సాధించింది. తొలిసారి లిస్ట్-ఎ కెప్టెన్‌గా వ్యవహరించిన ఎడమచేతి వాటం బ్యాటర్ అభిషేక్ పోరెల్ 182 పరుగులు చేసి జట్టు విజయంలో కీలక పాత్ర పోషించాడు.",
+   "fmt": [
+    "domestic"
+   ],
+   "en": {
+    "title": "Vijay Hazare Trophy: Bengal triumphs as captain Abhishek Porel hits brilliant century",
+    "summary": "Bengal secured a dominant victory against Kerala in the Vijay Hazare Trophy. Making his List-A captaincy debut, left-handed batsman Abhishek Porel starred with a magnificent knock of 182 runs."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-porel-to-the-fore-as-bengal-routs-kerala/article71853768.ece",
+   "time": "2026-12-24T15:12:42+00:00",
+   "orig_title": "Vijay Hazare Trophy: Porel to the fore as Bengal routs Kerala",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg/960px-M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg",
+   "credit": "Faheem Hussain / SPORTZPICS for BCCI / CC BY-SA 3.0, Wikimedia Commons"
   },
   {
    "id": "c17981236627720",
@@ -719,67 +797,6 @@
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Rajiv_Gandhi_International_Stadium%2C_Uppal.jpg/960px-Rajiv_Gandhi_International_Stadium%2C_Uppal.jpg",
    "img_link": "https://commons.wikimedia.org/wiki/File:Rajiv_Gandhi_International_Stadium,_Uppal.jpg",
    "credit": "iMahesh / CC BY-SA 4.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17980681877117",
-   "title": "దూకుడుగా ఆడి శతకాలు బాదిన స్మృతి, షఫాలీ",
-   "summary": "భారత మహిళల క్రికెట్ జట్టు అద్భుత ప్రదర్శన చేసింది. స్మృతి మంధాన, షఫాలీ వర్మ సెంచరీలతో కదం తొక్కి జట్టు విజయంలో కీలక పాత్ర పోషించారు.",
-   "fmt": [
-    "intl",
-    "odi",
-    "women"
-   ],
-   "en": {
-    "title": "Smriti and Shafali shine with brilliant centuries",
-    "summary": "Smriti Mandhana and Shafali Verma delivered stellar performances with magnificent centuries, powering the Indian women's team to a comprehensive victory."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1568069.html?ex_cid=OTC-RSS",
-   "time": "2026-12-22T19:42:33+00:00",
-   "orig_title": "Mandhana and Shafali star with tons as India blank SA 3-0",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Sher-e-Bangla_National_Cricket_Stadium_at_night.jpg/960px-Sher-e-Bangla_National_Cricket_Stadium_at_night.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:Sher-e-Bangla_National_Cricket_Stadium_at_night.jpg",
-   "credit": "Xkalponik / CC BY-SA 4.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17980681964298",
-   "title": "భారత్, శ్రీలంక తొలి టీ20: అక్షర్ రాణించడంతో భారత్ విజయం",
-   "summary": "శ్రీలంకతో జరిగిన తొలి టీ20 మ్యాచ్‌లో అక్షర్ నాలుగు వికెట్లు తీశాడు. అభిషేక్, కిషన్, సూర్యవంశీ రాణించడంతో భారత్ ఆధిక్యంలో నిలిచింది.",
-   "fmt": [
-    "intl",
-    "t20"
-   ],
-   "en": {
-    "title": "India vs Sri Lanka T20: Axar and batters lead hosts to victory",
-    "summary": "Axar took four wickets against Sri Lanka in the opening T20 match. Abhishek, Kishan, and Sooryavanshi performed well to help India secure the lead."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/india-vs-sri-lanka-first-t20i-axar-top-order-help-men-in-blue-go-one-up/article71846524.ece",
-   "time": "2026-12-22T19:08:50+00:00",
-   "orig_title": "India vs. Sri Lanka first T20I: Axar, top-order fire Men in Blue to a 1-0 lead",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Rajiv_Gandhi_International_Cricket_Stadium.jpg/960px-Rajiv_Gandhi_International_Cricket_Stadium.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:Rajiv_Gandhi_International_Cricket_Stadium.jpg",
-   "credit": "Naren.Ayinala / CC BY 4.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17980682189869",
-   "title": "గుజరాత్ టైటాన్స్ జట్టులో అద్భుతమైన వాతావరణం ఉంది:షాన్ మెహతా",
-   "summary": "ఫ్రాంచైజీ డైరెక్టర్ షాన్ మెహతా మాట్లాడుతూ, మైదానంలో జట్టు ప్రదర్శన అభిమానులను పెంచడానికి దోహదపడిందని, బృందంలో నమ్మకం, కొనసాగింపు చాలా ముఖ్యమని తెలిపారు.",
-   "fmt": [
-    "ipl",
-    "t20"
-   ],
-   "en": {
-    "title": "Great atmosphere created for team to thrive: Shaan Mehta",
-    "summary": "Franchise director Shaan Mehta stated that on-field performances boosted the fan base and emphasized the significance of trust and continuity within the group."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/gt-has-created-a-great-atmosphere-and-culture-for-the-team-to-thrive-shaan-mehta/article71846628.ece",
-   "time": "2026-12-22T19:05:42+00:00",
-   "orig_title": "GT has created a great atmosphere and culture for the team to thrive: Shaan Mehta",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Shaheed_Veer_Narayan_Singh_International_Cricket_Stadium_%28outside_view%29.jpg/960px-Shaheed_Veer_Narayan_Singh_International_Cricket_Stadium_%28outside_view%29.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:Shaheed_Veer_Narayan_Singh_International_Cricket_Stadium_(outside_view).jpg",
-   "credit": "MohitSingh / CC BY-SA 3.0, Wikimedia Commons"
   }
  ]
 }
