@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-24T08:33:42+00:00",
+ "updated": "2026-12-24T11:44:16+00:00",
  "items": [
+  {
+   "id": "c17981126591090",
+   "title": "వార్నర్ తో రావల్పిండిజ్ ఏడాది ఒప్పందం",
+   "summary": "డేవిడ్ వార్నర్ నాలుగు లక్షల అమెరికన్ డాలర్ల విలువైన ఒక సంవత్సరపు ఒప్పందంతో రావల్పిండిజ్ జట్టుతో జతకట్టారు. గత రెండు పీఎస్ఎల్ సీజన్లలో ఆయన కరాచీ కింగ్స్ తరఫున ఆడారు.",
+   "fmt": [
+    "t20",
+    "domestic"
+   ],
+   "en": {
+    "title": "Warner signs one-year deal with Rawalpindiz",
+    "summary": "David Warner has joined Rawalpindiz on a one-year agreement valued at USD 400,000. He featured for Karachi Kings in the previous two PSL seasons."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568216.html?ex_cid=OTC-RSS",
+   "time": "2026-12-24T10:04:15+00:00",
+   "orig_title": "Warner joins Rawalpindiz in one-year deal worth USD 400,000",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Lord%27s_Cricket_Ground_Grand_Stand.jpg/960px-Lord%27s_Cricket_Ground_Grand_Stand.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:Lord%27s_Cricket_Ground_Grand_Stand.jpg",
+   "credit": "Jguk / CC BY-SA 3.0, Wikimedia Commons"
+  },
   {
    "id": "c17981012284300",
    "title": "పీఎస్ఎల్ వేలంలో విదేశీ, స్థానిక ఆటగాళ్ల మధ్య వేతన భేదంపై విమర్శలు",
@@ -724,6 +744,65 @@
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Sydney_Cricket_Ground%2C_during_the_2017-18_Ashes.jpg/960px-Sydney_Cricket_Ground%2C_during_the_2017-18_Ashes.jpg",
    "img_link": "https://commons.wikimedia.org/wiki/File:Sydney_Cricket_Ground,_during_the_2017-18_Ashes.jpg",
    "credit": "www.davidmolloyphotography.com / CC BY 2.0, Wikimedia Commons"
+  },
+  {
+   "id": "c17981126661381",
+   "title": "రాజ్‌కోట్‌లో భారత్, శ్రీలంక మధ్య పోరు",
+   "summary": "టీ20 ఫార్మాట్‌లో శ్రీలంక అత్యంత బలహీనంగా ఉంది. మరోవైపు భారత్ ఈ ఫార్మాట్‌లో ఎంతో ఆధిపత్యం చెలాయిస్తోంది. ఈ రెండు జట్లు రాజ్‌కోట్‌లో తలపడనున్నాయి.",
+   "fmt": [
+    "intl",
+    "t20"
+   ],
+   "en": {
+    "title": "India and Sri Lanka clash in Rajkot fixture",
+    "summary": "Sri Lanka is very weak in the T20 format. Meanwhile, India has been totally dominant in this format. Both teams are set to meet in Rajkot."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567920.html?ex_cid=OTC-RSS",
+   "time": "2026-12-22T12:56:06+00:00",
+   "orig_title": "India and Sri Lanka meet in Rajkot mismatch",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Lords-Cricket-Ground-Pavilion-06-08-2017.jpg/960px-Lords-Cricket-Ground-Pavilion-06-08-2017.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:Lords-Cricket-Ground-Pavilion-06-08-2017.jpg",
+   "credit": "Yorkspotter / CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "c17981126730332",
+   "title": "గాయం నుంచి కోలుకున్న తర్వాత కేవలం క్రికెట్ ఆస్వాదించాలనుకుంటున్నాను: రాజ్ అంగద్ బావా",
+   "summary": "గాయం కారణంగా ఇబ్బంది పడిన చండీగఢ్ ఆల్ రౌండర్ రాజ్ అంగద్ బావా, ఫిట్‌నెస్ సాధించి మరింత పటిష్టంగా తిరిగి వచ్చానని తెలిపాడు. తను కేవలం ఆటను ఆస్వాదించాలనుకుంటున్నట్లు స్పష్టం చేశాడు.",
+   "fmt": [
+    "domestic"
+   ],
+   "en": {
+    "title": "Just want to play and enjoy cricket after injury recovery: Raj Angad Bawa",
+    "summary": "Chandigarh all-rounder Raj Angad Bawa stated that he has returned stronger following an injury setback. He mentioned that his main focus is to simply play and enjoy the game."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/just-want-to-play-and-enjoy-myself-raj-angad-bawa/article71844918.ece",
+   "time": "2026-12-22T12:10:48+00:00",
+   "orig_title": "Just want to play and enjoy myself: Raj Angad Bawa",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/MA_Chidambaram_Stadium_In_the_Night_during_a_CSK_Game.jpg/960px-MA_Chidambaram_Stadium_In_the_Night_during_a_CSK_Game.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:MA_Chidambaram_Stadium_In_the_Night_during_a_CSK_Game.jpg",
+   "credit": "BCCI/Sportzpics / CC BY-SA 3.0, Wikimedia Commons"
+  },
+  {
+   "id": "c17981126954353",
+   "title": "జింబాబ్వే వన్డే సిరీస్‌కు భారత్ జట్టుకు ఇషాన్ కిషన్ కెప్టెన్?",
+   "summary": "జింబాబ్వేతో జరగనున్న వన్డే సిరీస్ కోసం భారత జట్టు పగ్గాలను ఇషాన్ కిషన్ చేపట్టే అవకాశం ఉంది. బోర్డర్-గవాస్కర్ ట్రోఫీ సన్నాహకాల్లో భాగంగా చాలామంది రెగ్యులర్ ఆటగాళ్లు బెంగళూరులో బీసీసీఐ క్యాప్‌కు హాజరుకానున్నారు.",
+   "fmt": [
+    "odi",
+    "intl"
+   ],
+   "en": {
+    "title": "Ishan Kishan likely to captain India in ODI series against Zimbabwe",
+    "summary": "Ishan Kishan is in line to lead the Indian team in the upcoming ODI series against Zimbabwe. Several regular players will attend a BCCI camp in Bengaluru ahead of the Border-Gavaskar Trophy series."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1567978.html?ex_cid=OTC-RSS",
+   "time": "2026-12-22T12:07:00+00:00",
+   "orig_title": "Kishan in line to lead India in ODI series against Zimbabwe",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg/960px-M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg",
+   "credit": "Faheem Hussain / SPORTZPICS for BCCI / CC BY-SA 3.0, Wikimedia Commons"
   }
  ]
 }
