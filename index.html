@@ -77,7 +77,8 @@ section.sec{padding-block:72px;border-top:1px solid var(--b)}
 .tile .m span{position:absolute;left:12px;bottom:10px;background:var(--a);color:var(--bg);font-size:13px;padding:0 10px;border-radius:4px}
 .tile div.t{padding:14px 16px 18px}
 .tile h3{font-size:19px;line-height:1.45}
-.tile small{font-size:13px}
+.tile small{font-size:13px;display:block}
+.tile small.cr{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .grid .tile:first-child{grid-column:span 2}
 .grid .tile:first-child h3{font-size:26px}
 @media(max-width:620px){.grid .tile:first-child{grid-column:auto}.grid .tile:first-child h3{font-size:21px}}
@@ -208,7 +209,7 @@ function news(){
  let loc=lang+'-IN';try{new Intl.DateTimeFormat(loc)}catch(e){loc='en-IN'}
  $('edl').textContent=t('edition')+': '+new Intl.DateTimeFormat(loc,{dateStyle:'long',timeStyle:'short',timeZone:'Asia/Kolkata'}).format(new Date(d.updated||Date.now()));
  $('auto').hidden=lang==='te';
- $('grid').innerHTML=top.map(a=>{const x=tr[a.id];return `<a class="tile" href="app.html#a-${esc(a.id)}"><div class="m">${ok(a.img)?`<img src="${esc(a.img)}" alt="" loading="lazy">`:art(String(a.id))}<span>${esc(t('c_'+a.cat))}</span></div><div class="t"><h3${x?'':' lang="te" dir="ltr"'}>${esc(x?x.title:a.title)}</h3><small>${esc(a.src||t('brand'))}${ok(a.img)&&a.credit?' · 📷 '+esc(a.credit):''}</small></div></a>`}).join('');
+ $('grid').innerHTML=top.map(a=>{const x=tr[a.id];return `<a class="tile" href="app.html#a-${esc(a.id)}"><div class="m">${ok(a.img)?`<img src="${esc(a.img)}" alt="" loading="lazy">`:art(String(a.id))}<span>${esc(t('c_'+a.cat))}</span></div><div class="t"><h3${x?'':' lang="te" dir="ltr"'}>${esc(x?x.title:a.title)}</h3><small>${esc(a.src||t('brand'))}</small>${ok(a.img)&&a.credit?`<small class="cr">📷 ${esc(a.credit)}</small>`:''}</div></a>`}).join('');
 }
 function loadLang(){
  const jobs=[];

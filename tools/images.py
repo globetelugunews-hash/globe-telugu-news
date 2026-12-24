@@ -61,15 +61,15 @@ def queries(x):
     q = x.get("img_q") or []
     return [str(s).strip() for s in (q if isinstance(q, list) else [q]) if str(s).strip()][:3]
 
-def add_images(items, used=(), gap=1.5):
+def add_images(items, used=(), gap=1.5, minutes=12):
     """Give every story without a photo the best unused match; category photos are the last resort.
     Up to 4 other matches go into "img_options", for the editor to swap in when the first one does not fit."""
     used = set(used) | {x.get("img") for x in items if x.get("img")}
-    cache, n, busy = {}, 0, 0
+    cache, n, busy, end = {}, 0, 0, time.time() + minutes * 60
     def hits(q):
         nonlocal busy
         if q not in cache:
-            if busy >= 6:  # Commons keeps refusing: leave the rest to the next run
+            if busy >= 6 or time.time() > end:  # Commons keeps refusing: leave the rest to the next run
                 return []
             try:
                 cache[q] = search(q)

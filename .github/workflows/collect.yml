@@ -20,8 +20,7 @@ jobs:
           (python3 tools/images.py news.json && python3 tools/images.py --sheet tmp-n.jpg news.json) &
           (sleep 5; python3 tools/images.py tmp-cricket.json && python3 tools/images.py --sheet tmp-c.jpg tmp-cricket.json) &
           wait
-          git config user.name "news-collector"
-          git config user.email "actions@users.noreply.github.com"
-          git add -A . ':!tools/__pycache__'
-          git commit -qm "TEMP photos"
-          git push
+          mkdir /tmp/sheet && cp tmp-n.jpg tmp-c.jpg news.json tmp-cricket.json /tmp/sheet && cd /tmp/sheet && git init -q -b photo-sheet
+          git add -A
+          git -c user.name="news-collector" -c user.email="actions@users.noreply.github.com" commit -qm "[CF-Pages-Skip] Photo sheet"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" photo-sheet
