@@ -13,6 +13,7 @@ import argparse, json, os, sys, time, urllib.error
 from datetime import datetime, timedelta, timezone
 
 from collect import HERE, SITE, MODEL, get, read_feed
+from images import add_images
 
 FMTS = ["intl", "ipl", "test", "t20", "odi", "women", "domestic"]
 
@@ -129,6 +130,8 @@ def main():
         print(f"+ {src['name']}: {w['title']} {w['fmt']}")
         time.sleep(a.gap)
     items = sorted(new + old, key=lambda x: x["time"], reverse=True)[:a.keep]
+    # cricket stories go live without an editor, so they get general cricket photos, never a named player
+    print(f"{add_images(items)} photos added")
     print(f"{add_english(items, key)} older stories given English")
     json.dump({"updated": now.replace(microsecond=0).isoformat(), "items": items},
               open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

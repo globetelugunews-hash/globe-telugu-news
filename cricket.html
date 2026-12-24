@@ -48,6 +48,9 @@ header{position:sticky;top:0;z-index:5;height:64px;background:var(--bg);display:
 .sec small{font-size:13px}
 .news{display:grid;gap:12px}
 .n{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.n figure{margin:-16px -18px 14px;position:relative}
+.n img{width:100%;aspect-ratio:16/9;max-height:280px;object-fit:cover;display:block;border-radius:13px 13px 0 0}
+.n figcaption{position:absolute;right:8px;bottom:8px;max-width:calc(100% - 16px);font-size:11px;padding:0 8px;border-radius:4px;background:#0A1628b3;color:#F8FAFC;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .n .tg{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
 .n .tg span{font-size:12px;line-height:1;padding:5px 9px;border-radius:4px;background:var(--bg);color:var(--a);border:1px solid var(--line)}
 .n h3{font-size:19px;margin-bottom:4px}
@@ -123,10 +126,10 @@ let LANG=sessionStorage.getItem('gtn_lang')||'en';
 const TE=LANG==='te';
 const S={
  te:{brand:'గ్లోబ్ తెలుగు న్యూస్',dash:'క్రికెట్ డాష్‌బోర్డ్',all:'అన్ని వార్తలు',h1a:'క్రికెట్',h1b:'లైవ్',h1c:'& తాజా వార్తలు',sub:'లైవ్ స్కోర్లు, అంతర్జాతీయ, ఐపీఎల్, టెస్ట్, టీ20 వార్తలు ఒకేచోట.',loading:'వార్తలు లోడ్ అవుతున్నాయి…',live_h:'లైవ్ స్కోర్లు',live_data:'లైవ్ స్కోర్ డేటా:',ipl_h:'ఐపీఎల్',ipl_p:'ఐపీఎల్ సీజన్ మొదలైనప్పుడు లైవ్ మ్యాచ్‌లు పైన ఉన్న లైవ్ స్కోర్ బాక్స్‌లో కనిపిస్తాయి. ఈలోగా వేలం, జట్లు, ఆటగాళ్ల వార్తలు ఇక్కడ చదవండి.',ipl_btn:'ఐపీఎల్ వార్తలు చూడండి ›',india_h:'టీమిండియా షెడ్యూల్',data:'డేటా:',foot:'© గ్లోబ్ తెలుగు న్యూస్ · వార్తలు మా మాటల్లో, ప్రతి వార్తకు మూలం లింక్ ఉంది',home:'హోమ్',
-  title:'క్రికెట్ - లైవ్ స్కోర్, తాజా వార్తలు | Globe Telugu News',home_aria:'గ్లోబ్ తెలుగు న్యూస్ హోమ్',tabs_aria:'క్రికెట్ విభాగాలు',latest:'తాజా క్రికెట్ వార్తలు',news_of:'{x} వార్తలు',count:'{n} వార్తలు',src:'మూలం:',full:'పూర్తి వార్త ›',wa:'WhatsApp షేర్',wa_tag:'- గ్లోబ్ తెలుగు న్యూస్ క్రికెట్',none:'ఈ విభాగంలో గత 48 గంటల్లో వార్తలు లేవు.',see_all:'అన్ని వార్తలు చూడండి',upd:'వార్తలు ప్రతి 12 గంటలకు అప్‌డేట్ · చివరి అప్‌డేట్: ',now:'ఇప్పుడే',min:'{n} నిమిషాల క్రితం',hr:'{n} గంటల క్రితం',day:'{n} రోజుల క్రితం',switch_to:'English',
+  title:'క్రికెట్ - లైవ్ స్కోర్, తాజా వార్తలు | Globe Telugu News',home_aria:'గ్లోబ్ తెలుగు న్యూస్ హోమ్',tabs_aria:'క్రికెట్ విభాగాలు',latest:'తాజా క్రికెట్ వార్తలు',news_of:'{x} వార్తలు',count:'{n} వార్తలు',src:'మూలం:',full:'పూర్తి వార్త ›',wa:'WhatsApp షేర్',wa_tag:'- గ్లోబ్ తెలుగు న్యూస్ క్రికెట్',none:'ఈ విభాగంలో గత 48 గంటల్లో వార్తలు లేవు.',see_all:'అన్ని వార్తలు చూడండి',upd:'వార్తలు ప్రతి 3 గంటలకు అప్‌డేట్ · చివరి అప్‌డేట్: ',now:'ఇప్పుడే',min:'{n} నిమిషాల క్రితం',hr:'{n} గంటల క్రితం',day:'{n} రోజుల క్రితం',switch_to:'English',
   t_all:'అన్నీ',t_intl:'అంతర్జాతీయ',t_ipl:'ఐపీఎల్',t_test:'టెస్ట్',t_t20:'టీ20',t_odi:'వన్డే',t_women:'మహిళల క్రికెట్',t_live:'లైవ్ స్కోర్',t_domestic:'దేశవాళీ/లీగ్'},
  en:{brand:'Globe Telugu News',dash:'Cricket dashboard',all:'All news',h1a:'Cricket',h1b:'live',h1c:'& latest news',sub:'Live scores and International, IPL, Test and T20 news in one place.',loading:'Loading news…',live_h:'Live scores',live_data:'Live score data:',ipl_h:'IPL',ipl_p:'When the IPL season starts, live matches appear in the live score box above. Until then, read auction, team and player news here.',ipl_btn:'See IPL news ›',india_h:'Team India schedule',data:'Data:',foot:'© Globe Telugu News · News in our own words, with a source link for every story',home:'Home',
-  title:'Cricket - Live scores and latest news | Globe Telugu News',home_aria:'Globe Telugu News home',tabs_aria:'Cricket sections',latest:'Latest cricket news',news_of:'{x} news',count:'{n} stories',src:'Source:',full:'Full story ›',wa:'Share on WhatsApp',wa_tag:'- Globe Telugu News Cricket',none:'No news in this section in the last 48 hours.',see_all:'See all news',upd:'News updated every 12 hours · Last update: ',now:'just now',min:'{n} min ago',hr:'{n} h ago',day:'{n} days ago',switch_to:'తెలుగు',
+  title:'Cricket - Live scores and latest news | Globe Telugu News',home_aria:'Globe Telugu News home',tabs_aria:'Cricket sections',latest:'Latest cricket news',news_of:'{x} news',count:'{n} stories',src:'Source:',full:'Full story ›',wa:'Share on WhatsApp',wa_tag:'- Globe Telugu News Cricket',none:'No news in this section in the last 48 hours.',see_all:'See all news',upd:'News updated every 3 hours · Last update: ',now:'just now',min:'{n} min ago',hr:'{n} h ago',day:'{n} days ago',switch_to:'తెలుగు',
   t_all:'All',t_intl:'International',t_ipl:'IPL',t_test:'Test',t_t20:'T20',t_odi:'ODI',t_women:"Women's cricket",t_live:'Live score',t_domestic:'Domestic/League'}
 };
 const T=S[TE?'te':'en'];
@@ -157,7 +160,7 @@ function render(){
  $('ttl').textContent=k==='all'||k==='live'?t('latest'):t('news_of',{x:tn(k)});
  $('cnt').textContent=list.length?t('count',{n:list.length}):'';
  if(!loaded)return;
- $('news').innerHTML=list.length?list.map(a=>{const lk=safe(a.link);return`<article class="n">
+ $('news').innerHTML=list.length?list.map(a=>{const lk=safe(a.link);return`<article class="n">${safe(a.img)?`<figure><img src="${esc(a.img)}" alt="" loading="lazy">${a.credit?`<figcaption>📷 <a href="${esc(safe(a.img_link)||safe(a.img))}" target="_blank" rel="noopener">${esc(a.credit)}</a></figcaption>`:''}</figure>`:''}
   <div class="tg">${(a.fmt||[]).map(f=>`<span>${esc(tn(f))}</span>`).join('')}</div>
   <h3>${esc(a.title)}</h3>${a.summary?`<p>${esc(a.summary)}</p>`:''}
   <div class="m"><span>${esc(t('src'))} ${esc(a.src)}</span><span>${ago(a.time)}</span>${lk?`<a href="${esc(lk)}" target="_blank" rel="noopener">${esc(t('full'))}</a>`:''}

@@ -5,8 +5,8 @@
 <meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Globe Telugu News</title>
-<meta name="claude:search" content="Globe Telugu News is a Telugu short-news website in deep navy and gold with a gradient G globe logo where each story is a one-screen card with a picture, headline, a summary of about 60 words and a link to its source. Readers flip through cards, filter by category and district, save stories, share to WhatsApp and switch to night mode; news arrives in two editions a day, at 6 AM and 6 PM. It resembles mobile short-news apps popular in India.">
-<meta name="description" content="గ్లోబ్ తెలుగు న్యూస్ - 60 పదాల్లో తాజా తెలుగు వార్తలు. ప్రతి 12 గంటలకు కొత్త ఎడిషన్.">
+<meta name="claude:search" content="Globe Telugu News is a Telugu short-news website in deep navy and gold with a gradient G globe logo where each story is a one-screen card with a picture, headline, a summary of about 60 words and a link to its source. Readers flip through cards, filter by category and district, save stories, share to WhatsApp and switch to night mode; news arrives in a new edition every 3 hours. It resembles mobile short-news apps popular in India.">
+<meta name="description" content="గ్లోబ్ తెలుగు న్యూస్ - 60 పదాల్లో తాజా తెలుగు వార్తలు. ప్రతి 3 గంటలకు కొత్త ఎడిషన్.">
 <meta name="theme-color" content="#0A1628">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/icon-192.png">
@@ -63,7 +63,7 @@ header{height:var(--hh);background:var(--bg);display:flex;align-items:center;gap
 .pic{flex:0 0 38%;position:relative;background:var(--bg)}
 .pic svg,.pic img{width:100%;height:100%;display:block;object-fit:cover}
 .pic .tag{position:absolute;left:12px;bottom:12px;background:var(--a);color:var(--bg);font-size:14px;padding:1px 12px;border-radius:4px}
-.pic .cr{position:absolute;right:8px;bottom:6px;font-size:12px;color:var(--ink);text-shadow:0 1px 3px #000}
+.pic .cr{position:absolute;right:8px;top:8px;max-width:calc(100% - 16px);font-size:11px;line-height:1.5;padding:0 8px;border-radius:4px;color:#F8FAFC;background:#0A1628b3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .txt{flex:1;padding:16px 18px 6px;overflow:auto}
 .txt h2{font-size:clamp(20px,2.7vh,24px);margin-bottom:8px}
 .txt p{margin:0;font-size:17px;line-height:1.8}
@@ -117,7 +117,7 @@ header{height:var(--hh);background:var(--bg);display:flex;align-items:center;gap
  <main class="feed" id="feed" tabindex="0" aria-label="వార్తలు" data-ia></main>
  <aside class="right">
   <div class="box trend"><h4 data-i>ముఖ్య వార్తలు</h4><div id="trend"></div></div>
-  <div class="box"><h4 data-i>ప్రతి 12 గంటలకు కొత్త ఎడిషన్</h4><p style="margin:0;font-size:16px" data-i>ప్రతి రోజు ఉదయం 6, సాయంత్రం 6 గంటలకు తాజా వార్తలు.</p></div>
+  <div class="box"><h4 data-i>ప్రతి 3 గంటలకు కొత్త ఎడిషన్</h4><p style="margin:0;font-size:16px" data-i>పగలు, రాత్రి తాజా వార్తలు, రోజుకు 8 ఎడిషన్లు.</p></div>
   <div class="box"><h4 data-i>మా గురించి</h4><p style="margin:0;font-size:15px" data-i>వివిధ వార్తా సంస్థల నుంచి సేకరించిన వార్తలను 60 పదాల్లో అందిస్తాం. ప్రతి వార్త కింద అసలు మూలం లింక్ ఉంటుంది.</p><p class="note">© <span id="yr"></span> Globe Telugu News</p></div>
  </aside>
 </div>
@@ -138,14 +138,14 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const store={get(k,d){try{return JSON.parse(localStorage.getItem('gtn-'+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem('gtn-'+k,JSON.stringify(v))}catch(e){}}};
 let saved=new Set(store.get('saved',[])),dist=store.get('dist',''),view='home',N=[],upd=null;
 
-// editions at 6 AM and 6 PM, India time
+// editions every 3 hours from midnight, India time
 const IST=5.5*36e5;
 const slot=h=>{const x=h%12||12;return (h===0?'అర్ధరాత్రి':h<6?'తెల్లవారుజామున':h<12?'ఉదయం':h<16?'మధ్యాహ్నం':h<19?'సాయంత్రం':'రాత్రి')+' '+x};
 const istH=d=>new Date(d.getTime()+IST).getUTCHours();
 const LOC=(()=>{try{new Intl.DateTimeFormat(LANG+'-IN');return LANG+'-IN'}catch(e){return 'en-IN'}})();
 const tm=d=>LANG==='te'?slot(istH(d)):new Intl.DateTimeFormat(LOC,{hour:'numeric',timeZone:'Asia/Kolkata'}).format(d);
 const fmtDate=d=>new Intl.DateTimeFormat(LOC,{day:'numeric',month:'long',timeZone:'Asia/Kolkata'}).format(d);
-const nextEd=()=>{const t=new Date(Date.now()+IST);t.setUTCMinutes(0,0,0);const H=t.getUTCHours();t.setUTCHours(H<6?6:H<18?18:30);return new Date(t-IST)};
+const nextEd=()=>{const t=new Date(Date.now()+IST);t.setUTCMinutes(0,0,0);t.setUTCHours(Math.floor(t.getUTCHours()/3)*3+3);return new Date(t-IST)};
 const edBar=()=>{if(!upd)return;const n=nextEd(),left=Math.max(0,n-Date.now()),h=Math.floor(left/36e5),m=Math.floor(left%36e5/6e4);
  $('ed').innerHTML=`<span>${esc(fmtDate(upd))} · <b>${esc(T('{t} గంటల ఎడిషన్',{t:tm(upd)}))}</b></span><span>${esc(T('తదుపరి అప్‌డేట్ {t} గంటలకు ({h} గం {m} ని)',{t:tm(n),h,m}))}</span>`};
 const ago=t=>{if(!t)return'';const m=Math.round((Date.now()-new Date(t))/6e4);return m<1?T('ఇప్పుడే'):m<60?T('{n} నిమిషాల క్రితం',{n:m}):m<1440?T('{n} గంటల క్రితం',{n:Math.round(m/60)}):fmtDate(new Date(t))};
@@ -161,7 +161,7 @@ const I={wa:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0
 const safeImg=u=>/^(data:image\/(png|jpe?g|webp|gif);base64,|https:\/\/|img\/)/i.test(u||'')?u:'';
 const safeUrl=u=>/^https:\/\//i.test(u||'')?u:'';
 const card=(a,i,n)=>{const on=saved.has(a.id),img=safeImg(a.img),lk=safeUrl(a.link);return `<section class="slot" id="a-${esc(a.id)}"><article class="c">
- <div class="pic">${img?`<img src="${esc(img)}" alt="" loading="lazy">`:art(a)}<span class="tag">${esc(cat[a.cat]?.n||'')}</span>${a.credit?`<span class="cr">${esc(T('ఫోటో'))}: ${esc(a.credit)}</span>`:''}</div>
+ <div class="pic">${img?`<img src="${esc(img)}" alt="" loading="lazy">`:art(a)}<span class="tag">${esc(cat[a.cat]?.n||'')}</span>${a.credit?`<${safeUrl(a.img_link)?`a href="${esc(a.img_link)}" target="_blank" rel="noopener"`:'span'} class="cr">${esc(T('ఫోటో'))}: ${esc(a.credit)}</${safeUrl(a.img_link)?'a':'span'}>`:''}</div>
  <div class="txt"><h2>${esc(a.title)}</h2><p>${esc(a.summary)}</p>
  <div class="meta">${a.src?esc(T('మూలం'))+': '+esc(a.src):esc(T('గ్లోబ్ తెలుగు న్యూస్'))} · ${ago(a.time||upd)}${a.dist&&dn[a.dist]?' · '+esc(dn[a.dist]):''}${lk?` · <a href="${esc(lk)}" target="_blank" rel="noopener">${esc(T('పూర్తి వార్త ›'))}</a>`:''}</div></div>
  <div class="bar"><a class="wa" href="https://wa.me/?text=${encodeURIComponent(a.title+'\n\n'+a.summary+'\n\n- '+T('గ్లోబ్ తెలుగు న్యూస్'))}" target="_blank" rel="noopener">${I.wa}${esc(T('షేర్'))}</a>
