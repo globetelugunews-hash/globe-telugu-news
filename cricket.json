@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:38:13+00:00",
+ "updated": "2026-12-25T20:27:13+00:00",
  "items": [
   {
    "id": "c17982202956400",
@@ -772,22 +772,20 @@
    "credit": "Arv94 / CC BY-SA 4.0, Wikimedia Commons"
   },
   {
-   "id": "c17981665125693",
-   "title": "దక్షిణాఫ్రికాపై భారత్ ఘన విజయం, సిరీస్ క్లీన్ స్వీప్",
-   "summary": "దక్షిణాఫ్రికాతో జరిగిన మ్యాచ్‌లో స్మృతి మంధాన మరియు షెఫాలీ శతకాలు సాధించి అద్భుతమైన ప్రదర్శన కనబరిచారు. ఈ విజయంతో భారత జట్టు మూడు సున్నా తేడాతో సిరీస్‌ను కైవసం చేసుకుంది.",
+   "id": "c17982304364310",
+   "title": "ఐసీసీ నియమావళి ఉల్లంఘన: నమన్ ధీర్‌కు మ్యాచ్ ఫీజులో కోత",
+   "summary": "ఐసీసీ ప్రవర్తనా నియమావళిని ఉల్లంఘించినందుకు క్రికెటర్ నమన్ ధీర్‌కు మ్యాచ్ ఫీజులో పదిహేను శాతం జరిమానా పడింది. అలాగే క్రమశిక్షణా రికార్డులో ఒక డీమెరిట్ పాయింట్‌ను నమోదు చేశారు.",
    "fmt": [
-    "intl",
-    "odi",
-    "women"
+    "intl"
    ],
    "en": {
-    "title": "India completes clean sweep against South Africa with brilliant centuries",
-    "summary": "Smriti Mandhana and Shafali scored brilliant centuries to lead India to a massive total. With this victory, the Indian team completed a three-nil clean sweep in the series against South Africa."
+    "title": "Naman Dhir penalized with match fee fine for breaking ICC rules",
+    "summary": "Cricketer Naman Dhir was fined fifteen percent of his match fee for violating the ICC Code of Conduct. Additionally, one demerit point was added to his disciplinary record."
    },
    "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/mandhana-shafalis-hit-centuries-as-india-complete-3-0-clean-sweep-of-south-africa/article71846820.ece",
-   "time": "2026-12-23T22:54:17+00:00",
-   "orig_title": "Mandhana, Shafali's hit centuries as India complete 3-0 clean sweep of South Africa",
+   "link": "https://www.thehindu.com/sport/cricket/naman-dhir-fined-15-of-match-fee-for-icc-code-of-conduct-breach/article71850380.ece",
+   "time": "2026-12-24T00:03:02+00:00",
+   "orig_title": "Naman Dhir fined 15% of match fee for ICC Code of Conduct breach",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg/960px-M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg",
    "img_link": "https://commons.wikimedia.org/wiki/File:M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg",
    "credit": "Faheem Hussain / SPORTZPICS for BCCI / CC BY-SA 3.0, Wikimedia Commons"
