@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-24T23:31:09+00:00",
+ "updated": "2026-12-25T02:41:30+00:00",
  "items": [
+  {
+   "id": "c17981664916510",
+   "title": "న్యూజిలాండ్, ఆస్ట్రేలియా జట్లకు మెల్‌బోర్న్ టెస్ట్ అత్యంత కీలకం",
+   "summary": "ఆస్ట్రేలియా గడ్డపై మరో సిరీస్ విజయం సాధించేందుకు న్యూజిలాండ్ సిద్ధమవుతోంది. మరోవైపు ఆస్ట్రేలియా జట్టులో పాట్ కమిన్స్, జోష్ హేజివుడ్ సహా పలుమార్పులు జరిగాయి.",
+   "fmt": [
+    "test",
+    "intl"
+   ],
+   "en": {
+    "title": "MCG Test match holds huge significance for Australia and New Zealand",
+    "summary": "New Zealand aims for another series victory in Australia. Meanwhile, the home side made multiple changes including the return of Pat Cummins and Josh Hazlewood."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568204.html?ex_cid=OTC-RSS",
+   "time": "2026-12-25T02:16:12+00:00",
+   "orig_title": "MCG could be a defining Test for New Zealand, and Australia",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Lord%27s_Cricket_Ground_Grand_Stand.jpg/960px-Lord%27s_Cricket_Ground_Grand_Stand.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:Lord%27s_Cricket_Ground_Grand_Stand.jpg",
+   "credit": "Jguk / CC BY-SA 3.0, Wikimedia Commons"
+  },
+  {
+   "id": "c17981664987021",
+   "title": "వరుణ్ చక్రవర్తి: ప్రతిరోజూ నా ఆటను మెరుగుపరుచుకోవడానికి ప్రయత్నిస్తాను",
+   "summary": "గాయాల వల్ల తాను కోల్పోయిన సమయాన్ని గుర్తుచేసుకుంటూ, వాటిని అధిగమించిన వరుణ్ చక్రవర్తి తనలో ఇంకా పదేళ్ల క్రికెట్ మిగిలివుందని ధీమా వ్యక్తం చేశారు.",
+   "fmt": [
+    "intl",
+    "t20"
+   ],
+   "en": {
+    "title": "Varun Chakaravarthy: I try to improve my game every single day",
+    "summary": "Reflecting on the playing time lost due to injuries and how he overcame them, Varun Chakaravarthy expressed confidence that he still has ten years of cricket ahead of him."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/i-try-to-improve-step-by-step-every-day-varun-chakaravarthy/article71854148.ece",
+   "time": "2026-12-25T02:13:39+00:00",
+   "orig_title": "I try to improve step by step every day: Varun Chakaravarthy",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Lords-Cricket-Ground-Pavilion-06-08-2017.jpg/960px-Lords-Cricket-Ground-Pavilion-06-08-2017.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:Lords-Cricket-Ground-Pavilion-06-08-2017.jpg",
+   "credit": "Yorkspotter / CC BY-SA 4.0, Wikimedia Commons"
+  },
   {
    "id": "c17981550717770",
    "title": "బాక్సింగ్ డే టెస్టు ఆస్ట్రేలియా జట్టులో కమిన్స్, హాజిల్‌వుడ్, మర్ఫీ",
@@ -316,6 +356,25 @@
    "credit": "iMahesh / CC BY-SA 4.0, Wikimedia Commons"
   },
   {
+   "id": "c17981665056962",
+   "title": "ఋజ్వీ మెరుపు సెంచరీ: విజయ్‌ హజారే ట్రోఫీలో రుతురాజ్‌ రికార్డు బ్రేక్‌",
+   "summary": "విజయ్‌ హజారే ట్రోఫీ ఇన్నింగ్స్‌లో అత్యధిక సిక్సర్లు బాదిన రికార్డును ఋజ్వీ సాధించారు. ఇతను 82 బంతుల్లో 159 పరుగులు చేసి రుతురాజ్ రికార్డును అధిగమించారు.",
+   "fmt": [
+    "domestic"
+   ],
+   "en": {
+    "title": "Rizvi breaks Gaikwad record with blistering century in Vijay Hazare Trophy",
+    "summary": "Rizvi smashed 17 sixes during a blazing knock of 159 runs from 82 balls, breaking the record for the most sixes in a Vijay Hazare Trophy innings."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568227.html?ex_cid=OTC-RSS",
+   "time": "2026-12-24T11:41:55+00:00",
+   "orig_title": "Rizvi breaks Gaikwad's record by smashing 17 sixes in blazing ton",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/MA_Chidambaram_Stadium_In_the_Night_during_a_CSK_Game.jpg/960px-MA_Chidambaram_Stadium_In_the_Night_during_a_CSK_Game.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:MA_Chidambaram_Stadium_In_the_Night_during_a_CSK_Game.jpg",
+   "credit": "BCCI/Sportzpics / CC BY-SA 3.0, Wikimedia Commons"
+  },
+  {
    "id": "c17981126591090",
    "title": "వార్నర్ తో రావల్పిండిజ్ ఏడాది ఒప్పందం",
    "summary": "డేవిడ్ వార్నర్ నాలుగు లక్షల అమెరికన్ డాలర్ల విలువైన ఒక సంవత్సరపు ఒప్పందంతో రావల్పిండిజ్ జట్టుతో జతకట్టారు. గత రెండు పీఎస్ఎల్ సీజన్లలో ఆయన కరాచీ కింగ్స్ తరఫున ఆడారు.",
@@ -414,6 +473,27 @@
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/A_Modern_Cricket_Bat.jpg/960px-A_Modern_Cricket_Bat.jpg",
    "img_link": "https://commons.wikimedia.org/wiki/File:A_Modern_Cricket_Bat.jpg",
    "credit": "Arv94 / CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "c17981665125693",
+   "title": "దక్షిణాఫ్రికాపై భారత్ ఘన విజయం, సిరీస్ క్లీన్ స్వీప్",
+   "summary": "దక్షిణాఫ్రికాతో జరిగిన మ్యాచ్‌లో స్మృతి మంధాన మరియు షెఫాలీ శతకాలు సాధించి అద్భుతమైన ప్రదర్శన కనబరిచారు. ఈ విజయంతో భారత జట్టు మూడు సున్నా తేడాతో సిరీస్‌ను కైవసం చేసుకుంది.",
+   "fmt": [
+    "intl",
+    "odi",
+    "women"
+   ],
+   "en": {
+    "title": "India completes clean sweep against South Africa with brilliant centuries",
+    "summary": "Smriti Mandhana and Shafali scored brilliant centuries to lead India to a massive total. With this victory, the Indian team completed a three-nil clean sweep in the series against South Africa."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/mandhana-shafalis-hit-centuries-as-india-complete-3-0-clean-sweep-of-south-africa/article71846820.ece",
+   "time": "2026-12-23T22:54:17+00:00",
+   "orig_title": "Mandhana, Shafali's hit centuries as India complete 3-0 clean sweep of South Africa",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg/960px-M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg",
+   "credit": "Faheem Hussain / SPORTZPICS for BCCI / CC BY-SA 3.0, Wikimedia Commons"
   },
   {
    "id": "c17980681307400",
@@ -713,88 +793,6 @@
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/A_Modern_Cricket_Bat.jpg/960px-A_Modern_Cricket_Bat.jpg",
    "img_link": "https://commons.wikimedia.org/wiki/File:A_Modern_Cricket_Bat.jpg",
    "credit": "Arv94 / CC BY-SA 4.0, Wikimedia Commons"
-  },
-  {
-   "id": "c179805069754914",
-   "title": "జింబాబ్వే వన్డేలకు భారత జట్టు కెప్టెన్ గా శ్రేయస్ అయ్యర్",
-   "summary": "జింబాబ్వే వన్డే సిరీస్ కు శ్రేయస్ అయ్యర్ నాయకత్వం వహించనున్నారు. ఇషాన్ కిషన్ వైస్ కెప్టెన్ గా ఎంపికయ్యారు. రోహిత్ శర్మ, విరాట్ కోహ్లీ కూడా ఈ జట్టులో స్థానం దక్కించుకున్నారు.",
-   "fmt": [
-    "odi",
-    "intl"
-   ],
-   "en": {
-    "title": "Shreyas Iyer to captain India in Zimbabwe ODI series",
-    "summary": "Shreyas Iyer will lead India in the upcoming ODI series against Zimbabwe. Ishan Kishan has been chosen as the vice-captain, while Rohit Sharma and Virat Kohli are also included."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1568097.html?ex_cid=OTC-RSS",
-   "time": "2026-12-23T07:39:07+00:00",
-   "orig_title": "Shreyas Iyer to lead India in Zimbabwe ODIs as Test regulars prepare for BGT",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Lord%27s_Cricket_Ground_Grand_Stand.jpg/960px-Lord%27s_Cricket_Ground_Grand_Stand.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:Lord%27s_Cricket_Ground_Grand_Stand.jpg",
-   "credit": "Jguk / CC BY-SA 3.0, Wikimedia Commons"
-  },
-  {
-   "id": "c179805070441415",
-   "title": "ఆస్ట్రేలియా స్పిన్ అవకాశాలపై టాడ్ మర్ఫీ కీలక వ్యాఖ్యలు",
-   "summary": "ఆస్ట్రేలియా స్పిన్నర్ టాడ్ మర్ఫీ భవిష్యత్తు గురించి ఎక్కువగా ఆలోచించకూడదని నేర్చుకున్నట్లు తెలిపారు. నాలుగు టెస్టుల్లో నాల్గవ స్పిన్నర్‌గా స్థానం దక్కించుకునేందుకు ఆయన పోటీ పడుతున్నారు.",
-   "fmt": [
-    "test",
-    "intl"
-   ],
-   "en": {
-    "title": "Todd Murphy speaks out on Australia spin opportunities",
-    "summary": "Australia spinner Todd Murphy stated he has learned not to get too far ahead regarding his future. He is currently contending for a spot as Australia's fourth spinner in four Tests."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1568116.html?ex_cid=OTC-RSS",
-   "time": "2026-12-23T07:19:24+00:00",
-   "orig_title": "Todd Murphy stays grounded as he steps into Australia's spin merry-go-round",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Lords-Cricket-Ground-Pavilion-06-08-2017.jpg/960px-Lords-Cricket-Ground-Pavilion-06-08-2017.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:Lords-Cricket-Ground-Pavilion-06-08-2017.jpg",
-   "credit": "Yorkspotter / CC BY-SA 4.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17980681409191",
-   "title": "బంగ్లాదేశ్‌పై వైట్‌వాష్ సాధించిన న్యూజిలాండ్ మహిళల జట్టు",
-   "summary": "బంగ్లాదేశ్‌తో జరిగిన పరిమిత ఓవర్ల సిరీస్‌లో న్యూజిలాండ్ అద్భుత ప్రదర్శన చేసింది. మెలీ కెర్, జెస్ కెర్, నెంసి పటేల్ సాయంతో మూడు మ్యాచ్‌ల టీ20 సిరీస్‌ను కైవసం చేసుకుని, మొత్తం పర్యటనను క్లీన్ స్వీప్ చేసింది.",
-   "fmt": [
-    "intl",
-    "women",
-    "t20"
-   ],
-   "en": {
-    "title": "New Zealand Women Complete Clean Sweep Against Bangladesh",
-    "summary": "New Zealand secured a comprehensive series sweep against Bangladesh. Powered by Melie Kerr, Jess Kerr, and Nensi Patel, the team won the final match to seal a three-nil whitewash."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1568112.html?ex_cid=OTC-RSS",
-   "time": "2026-12-23T05:42:41+00:00",
-   "orig_title": "Melie and Jess Kerr, Nensi Patel combine to seal 3-0 sweep over Bangladesh",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/MA_Chidambaram_Stadium_In_the_Night_during_a_CSK_Game.jpg/960px-MA_Chidambaram_Stadium_In_the_Night_during_a_CSK_Game.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:MA_Chidambaram_Stadium_In_the_Night_during_a_CSK_Game.jpg",
-   "credit": "BCCI/Sportzpics / CC BY-SA 3.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17980681478192",
-   "title": "రాయల్ ఛాలెంజర్స్ మరియు రాజస్థాన్ రాయల్స్ నూతన యాజమాన్య విధానానికి ఐపీఎల్ ఆమోదం",
-   "summary": "ఐపీఎల్ పాలకవర్గం రాయల్ ఛాలెంజర్స్ మరియు రాజస్థాన్ రాయల్స్ జట్ల నూతన యాజమాన్య నిర్మాణాలను అధికారికంగా ఆమోదించింది. ఈ నూతన కన్సార్టియమ్‌లు ఏప్రిల్ నెలలో ఈ జట్ల కొనుగోలు ప్రక్రియను పూర్తి చేశాయి.",
-   "fmt": [
-    "ipl",
-    "t20",
-    "domestic"
-   ],
-   "en": {
-    "title": "IPL officially ratifies new ownership structures for Royal Challengers and Rajasthan Royals",
-    "summary": "The IPL governing body has approved the new ownership structures for Royal Challengers and Rajasthan Royals. The new consortiums completed the acquisition process of these teams in April."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1568115.html?ex_cid=OTC-RSS",
-   "time": "2026-12-23T05:36:16+00:00",
-   "orig_title": "IPL ratifies new RCB and Royals ownership structure",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg/960px-M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg",
-   "credit": "Faheem Hussain / SPORTZPICS for BCCI / CC BY-SA 3.0, Wikimedia Commons"
   }
  ]
 }
