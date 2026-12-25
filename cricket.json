@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-25T02:41:30+00:00",
+ "updated": "2026-12-25T05:47:04+00:00",
  "items": [
+  {
+   "id": "c17981776284910",
+   "title": "వంద టెస్టుల మైలురాయిపై స్పందించిన టామ్ లాథమ్",
+   "summary": "వంద టెస్టు మ్యాచ్‌లు ఆడబోతున్నందుకు చాలా గర్వంగా ఉందని టామ్ లాథమ్ తెలిపారు. ఈ సుదీర్ఘ ప్రయాణంలో తనలో మరింత పట్టుదల, దృఢత్వం పెరిగాయని ఆయన పేర్కొన్నారు.",
+   "fmt": [
+    "intl",
+    "test"
+   ],
+   "en": {
+    "title": "Tom Latham reflects on reaching the milestone of 100 Test matches",
+    "summary": "Tom Latham stated that he is extremely proud to be on the verge of playing one hundred Test matches, noting that this journey has brought resilience and character."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568276.html?ex_cid=OTC-RSS",
+   "time": "2026-12-25T04:34:37+00:00",
+   "orig_title": "'Probably more resilience and character' - Latham reflects on 100-Test journey",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/AFL_Grand_Final_2010_on_the_Melbourne_Cricket_Ground.jpg/960px-AFL_Grand_Final_2010_on_the_Melbourne_Cricket_Ground.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:AFL_Grand_Final_2010_on_the_Melbourne_Cricket_Ground.jpg",
+   "credit": "Alexander Sheko / CC BY-SA 2.0, Wikimedia Commons"
+  },
+  {
+   "id": "c17981776355511",
+   "title": "ఆస్ట్రేలియాతో మూడో టెస్ట్‌తో వందో మ్యాచ్ ఆడనున్న టామ్ లాథమ్",
+   "summary": "ఆస్ట్రేలియాతో జరుగనున్న మూడో టెస్ట్ మ్యాచ్ ద్వారా న్యూజిలాండ్ ఆటగాడు టామ్ లాథమ్ వందో టెస్ట్ మైలురాయిని అందుకోనున్నారు. ఈ సందర్భంగా ఆయనపై ప్రశంసలు వ్యక్తమవుతున్నాయి.",
+   "fmt": [
+    "test",
+    "intl"
+   ],
+   "en": {
+    "title": "Tom Latham set to play his hundredth Test against Australia",
+    "summary": "New Zealand player Tom Latham is set to reach the milestone of playing one hundred Test matches in the upcoming third Test against Australia."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/australia-vs-new-zealand-third-test-tom-latham-100th-test/article71855501.ece",
+   "time": "2026-12-25T03:08:22+00:00",
+   "orig_title": "AUS vs NZ third Test: ‘Proud’ Tom Latham joins elite few New Zealanders to play 100 Tests",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/GandM_Flare_DXM_bat-Purist_156g_ball.jpg/960px-GandM_Flare_DXM_bat-Purist_156g_ball.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:GandM_Flare_DXM_bat-Purist_156g_ball.jpg",
+   "credit": "Marie-Lan Nguyen / CC BY 2.5, Wikimedia Commons"
+  },
+  {
+   "id": "c17981776425352",
+   "title": "ఆస్ట్రేలియా, న్యూజిలాండ్ మూడో టెస్టు: పాట్ కమిన్స్, జోష్ హాజిల్‌వుడ్ పునరాగమనం",
+   "summary": "న్యూజిలాండ్‌తో జరిగే మూడో టెస్టు మ్యాచ్ కోసం ఆస్ట్రేలియా జట్టులోకి పాట్ కమిన్స్, జోష్ హాజిల్‌వుడ్ మళ్లీ వచ్చారు. 1985-86 తర్వాత ఆస్ట్రేలియా గడ్డపై తొలి సిరీస్ విజయం సాధించాలని న్యూజిలాండ్ భావిస్తోంది.",
+   "fmt": [
+    "intl",
+    "test"
+   ],
+   "en": {
+    "title": "AUS vs NZ third Test: Cummins and Hazlewood return for Australia",
+    "summary": "Pat Cummins and Josh Hazlewood have returned to the Australia squad for the third Test against New Zealand. New Zealand is aiming for its first series win in Australia since the 1985-86 season."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/australia-vs-new-zealand-third-test-in-melbourne-preview/article71855487.ece",
+   "time": "2026-12-25T02:58:43+00:00",
+   "orig_title": "AUS vs NZ third Test: Cummins, Hazlewood return for ‘hungry’ Australia against New Zealand",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/A_Modern_Cricket_Bat.jpg/960px-A_Modern_Cricket_Bat.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:A_Modern_Cricket_Bat.jpg",
+   "credit": "Arv94 / CC BY-SA 4.0, Wikimedia Commons"
+  },
   {
    "id": "c17981664916510",
    "title": "న్యూజిలాండ్, ఆస్ట్రేలియా జట్లకు మెల్‌బోర్న్ టెస్ట్ అత్యంత కీలకం",
@@ -731,68 +791,6 @@
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Sydney_Cricket_Ground%2C_during_the_2017-18_Ashes.jpg/960px-Sydney_Cricket_Ground%2C_during_the_2017-18_Ashes.jpg",
    "img_link": "https://commons.wikimedia.org/wiki/File:Sydney_Cricket_Ground,_during_the_2017-18_Ashes.jpg",
    "credit": "www.davidmolloyphotography.com / CC BY 2.0, Wikimedia Commons"
-  },
-  {
-   "id": "c179805064919011",
-   "title": "మెక్‌డొనాల్డ్, బెయిలీలపై ఆస్ట్రేలియా క్రికెట్ బోర్డుకు పూర్తి నమ్మకం ఉంది",
-   "summary": "ఆస్ట్రేలియా క్రికెట్ బోర్డు తమ కోచ్ మెక్‌డొనాల్డ్, సెలెక్టర్ బెయిలీలపై పూర్తి విశ్వాసం ఉంచింది. ఈ ఏడాది అన్ని ఫార్మాట్లలో ఆ జట్టు యాభై శాతத்திற்கும் తక్కువ విజయాలు నమోదు చేసింది.",
-   "fmt": [
-    "intl",
-    "test",
-    "odi",
-    "t20"
-   ],
-   "en": {
-    "title": "Cricket Australia expresses high confidence in McDonald and Bailey",
-    "summary": "Cricket Australia has strong confidence in coach McDonald and selector Bailey. The team enters their final match of the year after winning less than half of their matches across all formats in 2026."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1568124.html?ex_cid=OTC-RSS",
-   "time": "2026-12-23T10:18:10+00:00",
-   "orig_title": "CA has 'lot of confidence' in McDonald and Bailey",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/AFL_Grand_Final_2010_on_the_Melbourne_Cricket_Ground.jpg/960px-AFL_Grand_Final_2010_on_the_Melbourne_Cricket_Ground.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:AFL_Grand_Final_2010_on_the_Melbourne_Cricket_Ground.jpg",
-   "credit": "Alexander Sheko / CC BY-SA 2.0, Wikimedia Commons"
-  },
-  {
-   "id": "c179805066136812",
-   "title": "టెస్ట్ ర్యాంకింగ్స్‌లో జో రూట్, రాబిన్సన్ అగ్రస్థానం",
-   "summary": "జోహాన్నెస్‌బర్గ్ విజయం తర్వాత ఇంగ్లాండ్ ఆటగాళ్లు జో రూట్, రాబిన్సన్ టెస్ట్ బ్యాటింగ్, బౌలింగ్ జాబితాలలో ప్రథమ స్థానంలో నిలిచారు. 1959 తర్వాత ఇంగ్లాండ్ నుంచి ఇలా జరగడం ఇదే మొదటిసారి.",
-   "fmt": [
-    "intl",
-    "test"
-   ],
-   "en": {
-    "title": "Root and Robinson claim top spots in Test rankings",
-    "summary": "Following their triumph in Johannesburg, England players Joe Root and Robinson reached the top of the Test batting and bowling charts. This marks the first time since 1959 for England."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1568122.html?ex_cid=OTC-RSS",
-   "time": "2026-12-23T09:15:28+00:00",
-   "orig_title": "Root, Robinson go top of Test rankings after Johannesburg triumph",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/GandM_Flare_DXM_bat-Purist_156g_ball.jpg/960px-GandM_Flare_DXM_bat-Purist_156g_ball.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:GandM_Flare_DXM_bat-Purist_156g_ball.jpg",
-   "credit": "Marie-Lan Nguyen / CC BY 2.5, Wikimedia Commons"
-  },
-  {
-   "id": "c179805067341413",
-   "title": "సౌతాఫ్రికా పర్యటన టెస్ట్ జట్టుకు ఓల్లీ పోప్ ఎంపిక",
-   "summary": "సౌతాఫ్రికా పర్యటన కోసం ఇంగ్లాండ్ టెస్ట్ జట్టుకు ఓల్లీ పోప్ బ్యాటింగ్, వికెట్ కీపింగ్ బ్యాకప్ గా ఎంపికయ్యాడు. స్వదేశానికి పయనమవ్వాల్సిన అతన్ని అక్కడే ఉంచాలని యాజమాన్యం నిర్ణయించింది.",
-   "fmt": [
-    "intl",
-    "test"
-   ],
-   "en": {
-    "title": "Ollie Pope added to England Test squad for South Africa tour",
-    "summary": "Ollie Pope has been included in the England Test squad as batting and wicketkeeping cover for the South Africa tour after management decided against sending him home."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1568119.html?ex_cid=OTC-RSS",
-   "time": "2026-12-23T08:02:29+00:00",
-   "orig_title": "Pope drafted into England Test squad as batting and wicketkeeping cover for South Africa tour",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/A_Modern_Cricket_Bat.jpg/960px-A_Modern_Cricket_Bat.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:A_Modern_Cricket_Bat.jpg",
-   "credit": "Arv94 / CC BY-SA 4.0, Wikimedia Commons"
   }
  ]
 }
