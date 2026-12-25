@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-25T11:34:00+00:00",
+ "updated": "2026-12-25T14:41:03+00:00",
  "items": [
+  {
+   "id": "c17982096655130",
+   "title": "భారత్ తరఫున ఆడాలనే కల నెరవేరుతుందని ఆశిస్తున్న రవీంద్ర జడేజా",
+   "summary": "సౌరాష్ట్ర నుంచి ఛత్తీస్‌గఢ్‌కు మారిన ముప్పై ఆరేళ్ల లెఫ్ట్ ఆర్మ్ స్పిన్నర్ రవీంద్ర జడేజా, దేశం తరఫున ప్రాతినిధ్యం వహించాలనే తన చిరకాల స్వప్నం సాకారమవుతుందని గట్టి నమ్మకంతో ఉన్నారు.",
+   "fmt": [
+    "domestic"
+   ],
+   "en": {
+    "title": "Ravindra Jadeja hopes his dream of representing India will come true",
+    "summary": "The thirty-six-year-old left-arm spinner Ravindra Jadeja, who moved from Saurashtra to Chhattisgarh, remains hopeful about realizing his long-standing dream of playing for the country."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/jadeja-hopes-to-realise-his-dream-of-playing-for-india/article71856516.ece",
+   "time": "2026-12-25T13:05:00+00:00",
+   "orig_title": "Jadeja hopes to realise his dream of playing for India",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Dharamshala_Cricket_Stadium_Landscape.jpg/960px-Dharamshala_Cricket_Stadium_Landscape.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:Dharamshala_Cricket_Stadium_Landscape.jpg",
+   "credit": "TheSereneRebel / CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "c17982096729431",
+   "title": "బలమైన భారత్ పై దక్షిణాఫ్రికా సమరానికి సిద్ధం",
+   "summary": "భారత జట్టుతో జరిగే పోరుకు దక్షిణాఫ్రికా సిద్ధమవుతోంది. ఈ ఏడాది టీవెంటి అంతర్జాతీయ మ్యాచ్‌లలో వారు మంచి విజయాలు సాధించారు. స్మృతి మంధాన సారథ్యంలో భారత్ అద్భుతంగా రాణిస్తోంది.",
+   "fmt": [
+    "intl",
+    "t20",
+    "women"
+   ],
+   "en": {
+    "title": "South Africa ready to challenge strong India in T20Is",
+    "summary": "South Africa is preparing to face India. They have achieved good success in T20 internationals this year. India has been excelling under the leadership of Mandhana."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568301.html?ex_cid=OTC-RSS",
+   "time": "2026-12-25T12:12:55+00:00",
+   "orig_title": "South Africa bank on T20I pedigree to challenge strong India",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Rajiv_Gandhi_International_Stadium%2C_Uppal.jpg/960px-Rajiv_Gandhi_International_Stadium%2C_Uppal.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:Rajiv_Gandhi_International_Stadium,_Uppal.jpg",
+   "credit": "iMahesh / CC BY-SA 4.0, Wikimedia Commons"
+  },
   {
    "id": "c17981984436950",
    "title": "కంటి శస్త్రచికిత్స కారణంగా దక్షిణాఫ్రికా పర్యటనకు దూరమైన ఆసా ట్రైబ్",
@@ -555,6 +595,26 @@
    "credit": "Jguk / CC BY-SA 3.0, Wikimedia Commons"
   },
   {
+   "id": "c17982096992872",
+   "title": "అద్భుత పునరాగమనంతో టెస్ట్ నంబర్ వన్ బౌలర్‌గా రాబిన్సన్",
+   "summary": "ఫిట్‌నెస్‌పై శ్రద్ధ పెట్టి విజయవంతంగా టెస్ట్ క్రికెట్‌లోకి రీఎంట్రీ ఇచ్చిన రాబిన్సన్, అగ్రస్థానాన్ని దక్కించుకోవడం చాలా అద్భుతంగా ఉందని పేర్కొన్నారు.",
+   "fmt": [
+    "test",
+    "intl"
+   ],
+   "en": {
+    "title": "Robinson claims number one Test ranking after successful comeback",
+    "summary": "After focusing on fitness and making a successful return to Test cricket, Robinson stated that achieving the top ranking feels surreal."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568130.html?ex_cid=OTC-RSS",
+   "time": "2026-12-24T04:35:31+00:00",
+   "orig_title": "Robinson savours 'surreal' No.1 ranking after triumphant Test return",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Sher-e-Bangla_National_Cricket_Stadium_at_night.jpg/960px-Sher-e-Bangla_National_Cricket_Stadium_at_night.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:Sher-e-Bangla_National_Cricket_Stadium_at_night.jpg",
+   "credit": "Xkalponik / CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
    "id": "c17981012284300",
    "title": "పీఎస్ఎల్ వేలంలో విదేశీ, స్థానిక ఆటగాళ్ల మధ్య వేతన భేదంపై విమర్శలు",
    "summary": "పాకిస్థాన్ సూపర్ లీగ్ జట్లు విదేశీ క్రికెటర్లకు భారీగా చెల్లించడంపై స్వదేశీ ఆటగాళ్లను తక్కువ అంచనా వేస్తున్నారనే అభిప్రాయాలు వ్యక్తమవుతున్నాయి.",
@@ -673,124 +733,6 @@
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Eden_Garden_Stadium_Kolkata_MB01.jpg/960px-Eden_Garden_Stadium_Kolkata_MB01.jpg",
    "img_link": "https://commons.wikimedia.org/wiki/File:Eden_Garden_Stadium_Kolkata_MB01.jpg",
    "credit": "Marajozkee / CC BY-SA 4.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17980504884750",
-   "title": "అద్భుత పునరాగమనంతో నంబర్ వన్ ర్యాంక్ సాధించిన రాబిన్సన్",
-   "summary": "టెస్ట్ క్రికెట్లోకి ఘనంగా తిరిగి వచ్చిన బౌలర్ రాబిన్సన్, తన ఫిట్‌నెస్ నిబద్ధతతో అగ్రస్థానాన్ని దక్కించుకున్నాడు. వేగం పెంచకపోయినా మెరుగైన ప్రదర్శనతో విజయం సాధించానని తెలిపాడు.",
-   "fmt": [
-    "test",
-    "intl"
-   ],
-   "en": {
-    "title": "Robinson claims number one ranking following impressive Test return",
-    "summary": "Fast bowler Robinson achieved the top ranking after making a successful return to Test cricket through improved fitness, though he did not increase his bowling pace."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1568130.html?ex_cid=OTC-RSS",
-   "time": "2026-12-23T14:26:18+00:00",
-   "orig_title": "Robinson savours \"surreal\" No.1 ranking after triumphant Test return",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Dharamshala_Cricket_Stadium_Landscape.jpg/960px-Dharamshala_Cricket_Stadium_Landscape.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:Dharamshala_Cricket_Stadium_Landscape.jpg",
-   "credit": "TheSereneRebel / CC BY-SA 4.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17980504959881",
-   "title": "సఫారీ గడ్డపై అద్భుత విజయాన్ని అందుకున్న స్మృతి సేన",
-   "summary": "ఆఫ్రికా పర్యటనలో స్మృతి మంధాన నేతృత్వంలోని జట్టు అద్భుత ప్రదర్శనతో తిరుగులేని విజయం సాధించిందని వార్తలు వస్తున్నాయి.",
-   "fmt": [
-    "intl",
-    "women"
-   ],
-   "en": {
-    "title": "Smriti and her squad secure a brilliant victory on African soil",
-    "summary": "Reports state that the team led by Smriti Mandhana delivered a stellar performance to achieve a remarkable win during their Africa tour."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/smriti-and-co-have-a-perfect-african-safari/article71849363.ece",
-   "time": "2026-12-23T14:15:43+00:00",
-   "orig_title": "Smriti and Co. have a perfect African safari",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Rajiv_Gandhi_International_Stadium%2C_Uppal.jpg/960px-Rajiv_Gandhi_International_Stadium%2C_Uppal.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:Rajiv_Gandhi_International_Stadium,_Uppal.jpg",
-   "credit": "iMahesh / CC BY-SA 4.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17980505084662",
-   "title": "అండర్-23 పురుషుల టైటిల్‌ను గెలుచుకున్న పంజాబ్ జట్టు",
-   "summary": "జరిగిన అండర్-23 పురుషుల క్రికెట్ పోటీల్లో పంజాబ్ జట్టు విజేతగా నిలిచి టైటిల్‌ను సొంతం చేసుకుంది.",
-   "fmt": [
-    "domestic"
-   ],
-   "en": {
-    "title": "Punjab clinches the men's under-23 championship title",
-    "summary": "The Punjab team emerged victorious and secured the title in the men's under-23 cricket tournament."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/punjab-wins-mens-under-23-title/article71849362.ece",
-   "time": "2026-12-23T14:14:02+00:00",
-   "orig_title": "Punjab wins men’s under-23 title",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Sher-e-Bangla_National_Cricket_Stadium_at_night.jpg/960px-Sher-e-Bangla_National_Cricket_Stadium_at_night.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:Sher-e-Bangla_National_Cricket_Stadium_at_night.jpg",
-   "credit": "Xkalponik / CC BY-SA 4.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17980505201493",
-   "title": "శ్రీలంకతో రెండో టీ20లో సిరీస్ కైవసం చేసుకునేందుకు భారత్ సిద్ధం",
-   "summary": "గురువారం శ్రీలంకతో జరగనున్న రెండో టీ20 మ్యాచ్‌లో సిరీస్ దక్కించుకోవాలని భారత్ భావిస్తోంది. స్పిన్నర్లు అక్షర్, వరుణ్ లతో పాటు శ్రేయస్, తిలక్ వర్మ, శివం తదితరులు ఈ పోరులో కీలక పాత్ర పోషించనున్నారు.",
-   "fmt": [
-    "intl",
-    "t20"
-   ],
-   "en": {
-    "title": "India aims to seal T20I series against Sri Lanka in second match",
-    "summary": "India aims to secure the T20I series against Sri Lanka in the second match on Thursday. Spinners Axar and Varun, along with batters Shreyas, Tilak Varma, and Shivam, are expected to play key roles."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/will-india-wrap-up-the-t20i-series-against-sri-lanka-in-the-second-game-on-thursday/article71849272.ece",
-   "time": "2026-12-23T14:12:41+00:00",
-   "orig_title": "Will India wrap up the T20I series against Sri Lanka in the second game on Thursday?",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Rajiv_Gandhi_International_Cricket_Stadium.jpg/960px-Rajiv_Gandhi_International_Cricket_Stadium.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:Rajiv_Gandhi_International_Cricket_Stadium.jpg",
-   "credit": "Naren.Ayinala / CC BY 4.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17980505271684",
-   "title": "హర్ష్ దూబే సుదీర్ఘ వేచిచూసే ధోరణికి సిద్ధంగా ఉన్నాడు",
-   "summary": "క్రికెటర్ హర్ష్ దూబే తన అవకాశం కోసం వేచి చూసేందుకు మానసికంగా సిద్ధమయ్యాడు. ఈ విషయాన్ని ఒక కథనం ద్వారా వెల్లడించారు.",
-   "fmt": [
-    "domestic"
-   ],
-   "en": {
-    "title": "Harsh Dubey prepared to wait patiently for his chance",
-    "summary": "Cricketer Harsh Dubey is ready to wait for his opportunity. This information was highlighted in a recent report."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/harsh-dubey-ready-to-play-the-waiting-game/article71848930.ece",
-   "time": "2026-12-23T14:07:40+00:00",
-   "orig_title": "Harsh Dubey ready to play the waiting game",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Shaheed_Veer_Narayan_Singh_International_Cricket_Stadium_%28outside_view%29.jpg/960px-Shaheed_Veer_Narayan_Singh_International_Cricket_Stadium_%28outside_view%29.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:Shaheed_Veer_Narayan_Singh_International_Cricket_Stadium_(outside_view).jpg",
-   "credit": "MohitSingh / CC BY-SA 3.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17980505823145",
-   "title": "సజనా అద్భుత బౌలింగ్ ప్రదర్శన, ఉత్తరాఖండ్ విలవిల",
-   "summary": "ఉత్తరాఖండ్‌తో జరిగిన మ్యాచ్‌లో సజనా అద్భుతమైన బౌలింగ్ ప్రదర్శన కనబరిచింది. ఆమె తొమ్మిది ఓవర్లు వేసి ഒక్క పరుగు కూడా ఇవ్వకుండా మూడు వికెట్లు పడగొట్టింది.",
-   "fmt": [
-    "domestic",
-    "women"
-   ],
-   "en": {
-    "title": "Sajana delivers stunning bowling spell to dismantle Uttarakhand",
-    "summary": "Sajana put on an incredible bowling performance against Uttarakhand. She bowled nine overs, conceded zero runs, and managed to pick up three wickets."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/sajanas-incredible-spell-of-9-9-0-3-rocks-uttarakhand/article71849208.ece",
-   "time": "2026-12-23T13:34:27+00:00",
-   "orig_title": "Sajana’s incredible spell of 9-9-0-3 rocks Uttarakhand",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Narendra_Modi_Stadium_view_from_the_gallery.jpg/960px-Narendra_Modi_Stadium_view_from_the_gallery.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:Narendra_Modi_Stadium_view_from_the_gallery.jpg",
-   "credit": "A Cricket Premi / CC BY-SA 4.0, Wikimedia Commons"
   }
  ]
 }
