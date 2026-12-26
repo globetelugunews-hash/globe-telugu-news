@@ -1,6 +1,106 @@
 {
- "updated": "2026-12-26T05:44:02+00:00",
+ "updated": "2026-12-26T11:30:56+00:00",
  "items": [
+  {
+   "id": "c17982846579060",
+   "title": "సెంచూరియన్ టెస్టులో ఇంగ్లాండ్ పేసర్ల విజృంభణ, సౌతాఫ్రికా వికెట్లు నేలకూల్పు",
+   "summary": "సౌతాఫ్రికాతో జరుగుతున్న టెస్టు మ్యాచ్‌లో ఇంగ్లాండ్ పేసర్లు అద్భుతంగా రాణించారు. ఉదయం పూట బౌలింగ్ చేస్తూ ప్రత్యర్థి జట్టును తీవ్ర ఇబ్బందుల్లోకి నెట్టారు.",
+   "fmt": [
+    "intl",
+    "test"
+   ],
+   "en": {
+    "title": "England seamers dominate South Africa with early wickets in Centurion Test",
+    "summary": "England fast bowlers troubled the South African batters by taking quick wickets during the morning session of the match."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568362.html?ex_cid=OTC-RSS",
+   "time": "2026-12-26T10:15:37+00:00",
+   "orig_title": "Four-wicket morning leaves South Africa on the ropes",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Barsapara_Cricket_Stadium_match_under_floodlights.jpg/960px-Barsapara_Cricket_Stadium_match_under_floodlights.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:Barsapara_Cricket_Stadium_match_under_floodlights.jpg",
+   "credit": "Javs1233 / CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "c17982846646781",
+   "title": "సౌతాఫ్రికా బ్యాటింగ్ ఎంచుకుంది, జట్టులో మార్పులు",
+   "summary": "సౌతాఫ్రికా జట్టు బ్యాటింగ్ ఎంచుకోవడంతో పాటు జట్టులోకి బెడింగ్హామ్, డి జోర్జి, పాటెర్సన్లను తీసుకుంది. మరోవైపు ఇంగ్లాండ్ తమ విన్నింగ్ జట్టులో ఒకే ఒక్క మార్పు చేసింది.",
+   "fmt": [
+    "intl",
+    "test"
+   ],
+   "en": {
+    "title": "South Africa chooses to bat and makes three changes",
+    "summary": "South Africa elected to bat and included Bedingham, de Zorzi, and Paterson in their lineup. Meanwhile, England made just one change to their winning eleven."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568350.html?ex_cid=OTC-RSS",
+   "time": "2026-12-26T08:25:22+00:00",
+   "orig_title": "South Africa bat, bring in Bedingham, de Zorzi and Paterson",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Sher-e-Bangla_National_Cricket_Stadium_at_night.jpg/960px-Sher-e-Bangla_National_Cricket_Stadium_at_night.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:Sher-e-Bangla_National_Cricket_Stadium_at_night.jpg",
+   "credit": "Xkalponik / CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "c17982846714682",
+   "title": "కైల్ జేమీసన్ పునరాగమనంపై మాట్ హెన్రీ ప్రశంసలు",
+   "summary": "అరుదైన వెన్నునొప్పి కారణంగా రెండేళ్ల పాటు టెస్ట్ క్రికెట్కు దూరంగా ఉన్న కైల్ జేమీసన్, 2026లో తిరిగి పునరాగమనం చేయడం అతని పట్టుదల, శ్రమకు నిదర్శనమని మాట్ హెన్రీ తెలిపారు.",
+   "fmt": [
+    "test",
+    "intl"
+   ],
+   "en": {
+    "title": "Matt Henry praises Kyle Jamieson's remarkable Test cricket return",
+    "summary": "Matt Henry stated that Kyle Jamieson's return to Test cricket in 2026, after missing two years due to a rare back issue, is a testament to his character, resilience, and work ethic."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568349.html?ex_cid=OTC-RSS",
+   "time": "2026-12-26T07:58:16+00:00",
+   "orig_title": "Milestone a testament to Jamieson's 'character, resilience, work ethic'",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/AFL_Grand_Final_2010_on_the_Melbourne_Cricket_Ground.jpg/960px-AFL_Grand_Final_2010_on_the_Melbourne_Cricket_Ground.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:AFL_Grand_Final_2010_on_the_Melbourne_Cricket_Ground.jpg",
+   "credit": "Alexander Sheko / CC BY-SA 2.0, Wikimedia Commons"
+  },
+  {
+   "id": "c17982846782903",
+   "title": "శ్రేయాంక పాటిల్ అద్భుత ప్రపంచ రికార్డు, ఒక ఓవర్లో 31 పరుగులు బాదిన క్రీడాకారిణి",
+   "summary": "కర్ణాటకకు చెందిన శ్రేయాంక పాటిల్ మహిళల లిస్ట్ ఏ క్రికెట్లో ఒకే ఓవర్లో ఐదు సిక్సర్లతో మొత్తం 31 పరుగులు సాధించి సరికొత్త ప్రపంచ రికార్డును నమోదు చేసింది.",
+   "fmt": [
+    "women",
+    "domestic"
+   ],
+   "en": {
+    "title": "Shreyanka Patil sets world record by hitting 31 runs in an over",
+    "summary": "Karnataka's Shreyanka Patil set a world record in women's List A cricket by scoring 31 runs, including five consecutive sixes, in a single over."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/shreyanka-patil-hits-31-runs-in-an-over-sets-world-record-in-womens-list-a-cricket/article71858475.ece",
+   "time": "2026-12-26T06:35:13+00:00",
+   "orig_title": "Shreyanka Patil hits 31 runs in an over, sets world record in women’s List A cricket",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Lord%27s_Cricket_Ground_Grand_Stand.jpg/960px-Lord%27s_Cricket_Ground_Grand_Stand.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:Lord%27s_Cricket_Ground_Grand_Stand.jpg",
+   "credit": "Jguk / CC BY-SA 3.0, Wikimedia Commons"
+  },
+  {
+   "id": "c17982846855264",
+   "title": "సిడ్నీ టెస్టులో ఆడేందుకు రెంషా ఆశ, స్టార్క్ భాగస్వామ్యంపై సందిగ్ధత",
+   "summary": "అడిలైడ్ మ్యాచ్‌లో గాయపడిన రెంషా సిడ్నీ టెస్టు బరిలోకి దిగాలని ఆశిస్తున్నారు. అయితే తొడ కండరాల గాయం నుంచి కోలుకుంటున్న స్టార్క్ విషయంలో త్వరలో జరిగే భారత పర్యటనను దృష్టిలో ఉంచుకుని నిర్ణయం తీసుకోనున్నారు.",
+   "fmt": [
+    "test",
+    "intl"
+   ],
+   "en": {
+    "title": "Renshaw hopes for Sydney Test return as Starc remains doubtful",
+    "summary": "Renshaw hopes to play in the Sydney Test after recovering, while a decision on Starc's participation depends on his hamstring recovery and the upcoming tour of India."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568344.html?ex_cid=OTC-RSS",
+   "time": "2026-12-26T06:06:25+00:00",
+   "orig_title": "Renshaw hopeful for Sydney Test, Starc unsure amid hamstring recovery",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/MA_Chidambaram_Stadium_In_the_Night_during_a_CSK_Game.jpg/960px-MA_Chidambaram_Stadium_In_the_Night_during_a_CSK_Game.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:MA_Chidambaram_Stadium_In_the_Night_during_a_CSK_Game.jpg",
+   "credit": "BCCI/Sportzpics / CC BY-SA 3.0, Wikimedia Commons"
+  },
   {
    "id": "c17982525297960",
    "title": "మెల్‌బోర్న్ టెస్ట్‌లో తొలి రోజు వాన గండి, ప్రారంభంలోనే వికెట్లు కోల్పోయిన ఆస్ట్రేలియా",
@@ -692,65 +792,6 @@
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Rajiv_Gandhi_International_Stadium%2C_Uppal.jpg/960px-Rajiv_Gandhi_International_Stadium%2C_Uppal.jpg",
    "img_link": "https://commons.wikimedia.org/wiki/File:Rajiv_Gandhi_International_Stadium,_Uppal.jpg",
    "credit": "iMahesh / CC BY-SA 4.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17981665056962",
-   "title": "ఋజ్వీ మెరుపు సెంచరీ: విజయ్‌ హజారే ట్రోఫీలో రుతురాజ్‌ రికార్డు బ్రేక్‌",
-   "summary": "విజయ్‌ హజారే ట్రోఫీ ఇన్నింగ్స్‌లో అత్యధిక సిక్సర్లు బాదిన రికార్డును ఋజ్వీ సాధించారు. ఇతను 82 బంతుల్లో 159 పరుగులు చేసి రుతురాజ్ రికార్డును అధిగమించారు.",
-   "fmt": [
-    "domestic"
-   ],
-   "en": {
-    "title": "Rizvi breaks Gaikwad record with blistering century in Vijay Hazare Trophy",
-    "summary": "Rizvi smashed 17 sixes during a blazing knock of 159 runs from 82 balls, breaking the record for the most sixes in a Vijay Hazare Trophy innings."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1568227.html?ex_cid=OTC-RSS",
-   "time": "2026-12-24T11:41:55+00:00",
-   "orig_title": "Rizvi breaks Gaikwad's record by smashing 17 sixes in blazing ton",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/MA_Chidambaram_Stadium_In_the_Night_during_a_CSK_Game.jpg/960px-MA_Chidambaram_Stadium_In_the_Night_during_a_CSK_Game.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:MA_Chidambaram_Stadium_In_the_Night_during_a_CSK_Game.jpg",
-   "credit": "BCCI/Sportzpics / CC BY-SA 3.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17981126591090",
-   "title": "వార్నర్ తో రావల్పిండిజ్ ఏడాది ఒప్పందం",
-   "summary": "డేవిడ్ వార్నర్ నాలుగు లక్షల అమెరికన్ డాలర్ల విలువైన ఒక సంవత్సరపు ఒప్పందంతో రావల్పిండిజ్ జట్టుతో జతకట్టారు. గత రెండు పీఎస్ఎల్ సీజన్లలో ఆయన కరాచీ కింగ్స్ తరఫున ఆడారు.",
-   "fmt": [
-    "t20",
-    "domestic"
-   ],
-   "en": {
-    "title": "Warner signs one-year deal with Rawalpindiz",
-    "summary": "David Warner has joined Rawalpindiz on a one-year agreement valued at USD 400,000. He featured for Karachi Kings in the previous two PSL seasons."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1568216.html?ex_cid=OTC-RSS",
-   "time": "2026-12-24T10:04:15+00:00",
-   "orig_title": "Warner joins Rawalpindiz in one-year deal worth USD 400,000",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Lord%27s_Cricket_Ground_Grand_Stand.jpg/960px-Lord%27s_Cricket_Ground_Grand_Stand.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:Lord%27s_Cricket_Ground_Grand_Stand.jpg",
-   "credit": "Jguk / CC BY-SA 3.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17982638468310",
-   "title": "బాక్సింగ్ డే టెస్టుకు మాట్ రెన్‌షా దూరం",
-   "summary": "గాయం కారణంగా మెల్‌బోర్న్ టెస్టు మ్యాచ్‌కు మాట్ రెన్‌షా దూరమయ్యారు. అతని స్థానంలో జేక్ వెదర్‌హాల్ జట్టులోకి వచ్చే అవకాశం ఉంది. అలెక్స్ కేరీ, పాట్ కమిన్స్, జోష్ హేజివుడ్ ప్రాక్టీస్ చేశారు.",
-   "fmt": [
-    "test",
-    "intl"
-   ],
-   "en": {
-    "title": "Matt Renshaw ruled out of Boxing Day Test match",
-    "summary": "Matt Renshaw has been ruled out of the Melbourne Test match due to an injury. Jake Weatherald is likely to replace him. Meanwhile, Alex Carey, Pat Cummins, and Josh Hazlewood participated in a workout session."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1568191.html?ex_cid=OTC-RSS",
-   "time": "2026-12-24T08:47:03+00:00",
-   "orig_title": "Renshaw ruled out of Boxing Day Test; Carey, Cummins, Hazlewood have a workout",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Barsapara_Cricket_Stadium_match_under_floodlights.jpg/960px-Barsapara_Cricket_Stadium_match_under_floodlights.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:Barsapara_Cricket_Stadium_match_under_floodlights.jpg",
-   "credit": "Javs1233 / CC BY-SA 4.0, Wikimedia Commons"
   }
  ]
 }
