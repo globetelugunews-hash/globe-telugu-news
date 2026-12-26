@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-25T23:26:03+00:00",
+ "updated": "2026-12-26T02:35:28+00:00",
  "items": [
+  {
+   "id": "c17982525297960",
+   "title": "మెల్‌బోర్న్ టెస్ట్‌లో తొలి రోజు వాన గండి, ప్రారంభంలోనే వికెట్లు కోల్పోయిన ఆస్ట్రేలియా",
+   "summary": "మెల్‌బోర్న్ క్రికెట్ మైదానంలో జరుగుతున్న టెస్ట్ మ్యాచ్ తొలి రోజు వర్షం కారణంగా అంతరాయం ఏర్పడింది. అంతకుముందు ఆట ప్రారంభంలోనే జాక్ క్లేటన్, జేక్ వెదర్‌హాల్ తక్కువ పరుగులకే ఔటయ్యారు.",
+   "fmt": [
+    "test",
+    "intl"
+   ],
+   "en": {
+    "title": "Rain interrupts Boxing Day Test at MCG after early strikes",
+    "summary": "Rain disrupted play on the opening morning of the Test match at the Melbourne Cricket Ground. Earlier, Jake Weatherald and Jack Clayton were dismissed cheaply."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568334.html?ex_cid=OTC-RSS",
+   "time": "2026-12-26T01:31:13+00:00",
+   "orig_title": "Jamieson, Henry strike early before rain hits Boxing Day Test",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/GandM_Flare_DXM_bat-Purist_156g_ball.jpg/960px-GandM_Flare_DXM_bat-Purist_156g_ball.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:GandM_Flare_DXM_bat-Purist_156g_ball.jpg",
+   "credit": "Marie-Lan Nguyen / CC BY 2.5, Wikimedia Commons"
+  },
+  {
+   "id": "c17982525365301",
+   "title": "న్యూజిలాండ్ జట్టులో జేమిసన్, హెన్రీ పునరాగమనం",
+   "summary": "ఆస్ట్రేలియాతో జరుగుతున్న పోరులో న్యూజిలాండ్ జట్టు బౌలింగ్ ఎంచుకుంది. ఆ జట్టు తుది జట్టులోకి కైల్ జేమిసన్, మాట్ హెన్రీ తిరిగి వచ్చారు.",
+   "fmt": [
+    "intl",
+    "test"
+   ],
+   "en": {
+    "title": "Jamieson and Henry return as New Zealand choose to bowl",
+    "summary": "New Zealand opted to bowl first against Australia, bringing Kyle Jamieson and Matt Henry back into their playing XI."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568328.html?ex_cid=OTC-RSS",
+   "time": "2026-12-25T23:37:45+00:00",
+   "orig_title": "Jamieson, Henry return as New Zealand opt to bowl on green tinged MCG pitch",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/A_Modern_Cricket_Bat.jpg/960px-A_Modern_Cricket_Bat.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:A_Modern_Cricket_Bat.jpg",
+   "credit": "Arv94 / CC BY-SA 4.0, Wikimedia Commons"
+  },
   {
    "id": "c17982202956400",
    "title": "శివాంగ్ ఎదుగుదలలో కీలకమైనది పరిస్థితులకు అలవాటుపడటమే",
@@ -17,6 +57,27 @@
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Eden_Garden_Stadium_Kolkata_MB01.jpg/960px-Eden_Garden_Stadium_Kolkata_MB01.jpg",
    "img_link": "https://commons.wikimedia.org/wiki/File:Eden_Garden_Stadium_Kolkata_MB01.jpg",
    "credit": "Marajozkee / CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "c17982525435192",
+   "title": "ఐపీఎల్ జట్లు యువ క్రికెట్ ప్రజ్ఞను ఎలా గుర్తిస్తాయో చూడండి",
+   "summary": "ఐపీఎల్ ఫ్రాంచైజీలు ప్రతిభ గల ఆటగాళ్లను గుర్తించేందుకు నిరంతరం అన్వేషిస్తుంటాయి. పెద్ద టోర్నీల్లో రాణించగల నైపుణ్యాలున్న వారిని అంచనా వేసి, వేలంలో భారీగా ఖర్చు చేయడానికి యజమానులు స్కౌట్ల విశ్లేషణపై ఆధారపడుతున్నారు.",
+   "fmt": [
+    "ipl",
+    "t20",
+    "domestic"
+   ],
+   "en": {
+    "title": "How IPL franchises discover raw talent through scouting",
+    "summary": "IPL franchises continuously monitor T20 leagues to identify lesser-known players. Team owners rely on comprehensive assessments from talent scouts before making big bids at player auctions."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/ipl-2026-auction-talent-scouting-player-selection/article71857357.ece",
+   "time": "2026-12-25T17:22:21+00:00",
+   "orig_title": "Finding unpolished gems: how IPL scouting works",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg/960px-M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg",
+   "credit": "Faheem Hussain / SPORTZPICS for BCCI / CC BY-SA 3.0, Wikimedia Commons"
   },
   {
    "id": "c17982203021911",
@@ -731,64 +792,6 @@
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/AFL_Grand_Final_2010_on_the_Melbourne_Cricket_Ground.jpg/960px-AFL_Grand_Final_2010_on_the_Melbourne_Cricket_Ground.jpg",
    "img_link": "https://commons.wikimedia.org/wiki/File:AFL_Grand_Final_2010_on_the_Melbourne_Cricket_Ground.jpg",
    "credit": "Alexander Sheko / CC BY-SA 2.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17981012463772",
-   "title": "బాక్సింగ్ డే టెస్టుకు రెన్‌షా దూరం; వెదర్‌లాల్‌కు అవకాశం",
-   "summary": "బాక్సింగ్ డే టెస్టు మ్యాచ్‌కు మ్యాట్ రెన్‌షా అందుబాటులో ఉండే అవకాశం లేదు. అతని హ్యామ్‌స్ట్రింగ్ గాయం కారణంగా ప్రాక్టీస్ చేయలేదు. కేరీ, కమిన్స్, హేజిల్‌వుడ్ సిద్ధమవుతున్నారు.",
-   "fmt": [
-    "test",
-    "intl"
-   ],
-   "en": {
-    "title": "Renshaw unlikely for Boxing Day Test; Weatherald set to play",
-    "summary": "Matt Renshaw is unlikely to feature in the Boxing Day Test as he missed training due to a hamstring issue. Meanwhile, Carey, Cummins, and Hazlewood are getting ready."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1568191.html?ex_cid=OTC-RSS",
-   "time": "2026-12-24T03:47:29+00:00",
-   "orig_title": "Renshaw unlikely for Boxing Day Test; Carey, Cummins, Hazlewood have a workout",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/GandM_Flare_DXM_bat-Purist_156g_ball.jpg/960px-GandM_Flare_DXM_bat-Purist_156g_ball.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:GandM_Flare_DXM_bat-Purist_156g_ball.jpg",
-   "credit": "Marie-Lan Nguyen / CC BY 2.5, Wikimedia Commons"
-  },
-  {
-   "id": "c17981012551493",
-   "title": "రాజకోట్లో అక్షర్ పటేల్ ప్రదర్శన",
-   "summary": "గుజరాత్కు చెందిన అల్-రాణ్డర్ అక్షర్ పటేల్ రాజకోట్లోని నిరంజన్ శాహ్ స్టేడియమ్లో ఒక స్థానిక మైదానంలో ఆడున్నల్లా అనుభూతించాడు.",
-   "fmt": [
-    "intl"
-   ],
-   "en": {
-    "title": "Axar Patel shines at the Rajkot stadium",
-    "summary": "All-rounder Axar Patel, who hails from Gujarat, experienced a home-like feeling while playing at the Niranjan Shah Stadium located in Rajkot."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/the-long-scenic-route-to-stardom/article71850198.ece",
-   "time": "2026-12-24T01:45:37+00:00",
-   "orig_title": "Axar Patel - the long, scenic route to stardom",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/A_Modern_Cricket_Bat.jpg/960px-A_Modern_Cricket_Bat.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:A_Modern_Cricket_Bat.jpg",
-   "credit": "Arv94 / CC BY-SA 4.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17982304364310",
-   "title": "ఐసీసీ నియమావళి ఉల్లంఘన: నమన్ ధీర్‌కు మ్యాచ్ ఫీజులో కోత",
-   "summary": "ఐసీసీ ప్రవర్తనా నియమావళిని ఉల్లంఘించినందుకు క్రికెటర్ నమన్ ధీర్‌కు మ్యాచ్ ఫీజులో పదిహేను శాతం జరిమానా పడింది. అలాగే క్రమశిక్షణా రికార్డులో ఒక డీమెరిట్ పాయింట్‌ను నమోదు చేశారు.",
-   "fmt": [
-    "intl"
-   ],
-   "en": {
-    "title": "Naman Dhir penalized with match fee fine for breaking ICC rules",
-    "summary": "Cricketer Naman Dhir was fined fifteen percent of his match fee for violating the ICC Code of Conduct. Additionally, one demerit point was added to his disciplinary record."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/naman-dhir-fined-15-of-match-fee-for-icc-code-of-conduct-breach/article71850380.ece",
-   "time": "2026-12-24T00:03:02+00:00",
-   "orig_title": "Naman Dhir fined 15% of match fee for ICC Code of Conduct breach",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg/960px-M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg",
-   "credit": "Faheem Hussain / SPORTZPICS for BCCI / CC BY-SA 3.0, Wikimedia Commons"
   }
  ]
 }
