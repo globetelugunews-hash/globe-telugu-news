@@ -61,7 +61,7 @@ def queries(x):
     q = x.get("img_q") or []
     return [str(s).strip() for s in (q if isinstance(q, list) else [q]) if str(s).strip()][:3]
 
-def add_images(items, used=(), gap=1.5, minutes=12):
+def add_images(items, used=(), gap=1.5, minutes=20):
     """Give every story without a photo the best unused match; category photos are the last resort.
     Up to 4 other matches go into "img_options", for the editor to swap in when the first one does not fit."""
     used = set(used) | {x.get("img") for x in items if x.get("img")}

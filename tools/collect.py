@@ -1,11 +1,11 @@
 """Globe Telugu News collector.
 
-Every 3 hours: read the RSS feeds in sources.json, take stories from the last
-5 hours, have Gemini write a fresh Telugu headline and a summary of at most 60
+Every 6 hours: read the RSS feeds in sources.json, take stories from the last
+14 hours (some feeds run hours late), have Gemini pick the top news and write a fresh Telugu headline and a summary of at most 60
 words in our own words, and save them to drafts.json for an editor to review
 in admin.html. Nothing is published without an editor.
 
-Run:  GEMINI_API_KEY=... python3 collect.py  [--hours 5] [--max 12]
+Run:  GEMINI_API_KEY=... python3 collect.py  [--hours 14] [--max 24]
 """
 import argparse, email.utils, html, json, os, re, sys, time, urllib.error, urllib.request
 import xml.etree.ElementTree as ET
@@ -117,11 +117,36 @@ def rewrite(item, src, key):
         out["dist"] = ""
     return out
 
+RANK = """You are the news editor of Globe Telugu News, read by Telugu people in Andhra Pradesh, Telangana and abroad.
+From the numbered headlines below choose ALL the top news: every major story a reader would expect to see today.
+Major local news from Andhra Pradesh and Telangana comes first, then US visa/NRI/Gulf news, then national, money, sports, cinema, world.
+List each event once, even if several sources carry it. Leave out opinion pieces, photo galleries, routine notices and minor items.
+Return JSON only: a list of at most %d numbers, most important first.
+%s"""
+
+def rank(pool, n, key):
+    """One Gemini call that puts the major stories first. If it fails, keep the order given."""
+    lines = "\n".join(f"{i}. [{src['name']}] {it['title'][:160]}" for i, (src, it) in enumerate(pool))
+    body = {"contents": [{"parts": [{"text": RANK % (n, lines)}]}],
+            "generationConfig": {"responseMimeType": "application/json", "temperature": 0.1}}
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
+    for attempt in range(3):
+        try:
+            r = json.loads(get(url, json.dumps(body).encode(), {"Content-Type": "application/json", "x-goog-api-key": key}))
+            ids = json.loads(r["candidates"][0]["content"]["parts"][0]["text"])
+            ids = list(dict.fromkeys(i for i in ids if type(i) is int and 0 <= i < len(pool)))
+            if ids:
+                return [pool[i] for i in ids]
+        except Exception as e:
+            print(f"! ranking failed: {e}", file=sys.stderr)
+        time.sleep(15 * (attempt + 1))
+    return pool
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--hours", type=float, default=6)
     ap.add_argument("--max", type=int, default=24)
-    ap.add_argument("--per-source", type=int, default=4)
+    ap.add_argument("--per-source", type=int, default=30, help="newest headlines per source to choose from")
     ap.add_argument("--gap", type=float, default=6, help="seconds between Gemini calls (free tier is ~10 a minute)")
     ap.add_argument("--sources", default=os.path.join(HERE, "sources.json"))
     ap.add_argument("--out", default=os.path.join(SITE, "drafts.json"))
@@ -137,7 +162,14 @@ def main():
             old = json.load(open(a.out, encoding="utf-8"))
         except Exception:
             old = []
-    seen = {d.get("link") for d in old}
+    seen_path = os.path.join(SITE, "seen.json")  # {link: when drafted}: stories the editor rejected do not come back
+    now = datetime.now(timezone.utc)
+    try:
+        log = {k: v for k, v in json.load(open(seen_path, encoding="utf-8")).items()
+               if datetime.fromisoformat(v) > now - timedelta(days=4)}
+    except Exception:
+        log = {}
+    seen = {d.get("link") for d in old} | set(log)
     try:
         seen |= {d.get("link") for d in json.load(open(os.path.join(SITE, "news.json"), encoding="utf-8"))["items"]}
     except Exception:
@@ -154,6 +186,9 @@ def main():
         queues.append((src, fresh[:a.per_source]))
     # take one story from each source in turn, so every source gets a share
     order = [(src, q[i]) for i in range(a.per_source) for src, q in queues if i < len(q)]
+    print(f"{len(order)} fresh headlines")
+    if order:
+        order = rank(order, a.max, key)
     new, fails = [], 0
     for src, it in order:
         if len(new) >= a.max or fails >= 5:
@@ -169,6 +204,7 @@ def main():
             time.sleep(a.gap)
             continue
         seen.add(it["link"])
+        log[it["link"]] = now.isoformat(timespec="seconds")
         new.append({"id": "d" + str(int(time.time() * 1000)) + str(len(new)), "title": w["title"], "summary": w["summary"],
                     "cat": w["cat"], "dist": w["dist"], "src": src["name"], "link": it["link"],
                     "img": it["img"] if src.get("images_allowed") else "", "credit": src["name"] if src.get("images_allowed") and it["img"] else "",
@@ -183,6 +219,7 @@ def main():
         live = []
     print(f"{add_images(old + new, {x.get('img') for x in live})} photos added")
     json.dump(old + new, open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(log, open(seen_path, "w", encoding="utf-8"), indent=0)
     print(f"{len(new)} new drafts -> {a.out}")
 
 if __name__ == "__main__":
