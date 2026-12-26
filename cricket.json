@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:35:28+00:00",
+ "updated": "2026-12-26T05:35:35+00:00",
  "items": [
   {
    "id": "c17982525297960",
@@ -733,65 +733,24 @@
    "credit": "Jguk / CC BY-SA 3.0, Wikimedia Commons"
   },
   {
-   "id": "c17982096992872",
-   "title": "అద్భుత పునరాగమనంతో టెస్ట్ నంబర్ వన్ బౌలర్‌గా రాబిన్సన్",
-   "summary": "ఫిట్‌నెస్‌పై శ్రద్ధ పెట్టి విజయవంతంగా టెస్ట్ క్రికెట్‌లోకి రీఎంట్రీ ఇచ్చిన రాబిన్సన్, అగ్రస్థానాన్ని దక్కించుకోవడం చాలా అద్భుతంగా ఉందని పేర్కొన్నారు.",
+   "id": "c17982633404230",
+   "title": "బాక్సింగ్ డే టెస్టుకు మాట్ రెన్‌షా దూరం, నేథన్ వేదర్ ల్యాండ్‌కు అవకాశం",
+   "summary": "గాయం కారణంగా మెల్‌బోర్న్ టెస్టు మ్యాచ్‌కు మాట్ రెన్‌షా దూరమయ్యాడు. దీంతో అతని స్థానంలో నేథన్ వేదర్ ల్యాండ్ జట్టులోకి రానున్నాడు. ఇక అలెక్స్ కేరీ, పాట్ కమిన్స్, జోష్ హేజివుడ్ ప్రాక్టీస్ చేశారు.",
    "fmt": [
     "test",
     "intl"
    ],
    "en": {
-    "title": "Robinson claims number one Test ranking after successful comeback",
-    "summary": "After focusing on fitness and making a successful return to Test cricket, Robinson stated that achieving the top ranking feels surreal."
+    "title": "Matt Renshaw ruled out of Boxing Day Test as Weatherald set for recall",
+    "summary": "Matt Renshaw has been sidelined for the Melbourne Test match due to an issue, clearing the way for Jake Weatherald to return. Meanwhile, Alex Carey, Pat Cummins, and Josh Hazlewood participated in a workout session."
    },
    "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1568130.html?ex_cid=OTC-RSS",
-   "time": "2026-12-24T04:35:31+00:00",
-   "orig_title": "Robinson savours 'surreal' No.1 ranking after triumphant Test return",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Sher-e-Bangla_National_Cricket_Stadium_at_night.jpg/960px-Sher-e-Bangla_National_Cricket_Stadium_at_night.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:Sher-e-Bangla_National_Cricket_Stadium_at_night.jpg",
-   "credit": "Xkalponik / CC BY-SA 4.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17981012284300",
-   "title": "పీఎస్ఎల్ వేలంలో విదేశీ, స్థానిక ఆటగాళ్ల మధ్య వేతన భేదంపై విమర్శలు",
-   "summary": "పాకిస్థాన్ సూపర్ లీగ్ జట్లు విదేశీ క్రికెటర్లకు భారీగా చెల్లించడంపై స్వదేశీ ఆటగాళ్లను తక్కువ అంచనా వేస్తున్నారనే అభిప్రాయాలు వ్యక్తమవుతున్నాయి.",
-   "fmt": [
-    "t20",
-    "domestic",
-    "intl"
-   ],
-   "en": {
-    "title": "PSL under scrutiny over pay gap between local and overseas players",
-    "summary": "Criticism has arisen regarding the Pakistan Super League as franchises pay massive amounts to overseas stars, leading to concerns that local players are being undervalued."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1568195.html?ex_cid=OTC-RSS",
-   "time": "2026-12-24T04:17:40+00:00",
-   "orig_title": "Pay disparity between overseas and local players - PSL under scrutiny",
+   "link": "https://www.cricinfo.com/ci/content/story/1568191.html?ex_cid=OTC-RSS",
+   "time": "2026-12-24T08:47:03+00:00",
+   "orig_title": "Renshaw ruled out of Boxing Day Test; Carey, Cummins, Hazlewood have a workout",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Barsapara_Cricket_Stadium_match_under_floodlights.jpg/960px-Barsapara_Cricket_Stadium_match_under_floodlights.jpg",
    "img_link": "https://commons.wikimedia.org/wiki/File:Barsapara_Cricket_Stadium_match_under_floodlights.jpg",
    "credit": "Javs1233 / CC BY-SA 4.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17981012357651",
-   "title": "ఫ్రేజర్-మెక్‌గుర్క్ మెరుపు శతకం, బిబిఎల్ చరిత్రలో సరికొత్త రికార్డు",
-   "summary": "జేక్ ఫ్రేజర్-మెక్‌గుర్క్ ముప్పై రెండు బంతుల్లోనే సెంచరీ సాధించి, బిబిఎల్ చరిత్రలో అత్యంత వేగంగా శతకం బాదిన ఆటగాడిగా నిలిచాడు. అలాగే టి20 క్రికెట్ చరిత్రలో నాల్గవ వేగవంతమైన సెంచరీ వీరుడిగా రికార్డు సృష్టించాడు.",
-   "fmt": [
-    "t20",
-    "domestic"
-   ],
-   "en": {
-    "title": "Fraser-McGurk smashes record-breaking century in BBL history",
-    "summary": "Jake Fraser-McGurk scored a century in thirty-two balls, setting the record for the fastest hundred in BBL history. He also ranks fourth among the fastest century-makers in all T20 cricket."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1567991.html?ex_cid=OTC-RSS",
-   "time": "2026-12-24T03:53:00+00:00",
-   "orig_title": "Fraser-McGurk smashes 32-ball century, the fastest in BBL history",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/AFL_Grand_Final_2010_on_the_Melbourne_Cricket_Ground.jpg/960px-AFL_Grand_Final_2010_on_the_Melbourne_Cricket_Ground.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:AFL_Grand_Final_2010_on_the_Melbourne_Cricket_Ground.jpg",
-   "credit": "Alexander Sheko / CC BY-SA 2.0, Wikimedia Commons"
   }
  ]
 }
