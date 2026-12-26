@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Globe Telugu News admin</title>
-<meta name="claude:search" content="Admin page for Globe Telugu News where an editor writes short Telugu news stories with a headline, a 60-word summary, category, district, source name and link, and a photo. Editors review collected drafts, reorder stories, start a new 3-hour edition and export the news file for the website. It looks like a simple newsroom content editor in slate navy with cyan accents.">
+<meta name="claude:search" content="Admin page for Globe Telugu News where an editor writes short Telugu news stories with a headline, a 60-word summary, category, district, source name and link, and a photo. Editors review collected drafts, reorder stories, start a new 12-hour edition and export the news file for the website. It looks like a simple newsroom content editor in slate navy with cyan accents.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Mandali&family=Ramabhadra&display=swap" rel="stylesheet">
@@ -146,8 +146,8 @@ $('list').addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!
  persist()});
 document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{tab=b.dataset.t;draw()});
 
-// editions: round to the current 3-hour edition slot (IST)
-const slotNow=()=>{const IST=5.5*36e5,t=new Date(Date.now()+IST);t.setUTCMinutes(0,0,0);t.setUTCHours(Math.floor(t.getUTCHours()/3)*3);return new Date(t-IST).toISOString()};
+// editions: round to the current edition slot, 6 AM or 6 PM (IST)
+const slotNow=()=>{const IST=5.5*36e5,t=new Date(Date.now()+IST);t.setUTCMinutes(0,0,0);t.setUTCHours(Math.floor((t.getUTCHours()-6)/12)*12+6);return new Date(t-IST).toISOString()};
 $('newEd').onclick=()=>{D.updated=slotNow();const cut=Date.now()-48*36e5;const before=D.items.length;D.items=D.items.filter(a=>!a.time||new Date(a.time)>cut);persist();
  toast(`కొత్త ఎడిషన్ · ${before-D.items.length} పాత వార్తలు (48 గంటలు దాటినవి) తీసివేయబడ్డాయి`)};
 $('exp').onclick=()=>{const s=JSON.stringify(D,null,1);const o=$('out');o.value=s;o.style.display='block';

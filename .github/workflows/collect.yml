@@ -1,8 +1,8 @@
-name: Collect news every 3 hours
+name: Collect news every 6 hours
 on:
   schedule:
-    # 100 min before each 3-hourly edition (midnight, 3 AM, ... 9 PM IST); GitHub often starts late
-    - cron: "50 1-23/3 * * *"
+    # 4:20 and 10:20, AM and PM IST: two runs feed each edition (6 AM and 6 PM IST); GitHub often starts late
+    - cron: "50 4,10,16,22 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -17,17 +17,17 @@ jobs:
       - name: Collect drafts
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python3 tools/collect.py --hours 5 --max 12
+        run: python3 tools/collect.py --hours 14 --max 24
       - name: Collect cricket news
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python3 tools/cricket.py --max 4
+        run: python3 tools/cricket.py --max 8
       - name: Save drafts
         run: |
           git config user.name "news-collector"
           git config user.email "actions@users.noreply.github.com"
-          git add drafts.json cricket.json
+          git add drafts.json seen.json cricket.json
           git diff --cached --quiet || git commit -m "Drafts $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase -q || true
           git push
