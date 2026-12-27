@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-27T05:39:44+00:00",
+ "updated": "2026-12-27T11:30:47+00:00",
  "items": [
+  {
+   "id": "c17983710487040",
+   "title": "దక్షిణాఫ్రికా పేసర్ల విజృంభణ, ఇంగ్లండ్ వికెట్లు పతనం",
+   "summary": "రెండో రోజు లంచ్ సమయానికి ఇంగ్లండ్ జట్టు నాలుగు వికెట్లు కోల్పోయి వంద పరుగులు దాటింది. దక్షిణాఫ్రికా పేస్ బౌలర్లు నాలుగు వికెట్లు పడగొట్టి ప్రత్యర్థి జట్టును దెబ్బతీశారు.",
+   "fmt": [
+    "test",
+    "intl"
+   ],
+   "en": {
+    "title": "South Africa seamers strike early as England struggles on day two",
+    "summary": "England lost four wickets and reached over a hundred runs by lunch on the second day. South Africa fast bowlers claimed four wickets to rattle the batting lineup."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568522.html?ex_cid=OTC-RSS",
+   "time": "2026-12-27T10:23:53+00:00",
+   "orig_title": "South Africa's seamers fire back with four-wicket salvo",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Sardar_Patel_Stadium.JPG/960px-Sardar_Patel_Stadium.JPG",
+   "img_link": "https://commons.wikimedia.org/wiki/File:Sardar_Patel_Stadium.JPG",
+   "credit": "Amidtb994 / CC BY 3.0, Wikimedia Commons"
+  },
+  {
+   "id": "c17983710555391",
+   "title": "రవీంద్ర అద్భుత బౌలింగ్: న్యూజిలాండ్‌కు అరుదైన విజయం",
+   "summary": "ఆస్ట్రేలియాతో జరిగిన మ్యాచ్‌లో రవీంద్ర నాలుగు వికెట్లు తీసి జట్టును ముందంజలో నిలిపాడు.",
+   "fmt": [
+    "intl",
+    "test"
+   ],
+   "en": {
+    "title": "Ravindra Shines with Four Wickets to Put New Zealand Ahead",
+    "summary": "Ravindra took four wickets against Australia to put New Zealand ahead on the second day."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568518.html?ex_cid=OTC-RSS",
+   "time": "2026-12-27T09:04:01+00:00",
+   "orig_title": "'Reluctant spinner' Ravindra turning into New Zealand's unlikely weapon",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Melbourne_%28AU%29%2C_View_from_Eureka_Tower%2C_Melbourne_Cricket_Ground_--_2019_--_1450.jpg/960px-Melbourne_%28AU%29%2C_View_from_Eureka_Tower%2C_Melbourne_Cricket_Ground_--_2019_--_1450.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:Melbourne_(AU),_View_from_Eureka_Tower,_Melbourne_Cricket_Ground_--_2019_--_1450.jpg",
+   "credit": "Dietmar Rabich / CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "c17983710628022",
+   "title": "భారత్‌తో జరిగే ఆఖరి టీ20కి చమీరా, ఫెర్నాండో దూరం",
+   "summary": "భారత జాతీయ జట్టుతో జరిగే చివరి టీ20 మ్యాచ్ నుంచి గాయాల కారణంగా దుష్మంత చమీరా, బినুরা ఫెర్నాండో వైదొలిగారు. వీరిద్దరూ ప్రస్తుతం పునరావాస ప్రక్రియలో ఉన్నట్లు శ్రీలంక క్రికెట్ బోర్డు వెల్లడించింది.",
+   "fmt": [
+    "intl",
+    "t20"
+   ],
+   "en": {
+    "title": "Chameera and Fernando ruled out of final T20I against India",
+    "summary": "Dushmantha Chameera and Binura Fernando will miss the final T20I against India due to injuries. Sri Lanka Cricket stated that both players are currently undergoing rehabilitation."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568512.html?ex_cid=OTC-RSS",
+   "time": "2026-12-27T08:11:25+00:00",
+   "orig_title": "Injured Chameera and Fernando ruled out of final T20I against India",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Sydney_Cricket_Ground_%2824509044622%29.jpg/960px-Sydney_Cricket_Ground_%2824509044622%29.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:Sydney_Cricket_Ground_(24509044622).jpg",
+   "credit": "Marc Dalmulder from Hamlyn Terrace, Australia / CC BY 2.0, Wikimedia Commons"
+  },
   {
    "id": "c17983500027260",
    "title": "విజయ్ హజారే ట్రోఫీకి సాయి సుదర్శన్ దూరం",
@@ -657,126 +717,6 @@
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Rajiv_Gandhi_International_Stadium%2C_Uppal.jpg/960px-Rajiv_Gandhi_International_Stadium%2C_Uppal.jpg",
    "img_link": "https://commons.wikimedia.org/wiki/File:Rajiv_Gandhi_International_Stadium,_Uppal.jpg",
    "credit": "iMahesh / CC BY-SA 4.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17981984436950",
-   "title": "కంటి శస్త్రచికిత్స కారణంగా దక్షిణాఫ్రికా పర్యటనకు దూరమైన ఆసా ట్రైబ్",
-   "summary": "కంటి శస్త్రచికిత్స చేయించుకోవడం వల్ల ఆసా ట్రైబ్ దక్షిణాఫ్రికా పర్యటనలో పాల్గొనలేకపోతున్నారు. ఈ విషయాన్ని క్రిక్‌ఇన్ఫో వెల్లడించింది.",
-   "fmt": [
-    "intl",
-    "test"
-   ],
-   "en": {
-    "title": "Asa Tribe misses South Africa tour following eye surgery",
-    "summary": "Asa Tribe will not take part in the South Africa tour after undergoing an eye operation, according to ESPNcricinfo."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1568299.html?ex_cid=OTC-RSS",
-   "time": "2026-12-25T09:24:53+00:00",
-   "orig_title": "Asa Tribe ruled out of South Africa tour after eye operation",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Sardar_Patel_Stadium.JPG/960px-Sardar_Patel_Stadium.JPG",
-   "img_link": "https://commons.wikimedia.org/wiki/File:Sardar_Patel_Stadium.JPG",
-   "credit": "Amidtb994 / CC BY 3.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17983273934027",
-   "title": "బాక్సింగ్ డే టెస్టు ఆస్ట్రేలియా జట్టులో కమిన్స్, హేజిల్‌వుడ్, మర్ఫీ",
-   "summary": "బాక్సింగ్ డే టెస్టు మ్యాచ్ కోసం ఆస్ట్రేలియా జట్టులో కమిన్స్, హేజిల్‌వుడ్, మర్ఫీకి చోటు దక్కింది. గాయపడిన మాట్ రెన్‌షా స్థానంలో జేక్ వెదర్‌హాల్ జట్టులోకి వచ్చారు.",
-   "fmt": [
-    "intl",
-    "test"
-   ],
-   "en": {
-    "title": "Cummins, Hazlewood and Murphy named in Australia Test squad",
-    "summary": "Cummins, Hazlewood, and Murphy have been included in the Australia team for the Boxing Day Test. Jake Weatherald replaces the injured Matt Renshaw."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1568269.html?ex_cid=OTC-RSS",
-   "time": "2026-12-25T09:20:16+00:00",
-   "orig_title": "Cummins, Hazlewood, Murphy in Australia XI for Boxing Day Test",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg/960px-M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:M.A.Chidambaram_Stadium_before_IND_vs_AUS_3rd_ODI_2023.jpg",
-   "credit": "Faheem Hussain / SPORTZPICS for BCCI / CC BY-SA 3.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17981984531501",
-   "title": "ఇంగ్లణ్డ్ పేస్ బలగం ఒకటౌట్టున్నర్: జబ్రా ఆర్చర్",
-   "summary": "ఇంగ్లణ్డ్ ఫాస్ట్ బమ్బల్లర్లో ఒకలైన జబ్రా ఆర్చర్ జట్లో సీనియర్ హోదాన్ని ఆమోదిస్తు, సోవల్ బలాన్ల్స్ తన సుగుణాల్ని ముందుకు తీసుకొల్లున్నానని తెలిపారు.",
-   "fmt": [
-    "intl"
-   ],
-   "en": {
-    "title": "England fast bowling group coming together nicely: Jofra Archer",
-    "summary": "Fast bowler Jofra Archer embraces his senior role within the England squad, noting that the team's quicks are starting to gel while bringing their own distinct attributes."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1568247.html?ex_cid=OTC-RSS",
-   "time": "2026-12-25T09:06:45+00:00",
-   "orig_title": "Archer sees no need to wobble, as England's quicks begin to gel",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Melbourne_%28AU%29%2C_View_from_Eureka_Tower%2C_Melbourne_Cricket_Ground_--_2019_--_1450.jpg/960px-Melbourne_%28AU%29%2C_View_from_Eureka_Tower%2C_Melbourne_Cricket_Ground_--_2019_--_1450.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:Melbourne_(AU),_View_from_Eureka_Tower,_Melbourne_Cricket_Ground_--_2019_--_1450.jpg",
-   "credit": "Dietmar Rabich / CC BY-SA 4.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17981883308870",
-   "title": "ఈ ఏడాది ప్రదర్శనను కొనసాగించడమే మా లక్ష్యం: ఇషాన్ కిషన్",
-   "summary": "ఈ ఏడాది సాధించిన విజయాల స్ఫూర్తిని టీమిండియా ముందుకు తీసుకెళ్తుందని వికెట్ కీపర్ బ్యాటర్ ఇషాన్ కిషన్ తెలిపారు. కఠినమైన పిచ్‌పై బ్యాటింగ్ సవాల్‌ను సానుకూలంగా స్వీకరించినట్లు ఆయన వెల్లడించారు.",
-   "fmt": [
-    "intl",
-    "t20"
-   ],
-   "en": {
-    "title": "Aim is to continue this year's momentum: Ishan Kishan",
-    "summary": "Team India aims to build upon their strong performances this year, according to wicketkeeper-batter Ishan Kishan. He embraced the batting challenge positively on a tricky pitch."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/india-vs-sri-lanka-second-t20-international/article71855922.ece",
-   "time": "2026-12-25T08:36:07+00:00",
-   "orig_title": "IND vs SL T20I series: Aim is to keep building on what we’ve done well this year, says Ishan Kishan",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Sydney_Cricket_Ground_%2824509044622%29.jpg/960px-Sydney_Cricket_Ground_%2824509044622%29.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:Sydney_Cricket_Ground_(24509044622).jpg",
-   "credit": "Marc Dalmulder from Hamlyn Terrace, Australia / CC BY 2.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17981883379311",
-   "title": "ఛాంపియన్స్ ట్రోఫీకి ముందు భారత్-మహిళల టీ20 సిరీస్ కసరత్తు",
-   "summary": "చాంపియన్స్ ట్రోఫీకి సన్నద్ధమయ్యే క్రమంలో భారత మహిళల జట్టు దక్షిణాఫ్రికాతో టీ20 సిరీస్ ఆడనుంది. ఫిబ్రవరి 14 నుంచి 28 వరకు ముంబై, వడోదర వేదికలుగా ఈ మెగా టోర్నీ జరగనుంది.",
-   "fmt": [
-    "intl",
-    "t20",
-    "women"
-   ],
-   "en": {
-    "title": "India women eye T20 series to gear up for Champions Trophy",
-    "summary": "India women's team will play a T20 series against South Africa as preparation for the Champions Trophy. The tournament is scheduled from February 14 to 28 in Mumbai and Vadodara."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/india-women-vs-south-africa-women-first-t20-international-in-benoni/article71855901.ece",
-   "time": "2026-12-25T08:17:49+00:00",
-   "orig_title": "IND-W vs SA-W T20I series: India looks to fine-tune combinations, carry winning momentum",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Melbourne_Cricket_Ground%2C_west_remote_view_20230219_1.jpg/960px-Melbourne_Cricket_Ground%2C_west_remote_view_20230219_1.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:Melbourne_Cricket_Ground,_west_remote_view_20230219_1.jpg",
-   "credit": "DXR / CC BY-SA 4.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17981883468542",
-   "title": "സൂപ്പർസ്‌പോർട്ട് പാർക്കിൽ ദക്ഷിണാഫ്രിക്കയെ നേരിടാൻ ഇംഗ്ലണ്ട് ഒരുങ്ങുന്നു",
-   "summary": "സൂപ്പർസ്‌പോർട്ട് പാർക്കിൽ നടക്കുന്ന ടെസ്റ്റ് മത്സരത്തിൽ ദക്ഷിണാഫ്രിക്കയെ നേരിടാൻ ഇംഗ്ലണ്ട് ടീം തയ്യാറെടുക്കുന്നു. ഈ സ്റ്റേഡിയത്തിൽ ദക്ഷിണാഫ്രിക്ക മികച്ച വിജയ റെക്കോർഡ് സ്വന്തമാക്കിയിട്ടുണ്ട്.",
-   "fmt": [
-    "intl",
-    "test"
-   ],
-   "en": {
-    "title": "England prepares to face South Africa at SuperSport Park",
-    "summary": "England is set to face South Africa in an upcoming Test match at SuperSport Park. South Africa holds an impressive record at this venue, having secured numerous victories in the past."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1568062.html?ex_cid=OTC-RSS",
-   "time": "2026-12-25T08:03:13+00:00",
-   "orig_title": "Can upbeat England breach South Africa's fortress?",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Sydney_Cricket_Ground%2C_during_the_2017-18_Ashes.jpg/960px-Sydney_Cricket_Ground%2C_during_the_2017-18_Ashes.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:Sydney_Cricket_Ground,_during_the_2017-18_Ashes.jpg",
-   "credit": "www.davidmolloyphotography.com / CC BY 2.0, Wikimedia Commons"
   }
  ]
 }
