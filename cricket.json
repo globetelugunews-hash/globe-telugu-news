@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-28T17:51:04+00:00",
+ "updated": "2026-12-28T23:36:21+00:00",
  "items": [
+  {
+   "id": "c17985009830630",
+   "title": "గాబ్బా పోరులో గెలిచిన హీట్, జాన్సన్ మరియు జాకబ్స్ మెరుపులు",
+   "summary": "గాబ్బాలో జరిగిన ఉత్కంఠభరిత పోరులో హీట్ జట్టు విజయం సాధించింది. జాన్సన్, జాకబ్స్ అద్భుతమైన ప్రదర్శన కనబరిచారు. స్ట్రైకర్స్ తరఫున చాప్‌మన్ అద్భుత ఇన్నింగ్స్ ఆడినప్పటికీ, ఆఖరి ఓవర్లో కరన్ ఒత్తిడిని తట్టుకుని విజయాన్ని అందించాడు.",
+   "fmt": [
+    "t20",
+    "domestic"
+   ],
+   "en": {
+    "title": "Johnson and Jacobs star as Heat win thriller at Gabba",
+    "summary": "Heat secured a thrilling victory at the Gabba powered by standout performances from Johnson and Jacobs. Despite a brilliant knock by Chapman for the Strikers, Curran held his nerve in the final over to seal the win."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568692.html?ex_cid=OTC-RSS",
+   "time": "2026-12-28T22:15:39+00:00",
+   "orig_title": "Johnson and Jacobs star for Heat in Gabba thriller",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Barsapara_Cricket_Stadium_match_under_floodlights.jpg/960px-Barsapara_Cricket_Stadium_match_under_floodlights.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:Barsapara_Cricket_Stadium_match_under_floodlights.jpg",
+   "credit": "Javs1233 / CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "c17985009898491",
+   "title": "శ్రీలంకపై సిరీస్‌ క్లీన్‌స్వీప్‌ చేసిన భారత జట్టు",
+   "summary": "శ్రీలంకతో జరిగిన సిరీస్‌ను భారత్ మూడు సున్నా తేడాతో కైవసం చేసుకుంది. ఈ సిరీస్ విజయంతో ఓపెనర్లు సూర్యవంశీ, అభిషేక్ అద్భుత ప్రదర్శన చేయగా, బౌలర్లలో అక్షర్ రాణించారు.",
+   "fmt": [
+    "intl",
+    "t20"
+   ],
+   "en": {
+    "title": "Team India completes series whitewash against Sri Lanka",
+    "summary": "India triumphed three-nil in the series against Sri Lanka. Openers Sooryavanshi and Abhishek delivered strong performances, while Axar stood out as the top bowler."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/team-india-showcases-its-firepower-in-whitewash/article71866048.ece",
+   "time": "2026-12-28T22:05:03+00:00",
+   "orig_title": "Team India showcases its firepower in whitewash",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Eden_Garden_Stadium_Kolkata_MB01.jpg/960px-Eden_Garden_Stadium_Kolkata_MB01.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:Eden_Garden_Stadium_Kolkata_MB01.jpg",
+   "credit": "Marajozkee / CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "c17985009968152",
+   "title": "ఇంగ్లాండ్‌తో రెండో టెస్టు: బెడింగ్‌హామ్ అద్భుత శతకం, సౌతాఫ్రికా ఆధిక్యం",
+   "summary": "ఇంగ్లాండ్‌తో జరుగుతున్న రెండో టెస్టులో సౌతాఫ్రికా జట్టు రెండో ఇన్నింగ్స్‌లో తొమ్మిది వికెట్ల నష్టానికి నాలుగు వందల ఐదు పరుగులు చేసింది. బెడింగ్‌హామ్ నూట ఎనభై రెండు పరుగులు సాధించగా, జట్టు ఆధిక్యం మూడు వందల ఎనభై ఐదుకు చేరింది.",
+   "fmt": [
+    "intl",
+    "test"
+   ],
+   "en": {
+    "title": "Second Test: Bedingham scores 182 as South Africa command strong lead against England",
+    "summary": "South Africa reached four hundred and five for nine in their second innings against England, securing a lead of three hundred and eighty-five runs thanks to Bedingham's knock of one hundred and eighty-two."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/bedingham-hits-182-as-south-africa-dominate-2nd-test-against-england/article71866388.ece",
+   "time": "2026-12-28T17:33:47+00:00",
+   "orig_title": "Bedingham hits 182 as South Africa dominate 2nd Test against England",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Dharamshala_Cricket_Stadium_Landscape.jpg/960px-Dharamshala_Cricket_Stadium_Landscape.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:Dharamshala_Cricket_Stadium_Landscape.jpg",
+   "credit": "TheSereneRebel / CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "c17985010038983",
+   "title": "బ్లంండెల్ సెంచరీతో మూడో ఆస్ట్రేలియా టెస్టులో పట్టు బిగించిన న్యూజిలాండ్",
+   "summary": "మెల్‌బోర్న్ క్రికెట్ మైదానంలో ఆస్ట్రేలియాతో జరుగుతున్న మూడో టెస్టులో న్యూజిలాండ్ మొదటి రోజు ఆట ముగిసేసరికి ఏడు వికెట్ల నష్టానికి 346 పరుగులు చేసింది. సెంచరీ సాధించిన బ్లంండెల్ అజేయంగా నిలిచాడు.",
+   "fmt": [
+    "test",
+    "intl"
+   ],
+   "en": {
+    "title": "Blundell's Century Puts New Zealand in Control of Third Test Against Australia",
+    "summary": "New Zealand reached 346 for seven at stumps on the opening day of the third Test against Australia at the Melbourne Cricket Ground, propelled by an unbeaten century from Blundell."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/blundell-century-puts-new-zealand-in-charge-of-third-australia-test/article71866385.ece",
+   "time": "2026-12-28T17:31:09+00:00",
+   "orig_title": "Blundell century puts New Zealand in charge of third Australia Test",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Sher-e-Bangla_National_Cricket_Stadium_at_night.jpg/960px-Sher-e-Bangla_National_Cricket_Stadium_at_night.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:Sher-e-Bangla_National_Cricket_Stadium_at_night.jpg",
+   "credit": "Xkalponik / CC BY-SA 4.0, Wikimedia Commons"
+  },
   {
    "id": "c17984802722900",
    "title": "రైచందానీ తన విజయాలపై మాత్రమే ఆధారపడటం లేదు",
@@ -162,6 +242,65 @@
    "credit": "BCCI/Sportzpics / CC BY-SA 3.0, Wikimedia Commons"
   },
   {
+   "id": "c17985010110864",
+   "title": "విజయ్ హజారే ట్రోఫీ గ్రూప్ ఎ లో రెండు బెర్త్‌ల కోసం నాలుగు జట్ల మధ్య హోరాహోరీ పోరు.",
+   "summary": "విజయ్ హజారే ట్రోఫీ గ్రూప్ ఎ లీగ్ దశ చివరి రోజున విదర్భ, తమిళనాడు జట్లు తలపడుతుండగా, బరోడా జట్టు ఆంధ్రతో పోటీ పడనుంది. నెట్ రన్ రేట్ ఆధారంగా హర్ష్ సారథ్యంలోని డిఫెండింగ్ ఛాంపియన్ జట్టు పట్టికలో అగ్రస్థానంలో కొనసాగుతోంది.",
+   "fmt": [
+    "domestic"
+   ],
+   "en": {
+    "title": "Four teams battle for two qualifying spots in Vijay Hazare Trophy Group A",
+    "summary": "Vidarbha faces Tamil Nadu and Baroda plays Andhra on the final day of the league stage in Group A. The defending champion led by Harsh tops the table based on Net Run Rate."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/hazare-trophy-four-teams-in-the-race-for-two-qualifying-spots-in-group-a/article71865325.ece",
+   "time": "2026-12-28T13:19:25+00:00",
+   "orig_title": "Hazare Trophy: Four teams in the race for two qualifying spots in Group A",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/AFL_Grand_Final_2010_on_the_Melbourne_Cricket_Ground.jpg/960px-AFL_Grand_Final_2010_on_the_Melbourne_Cricket_Ground.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:AFL_Grand_Final_2010_on_the_Melbourne_Cricket_Ground.jpg",
+   "credit": "Alexander Sheko / CC BY-SA 2.0, Wikimedia Commons"
+  },
+  {
+   "id": "c17985010181195",
+   "title": "ఇంగ్లాండ్ వన్డే సిరీస్‌కు పూర్తి స్థాయి సౌతాఫ్రికా జట్టు ప్రకటన, మిల్లర్ రీఎంట్రీ",
+   "summary": "ఇంగ్లాండ్ వన్డేల కోసం పూర్తి స్థాయి సౌతాఫ్రికా జట్టును ప్రకటించారు. డేవిడ్ మిల్లర్ జట్టులోకి తిరిగి వచ్చాడు. ఫామ్ లేమి కారణంగా డెవాల్డ్ బ్రెవిస్ చోటు కోల్పోగా, లూహాన్-డ్రె ప్రిటోరియస్ వేలి గాయం కారణంగా దూరమయ్యాడు.",
+   "fmt": [
+    "intl",
+    "odi"
+   ],
+   "en": {
+    "title": "Miller returns to full-strength South Africa squad for England ODIs",
+    "summary": "South Africa announced a full-strength squad for the England ODI series, featuring David Miller's return. Dewald Brevis missed out due to form, while Lhuan-dre Pretorius is sidelined with a thumb fracture."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568664.html?ex_cid=OTC-RSS",
+   "time": "2026-12-28T13:05:13+00:00",
+   "orig_title": "Miller returns to full-strength South Africa squad for England ODIs",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/GandM_Flare_DXM_bat-Purist_156g_ball.jpg/960px-GandM_Flare_DXM_bat-Purist_156g_ball.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:GandM_Flare_DXM_bat-Purist_156g_ball.jpg",
+   "credit": "Marie-Lan Nguyen / CC BY 2.5, Wikimedia Commons"
+  },
+  {
+   "id": "c17985010253056",
+   "title": "హెన్నిగ్, ఫ్రేజర్-మెక్‌గుర్క్, బెయిర్‌స్టో రాణించడంతో హరికేన్స్ జట్టుకు మరో ఓటమి",
+   "summary": "హెన్నిగ్, ఫ్రేజర్-మెక్‌గుర్క్, బెయిర్‌స్టోల ప్రదర్శనతో రెనెగేడ్స్ జట్టు విజయం సాధించింది. హరికేన్స్ తరఫున షై హోప్ 74 పరుగులు చేసినప్పటికీ జట్టు మరోసారి ఓటమిని చవిచూడాల్సి వచ్చింది.",
+   "fmt": [
+    "t20",
+    "domestic"
+   ],
+   "en": {
+    "title": "Hennig, Fraser-McGurk and Bairstow lead Renegades to victory against winless Hurricanes",
+    "summary": "Hennig, Fraser-McGurk and Bairstow helped secure a win for Renegades. Shai Hope scored 74 runs for Hurricanes, but the team suffered another defeat."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568340.html?ex_cid=OTC-RSS",
+   "time": "2026-12-28T12:34:21+00:00",
+   "orig_title": "Hennig, Fraser-McGurk, Bairstow keep Hurricanes winless",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/A_Modern_Cricket_Bat.jpg/960px-A_Modern_Cricket_Bat.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:A_Modern_Cricket_Bat.jpg",
+   "credit": "Arv94 / CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
    "id": "c17984581397050",
    "title": "సౌతాఫ్రికా జట్టుకు బెడింగ్హామ్ సెంచరీ జోరు",
    "summary": "బెడింగ్హామ్ అజేయ శతకంతో పాటు కెప్టెన్ బవువాతో కలిసి నెలకొల్పిన అజేయ భాగస్వామ్యంతో సౌతాఫ్రికా పటిష్ట స్థితికి చేరుకుంది. దీంతో ప్రత్యర్థి ఇంగ్లాండ్ జట్టు తీవ్ర పోరాటం చేయాల్సిన పరిస్థితి ఏర్పడింది.",
@@ -220,6 +359,25 @@
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Sydney_Cricket_Ground%2C_during_the_2017-18_Ashes.jpg/960px-Sydney_Cricket_Ground%2C_during_the_2017-18_Ashes.jpg",
    "img_link": "https://commons.wikimedia.org/wiki/File:Sydney_Cricket_Ground,_during_the_2017-18_Ashes.jpg",
    "credit": "www.davidmolloyphotography.com / CC BY 2.0, Wikimedia Commons"
+  },
+  {
+   "id": "c17985010322747",
+   "title": "విశాఖ క్రికెటర్ రికీ భুই పై భారీ ఆశలు",
+   "summary": "విశాఖ నగరానికి చెందిన క్రికెటర్ రికీ భুই తన ప్రదర్శనతో అందరి దృష్టిని ఆకర్షించాలని మరియు మంచి ఫలితాలు సాధించాలని గట్టి పట్టుదలతో ఎదురుచూస్తున్నాడు.",
+   "fmt": [
+    "domestic"
+   ],
+   "en": {
+    "title": "Vizag cricketer Ricky Bhui aims to make a strong impact",
+    "summary": "Ricky Bhui, a cricketer from Visakhapatnam, is eagerly hoping to deliver an impressive performance and make a significant mark in the sport."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/features/metroplus/vizags-ricky-bhui-hopes-to-make-a-splash/article59835400.ece",
+   "time": "2026-12-28T07:36:30+00:00",
+   "orig_title": "Vizag’s Ricky Bhui hopes to make a splash",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Lords-Cricket-Ground-Pavilion-06-08-2017.jpg/960px-Lords-Cricket-Ground-Pavilion-06-08-2017.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:Lords-Cricket-Ground-Pavilion-06-08-2017.jpg",
+   "credit": "Yorkspotter / CC BY-SA 4.0, Wikimedia Commons"
   },
   {
    "id": "c17984370055280",
@@ -634,167 +792,6 @@
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Sydney_Cricket_Ground_%2824509044622%29.jpg/960px-Sydney_Cricket_Ground_%2824509044622%29.jpg",
    "img_link": "https://commons.wikimedia.org/wiki/File:Sydney_Cricket_Ground_(24509044622).jpg",
    "credit": "Marc Dalmulder from Hamlyn Terrace, Australia / CC BY 2.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17983500027260",
-   "title": "విజయ్ హజారే ట్రోఫీకి సాయి సుదర్శన్ దూరం",
-   "summary": "గాయం కారణంగా తమిళనాడు ఆటగాడు బి సాయి సుదర్శన్ విజయ్ హజారే ట్రోఫీ చివరి రెండు లీగ్ మ్యాచ్‌లకు దూరమయ్యాడు. అతని గైర్హాజరీలో తమిళనాడు జట్టుకు సి ఆండ్రే సిద్ధార్థ్ నాయకత్వం వహించనున్నాడు.",
-   "fmt": [
-    "domestic"
-   ],
-   "en": {
-    "title": "Sai Sudharsan to miss Vijay Hazare Trophy games",
-    "summary": "Injured player B Sai Sudharsan will not play Tamil Nadu's final two league matches in the Vijay Hazare Trophy. C Andre Siddarth will captain the team in his absence."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1568431.html?ex_cid=OTC-RSS",
-   "time": "2026-12-27T05:10:06+00:00",
-   "orig_title": "Vijay Hazare Trophy: Injured Sai Sudharsan to miss last two league games for Tamil Nadu",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/AFL_Grand_Final_2010_on_the_Melbourne_Cricket_Ground.jpg/960px-AFL_Grand_Final_2010_on_the_Melbourne_Cricket_Ground.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:AFL_Grand_Final_2010_on_the_Melbourne_Cricket_Ground.jpg",
-   "credit": "Alexander Sheko / CC BY-SA 2.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17983500097271",
-   "title": "రవీంద్ర అద్భుత బౌలింగ్, న్యూజిలాండ్ జట్టు ఆధిక్యంలోకి",
-   "summary": "రవీంద్ర నాలుగు వికెట్లు తీయడంతో న్యూజిలాండ్ జట్టు ఆధిక్యంలో నిలిచింది. కమ్మిన్స్ అర్ధ శతకం సాధించాడు. తేనీటి విరామానికి ముందు టామ్ లాథమ్, డెవాన్ కాన్వే క్లిష్టమైన సమయాన్ని విజయవంతంగా దాటారు.",
-   "fmt": [
-    "intl",
-    "test"
-   ],
-   "en": {
-    "title": "Ravindra's stellar spell puts New Zealand ahead as Cummins hits fifty",
-    "summary": "Ravindra claimed four wickets to put New Zealand in control. Cummins scored a fifty. Openers Tom Latham and Devon Conway successfully navigated a challenging phase before tea."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1568415.html?ex_cid=OTC-RSS",
-   "time": "2026-12-27T04:50:26+00:00",
-   "orig_title": "Ravindra four-for puts New Zealand in control after Cummins' fighting fifty",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/GandM_Flare_DXM_bat-Purist_156g_ball.jpg/960px-GandM_Flare_DXM_bat-Purist_156g_ball.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:GandM_Flare_DXM_bat-Purist_156g_ball.jpg",
-   "credit": "Marie-Lan Nguyen / CC BY 2.5, Wikimedia Commons"
-  },
-  {
-   "id": "c17983500322862",
-   "title": "సిడ్నీ గ్రౌండ్ లో ఫీల్డింగ్ చేస్తూ గాయపడిన చోహన్",
-   "summary": " బ్రిస్బేన్ హీట్ తో జరిగిన మ్యాచ్ లో లాచ్లాన్ షా తో ఢీకొనడంతో లెగ్ స్పిన్నర్ చోహన్ ముఖానికి తీవ్ర గాయమైంది. దీనివల్ల ఆయన ముఖానికి శస్త్రచికిత్స చేయించుకోనున్నారు.",
-   "fmt": [
-    "t20",
-    "domestic"
-   ],
-   "en": {
-    "title": "Spinner Chohan set for surgery following outfield collision",
-    "summary": "Legspinner Chohan suffered a facial fracture after colliding with Lachlan Shaw during a match against Brisbane Heat. He will now undergo surgery for the injury."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1568414.html?ex_cid=OTC-RSS",
-   "time": "2026-12-27T00:39:07+00:00",
-   "orig_title": "Chohan to undergo surgery after SCG outfield collision",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/A_Modern_Cricket_Bat.jpg/960px-A_Modern_Cricket_Bat.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:A_Modern_Cricket_Bat.jpg",
-   "credit": "Arv94 / CC BY-SA 4.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17983273021670",
-   "title": "పెర్త్ స్కార్చర్స్‌పై మెల్‌బోర్న్ స్టార్స్ అద్భుత విజయం",
-   "summary": "మాజీ జట్టుపై అలెన్ అద్భుత ప్రదర్శనతో మెల్‌బోర్న్ స్టార్స్ సంచలన విజయం సాధించింది. ఈ మ్యాచ్‌లో క్రెయిగ్ ఓవర్టన్ బౌండరీ వద్ద అద్భుతమైన క్యాచ్‌తో ఆకట్టుకున్నాడు.",
-   "fmt": [
-    "t20",
-    "domestic"
-   ],
-   "en": {
-    "title": "Melbourne Stars secure upset victory against Perth Scorchers",
-    "summary": "Melbourne Stars claimed an upset win as Allen starred against his former team. During the match, Craig Overton took a remarkable catch near the boundary."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1568406.html?ex_cid=OTC-RSS",
-   "time": "2026-12-26T22:19:00+00:00",
-   "orig_title": "Allen stars against former team to topple Perth Scorchers",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Barsapara_Cricket_Stadium_match_under_floodlights.jpg/960px-Barsapara_Cricket_Stadium_match_under_floodlights.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:Barsapara_Cricket_Stadium_match_under_floodlights.jpg",
-   "credit": "Javs1233 / CC BY-SA 4.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17984582332453",
-   "title": "కైల్ జేమిసన్ పునరాగమనంపై మాట్ హెన్రీ ప్రశంసలు",
-   "summary": "రెండు సంవత్సరాల విరామం తర్వాత టెస్ట్ క్రికెట్ లోకి పునరాగమనం చేసిన కైల్ జేమిసన్ ప్రయాణంపై మాట్ హెన్రీ మాట్లాడారు. ఈ మైలురాయి జేమిసన్ వ్యక్తిత్వానికి, పట్టుదలకు నిదర్శనమని పేర్కొన్నారు.",
-   "fmt": [
-    "test",
-    "intl"
-   ],
-   "en": {
-    "title": "Matt Henry praises Kyle Jamieson's remarkable Test cricket return",
-    "summary": "Matt Henry discussed Kyle Jamieson's return to Test cricket after a two-year absence, stating that this milestone reflects his character, resilience, and strong work ethic."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1568349.html?ex_cid=OTC-RSS",
-   "time": "2026-12-26T22:18:10+00:00",
-   "orig_title": "Milestone a testament to Jamieson's 'character, resilience, work ethic'",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Lords-Cricket-Ground-Pavilion-06-08-2017.jpg/960px-Lords-Cricket-Ground-Pavilion-06-08-2017.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:Lords-Cricket-Ground-Pavilion-06-08-2017.jpg",
-   "credit": "Yorkspotter / CC BY-SA 4.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17983273260561",
-   "title": "సౌతాఫ్రికాపై తొలి టీ20లో భారత్ విజయం, మెరిసిన షఫాలి",
-   "summary": "మొదటి టీ20లో సౌతాఫ్రికా మహిళల జట్టుపై భారత్ ఐదు వికెట్ల తేడాతో గెలిచింది. ఈ మ్యాచ్‌లో షఫాలి వర్మ అద్భుతమైన బ్యాటింగ్‌తో జట్టును విజయతీరాలకు చేర్చింది.",
-   "fmt": [
-    "t20",
-    "intl",
-    "women"
-   ],
-   "en": {
-    "title": "Shafali Shines as India Beats South Africa in First T20I",
-    "summary": "India secured a five-wicket victory against the South African women's team in the opening T20I match, driven by a strong batting performance from Shafali."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/saw-vs-indw-1st-t20i-shafali-powers-india-to-five-wicket-win-in-series-opener/article71860236.ece",
-   "time": "2026-12-26T20:00:52+00:00",
-   "orig_title": "SAW vs INDW 1st T20I: Shafali powers India to five-wicket win in series opener",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Eden_Garden_Stadium_Kolkata_MB01.jpg/960px-Eden_Garden_Stadium_Kolkata_MB01.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:Eden_Garden_Stadium_Kolkata_MB01.jpg",
-   "credit": "Marajozkee / CC BY-SA 4.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17983273352952",
-   "title": "దక్షిణాఫ్రికాపై భారత్ విజయం, సిరీస్‌లో ఆధిక్యం",
-   "summary": "రేణుక సింగ్ రెండు వికెట్లు తీయగా, షెఫాలి వర్మ మరియు రిచా ఘోష్ రాణించడంతో దక్షిణాఫ్రికాపై భారత్ విజయం సాధించి సిరీస్‌లో ముందంజలో నిలిచింది.",
-   "fmt": [
-    "intl",
-    "odi",
-    "women"
-   ],
-   "en": {
-    "title": "India defeats South Africa to take series lead",
-    "summary": "Renuka Singh took two wickets while Shafali Verma and Richa Ghosh starred as India defeated South Africa to secure a series lead."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1568405.html?ex_cid=OTC-RSS",
-   "time": "2026-12-26T19:50:26+00:00",
-   "orig_title": "Shafali Verma, Richa Ghosh power India to 1-0",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Dharamshala_Cricket_Stadium_Landscape.jpg/960px-Dharamshala_Cricket_Stadium_Landscape.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:Dharamshala_Cricket_Stadium_Landscape.jpg",
-   "credit": "TheSereneRebel / CC BY-SA 4.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17983273423583",
-   "title": "ఇంగ్లాండ్‌తో రెండో టెస్టు: బావుమా 84 పరుగులు, పైచేయి సాధించిన ఇంగ్లాండ్ బౌలర్లు",
-   "summary": "రెండో టెస్టు మ్యాచ్‌లో బావుమా 84 పరుగులు చేసినప్పటికీ, ఇంగ్లాండ్ బౌలర్లు అద్భుతంగా రాణించి పైచేయి సాధించారు. ఆట ముగిసే సమయానికి ఇంగ్లాండ్ జట్టు వికెట్ నష్టపోకుండా ఎనిమిది పరుగులు చేసింది.",
-   "fmt": [
-    "intl",
-    "test"
-   ],
-   "en": {
-    "title": "Second Test: Bavuma scores 84 as England bowlers dominate",
-    "summary": "Despite Bavuma scoring 84 runs in the second Test match, England bowlers performed strongly to stay on top. At stumps, England reached eight runs without losing any wickets."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/bavuma-hits-84-but-england-bowlers-on-top-in-second-test/article71860163.ece",
-   "time": "2026-12-26T18:06:28+00:00",
-   "orig_title": "Bavuma hits 84 but England bowlers on top in second Test",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Sher-e-Bangla_National_Cricket_Stadium_at_night.jpg/960px-Sher-e-Bangla_National_Cricket_Stadium_at_night.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:Sher-e-Bangla_National_Cricket_Stadium_at_night.jpg",
-   "credit": "Xkalponik / CC BY-SA 4.0, Wikimedia Commons"
   }
  ]
 }
