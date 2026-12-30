@@ -1,6 +1,168 @@
 {
- "updated": "2026-12-30T05:57:03+00:00",
+ "updated": "2026-12-30T11:43:27+00:00",
  "items": [
+  {
+   "id": "c17986310102580",
+   "title": "అన్ರಿక్ నోర్జ్ లయను కనుగొన్న సౌతాఫ్రికా",
+   "summary": "సౌతాఫ్రికా ఆటగాడు అన్రిక్ నోర్జ్ తాను లయను అందుకున్నానని, కేప్ టౌన్ మ్యాచ్‌లో ఆడేందుకు సిద్ధంగా ఉన్నానని తెలిపాడు.",
+   "fmt": [
+    "intl",
+    "test"
+   ],
+   "en": {
+    "title": "South Africa's Anrich Nortje finds his rhythm",
+    "summary": "South Africa player Anrich Nortje stated that he feels good and is ready to play in Cape Town."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568865.html?ex_cid=OTC-RSS",
+   "time": "2026-12-30T11:07:42+00:00",
+   "orig_title": "'Momentum's a funny thing': Nortje finds rhythm as South Africa find their edge",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Barsapara_Cricket_Stadium_match_under_floodlights.jpg/960px-Barsapara_Cricket_Stadium_match_under_floodlights.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:Barsapara_Cricket_Stadium_match_under_floodlights.jpg",
+   "credit": "Javs1233 / CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "c17986310327121",
+   "title": "ఆంధ్ర క్వార్టర్స్‌లోకి ప్రవేశం, తమిళనాడు టోర్నీ నుంచి నిష్క్రమణ",
+   "summary": "ఆంధ్ర జట్టు క్వార్టర్ ఫైనల్స్‌కు చేరుకోగా, తమిళనాడు జట్టు టోర్నీ నుంచి వెనుదిరిగింది. అలాగే జైస్వాల్ సెంచరీతో ముంబై జట్టు విజయం సాధించింది.",
+   "fmt": [
+    "domestic"
+   ],
+   "en": {
+    "title": "Andhra reaches quarters as Tamil Nadu exits the tournament",
+    "summary": "Andhra advanced to the quarter-finals while Tamil Nadu bowed out of the tournament. Meanwhile, Jaiswal's century powered Mumbai."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568850.html?ex_cid=OTC-RSS",
+   "time": "2026-12-30T10:37:08+00:00",
+   "orig_title": "Andhra storm into quarters as TN bow out; Jaiswal ton powers Mumbai",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Melbourne_%28AU%29%2C_View_from_Eureka_Tower%2C_Melbourne_Cricket_Ground_--_2019_--_1450.jpg/960px-Melbourne_%28AU%29%2C_View_from_Eureka_Tower%2C_Melbourne_Cricket_Ground_--_2019_--_1450.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:Melbourne_(AU),_View_from_Eureka_Tower,_Melbourne_Cricket_Ground_--_2019_--_1450.jpg",
+   "credit": "Dietmar Rabich / CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "c17986310398802",
+   "title": "సిడ్నీ టెస్ట్ రేసులో స్టార్క్, రెన్షా",
+   "summary": "భారత్ తో సిరీస్ కోసం మిచెల్ స్టార్క్ మరియు మాట్ రెన్షా సిడ్నీ టెస్ట్ బరిలో దిగే అవకాశం ఉంది.",
+   "fmt": [
+    "intl",
+    "test",
+    "domestic"
+   ],
+   "en": {
+    "title": "Starc and Renshaw on track for Sydney Test selection",
+    "summary": "Mitchell Starc and Matt Renshaw are on track for selection as the team prepares for the upcoming Test matches."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568868.html?ex_cid=OTC-RSS",
+   "time": "2026-12-30T10:36:52+00:00",
+   "orig_title": "Starc, Renshaw 'on track' for Sydney as selection calls for India loom",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Sydney_Cricket_Ground_%2824509044622%29.jpg/960px-Sydney_Cricket_Ground_%2824509044622%29.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:Sydney_Cricket_Ground_(24509044622).jpg",
+   "credit": "Marc Dalmulder from Hamlyn Terrace, Australia / CC BY 2.0, Wikimedia Commons"
+  },
+  {
+   "id": "c17986310468663",
+   "title": "ఐర్లాండ్ బ్యాటర్ స్టోకెల్ డోపింగ్ నిషేధం పూర్తి",
+   "summary": "Ireland batsman Stokell has completed his two-month retroactive ban following a positive test for canrenone, clearing him to resume his career.",
+   "fmt": [
+    "intl"
+   ],
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568845.html?ex_cid=OTC-RSS",
+   "time": "2026-12-30T09:44:53+00:00",
+   "orig_title": "Stokell free to resume career as doping suspension ends",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Melbourne_Cricket_Ground%2C_west_remote_view_20230219_1.jpg/960px-Melbourne_Cricket_Ground%2C_west_remote_view_20230219_1.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:Melbourne_Cricket_Ground,_west_remote_view_20230219_1.jpg",
+   "credit": "DXR / CC BY-SA 4.0, Wikimedia Commons",
+   "en": {
+    "title": "Ireland batsman Stokell completes doping ban",
+    "summary": "Ireland batsman Stokell has completed his two-month retroactive ban following a positive test for canrenone, clearing him to resume his career."
+   }
+  },
+  {
+   "id": "c17986310693104",
+   "title": "న్యూజిలాండ్ వన్డేల నుంచి వనిందు హసరంగా, మహీష్ తీక్షణ ఔట్",
+   "summary": "న్యూజిలాండ్‌తో జరిగే వన్డే సిరీస్ కోసం శ్రీలంక జట్టులో వనిందు హసరంగా, మహీష్ తీక్షణలకు చోటు దక్కలేదు. మహమ్మద్ షిరాజ్ మళ్లీ జట్టులోకి వచ్చాడు.",
+   "fmt": [
+    "odi",
+    "intl"
+   ],
+   "en": {
+    "title": "Wanindu Hasaranga and Maheesh Theekshana left out for New Zealand ODIs",
+    "summary": "Wanindu Hasaranga and Maheesh Theekshana have been dropped from the Sri Lanka squad for the ODI series against New Zealand. Mohamed Shiraz has received a recall."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568862.html?ex_cid=OTC-RSS",
+   "time": "2026-12-30T09:14:05+00:00",
+   "orig_title": "Sri Lanka drop Hasaranga and Theekshana for New Zealand ODIs",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/AFL_Grand_Final_2010_on_the_Melbourne_Cricket_Ground.jpg/960px-AFL_Grand_Final_2010_on_the_Melbourne_Cricket_Ground.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:AFL_Grand_Final_2010_on_the_Melbourne_Cricket_Ground.jpg",
+   "credit": "Alexander Sheko / CC BY-SA 2.0, Wikimedia Commons"
+  },
+  {
+   "id": "c17986310764095",
+   "title": "రిటైర్మెంట్ వార్తలను కొట్టిపారేసిన స్మిత్, ఎంసీజీ ఆతిథ్యంపై సందిగ్ధత",
+   "summary": "రిటైర్మెంట్ వస్తున్న వదంతులు తనకు కొత్తగా ఉన్నాయని స్మిత్ స్పష్టం చేశారు. అయితే మార్చిలో జరిగే 150వ టెస్ట్ మ్యాచ్‌లో తాను ఆడటంపై మాత్రం ఆయన స్పష్టత ఇవ్వలేదు.",
+   "fmt": [
+    "test",
+    "intl"
+   ],
+   "en": {
+    "title": "Smith dismisses retirement rumors and remains unsure about MCG appearance",
+    "summary": "Smith stated that retirement rumors are new to him. However, he expressed uncertainty regarding his participation in the 150th Test match scheduled for March."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568835.html?ex_cid=OTC-RSS",
+   "time": "2026-12-30T09:04:57+00:00",
+   "orig_title": "'News to me' - Smith quashes retirement rumours but unsure about MCG return",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/GandM_Flare_DXM_bat-Purist_156g_ball.jpg/960px-GandM_Flare_DXM_bat-Purist_156g_ball.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:GandM_Flare_DXM_bat-Purist_156g_ball.jpg",
+   "credit": "Marie-Lan Nguyen / CC BY 2.5, Wikimedia Commons"
+  },
+  {
+   "id": "c17986310862676",
+   "title": "బాక్సింగ్ డే టెస్టులో వరుణుడి ప్రభావంపై లాథమ్ ఆవేదన",
+   "summary": "వర్షం కారణంగా బాక్సింగ్ డే టెస్టు ముగియడంతో వరుణుడు ఆటంకం కలిగించాడని లాథమ్ తెలిపారు. అద్భుతమైన ముగింపునకు అవకాశం ఉండేదని కమిన్స్ పేర్కొన్నారు.",
+   "fmt": [
+    "intl",
+    "test"
+   ],
+   "en": {
+    "title": "Latham laments weather interference in Boxing Day Test",
+    "summary": "Latham stated that weather disrupted the Boxing Day Test match. Cummins insisted that Australia also had an opportunity before rain ended the game."
+   },
+   "src": "ESPNcricinfo",
+   "link": "https://www.cricinfo.com/ci/content/story/1568855.html?ex_cid=OTC-RSS",
+   "time": "2026-12-30T07:46:47+00:00",
+   "orig_title": "Latham: 'Unfortunately mother nature got in the way'",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/A_Modern_Cricket_Bat.jpg/960px-A_Modern_Cricket_Bat.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:A_Modern_Cricket_Bat.jpg",
+   "credit": "Arv94 / CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "c17986310934587",
+   "title": "2026లో మహిళా క్రికెట్: అద్భుత విజయాలు మరియు విశేష ప్రదర్శనలు",
+   "summary": "రెండు వేల ఇరవై ఆరవ సంవత్సరంలో మహిళా క్రికెట్ రంగంలో అద్భుత విజయాలు, మార్పులు మరియు అసాధారణ ఆటతీరు నమోదు కానున్నాయని సమాచారం.",
+   "fmt": [
+    "intl",
+    "t20",
+    "odi",
+    "test",
+    "women"
+   ],
+   "en": {
+    "title": "Women's Cricket in 2026: Triumphs, Transitions and Trailblazing Performances",
+    "summary": "The year 2026 is set to feature remarkable victories, transitions, and exceptional performances in women's cricket according to reports."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/womens-cricket-in-2026-triumph-transition-and-trailblazing-performances/article71863842.ece",
+   "time": "2026-12-30T06:48:52+00:00",
+   "orig_title": "Women’s cricket in 2026: Triumph, transition and trailblazing performances",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/MA_Chidambaram_Stadium_In_the_Night_during_a_CSK_Game.jpg/960px-MA_Chidambaram_Stadium_In_the_Night_during_a_CSK_Game.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:MA_Chidambaram_Stadium_In_the_Night_during_a_CSK_Game.jpg",
+   "credit": "BCCI/Sportzpics / CC BY-SA 3.0, Wikimedia Commons"
+  },
   {
    "id": "c17985873286490",
    "title": "మెల్‌బోర్న్ స్టార్స్ జట్టు అద్భుత ప్రదర్శన, హోబర్ట్ హరికేన్స్ వరుస ఓటములు",
@@ -638,166 +800,6 @@
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Sardar_Patel_Stadium.JPG/960px-Sardar_Patel_Stadium.JPG",
    "img_link": "https://commons.wikimedia.org/wiki/File:Sardar_Patel_Stadium.JPG",
    "credit": "Amidtb994 / CC BY 3.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17984803232994",
-   "title": "ఇస్లామాబాద్ యునైటెడ్ కెప్టెన్‌గా షాదాబ్ ఖాన్ కొనసాగింపు",
-   "summary": "పీఎస్‌ఎల్ 2027 టోర్నీ కోసం ఇస్లామాబాద్ యునైటెడ్ జట్టు కెప్టెన్‌గా షాదాబ్ ఖాన్ కొనసాగుతారని ఫ్రాంచైజీ తెలిపింది. ఈ జట్టులో మార్క్ చాప్‌మన్, మాట్ హెన్రీ, జానీ బెయిర్‌స్టో కూడా ఉన్నారు.",
-   "fmt": [
-    "t20",
-    "domestic"
-   ],
-   "en": {
-    "title": "Shadab Khan to stay on as Islamabad United captain",
-    "summary": "Shadab Khan will continue to lead Islamabad United as captain for PSL 2027. The franchise also retained Matt Henry, Mark Chapman, and Jonny Bairstow."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1568677.html?ex_cid=OTC-RSS",
-   "time": "2026-12-28T15:04:52+00:00",
-   "orig_title": "PSL 2027: Shadab Khan to continue as Islamabad United captain",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Melbourne_%28AU%29%2C_View_from_Eureka_Tower%2C_Melbourne_Cricket_Ground_--_2019_--_1450.jpg/960px-Melbourne_%28AU%29%2C_View_from_Eureka_Tower%2C_Melbourne_Cricket_Ground_--_2019_--_1450.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:Melbourne_(AU),_View_from_Eureka_Tower,_Melbourne_Cricket_Ground_--_2019_--_1450.jpg",
-   "credit": "Dietmar Rabich / CC BY-SA 4.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17984803323325",
-   "title": "సూర్యవంశీని నియంత్రించి విషయాలు క్లిష్టతరం చేయాల్సిన అవసరం లేదు: శ్రేయస్ అయ్యర్",
-   "summary": "బ్యాటింగ్ ప్రదర్శనపై చర్చలు జరిగాయని శ్రేయస్ అయ్యర్ తెలిపారు. తనకు పరుగులు తెచ్చిపెట్టిన ఆలోచనా విధానాన్నే కొనసాగిస్తానని ఆయన స్పష్టం చేశారు.",
-   "fmt": [
-    "intl",
-    "odi"
-   ],
-   "en": {
-    "title": "No need to control Sooryavanshi and complicate things, says Shreyas Iyer",
-    "summary": "Shreyas Iyer acknowledged discussions regarding his batting performance. He stated that he aims to maintain the same mindset that previously brought him runs."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/ind-vs-sl-odis-no-need-to-control-sooryavanshi-and-complicate-things-says-shreyas/article71865210.ece",
-   "time": "2026-12-28T13:42:44+00:00",
-   "orig_title": "IND vs SL ODIs: No need to control Sooryavanshi and complicate things, says Shreyas",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Sydney_Cricket_Ground_%2824509044622%29.jpg/960px-Sydney_Cricket_Ground_%2824509044622%29.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:Sydney_Cricket_Ground_(24509044622).jpg",
-   "credit": "Marc Dalmulder from Hamlyn Terrace, Australia / CC BY 2.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17984803884116",
-   "title": "శ్రీలంక క్రికెట్ భవిష్యత్ చాలా బాగుంది: దసున్ షనక",
-   "summary": "శ్రీలంక క్రికెట్ జట్టు భవిష్యత్తు ఎంతో ఉజ్వలంగా ఉందని ఆ జట్టు ఆటగాడు దసున్ షనక పేర్కొన్నారు. అయితే, ఫీల్డింగ్ విషయంలో మాత్రం కొన్ని సమస్యలు ఉన్నట్లు ఆయన గుర్తించారు.",
-   "fmt": [
-    "intl",
-    "odi"
-   ],
-   "en": {
-    "title": "Future of Sri Lankan cricket is bright, states Dasun Shanaka",
-    "summary": "Sri Lankan cricketer Dasun Shanaka stated that the future of the team is very bright. However, he also identified fielding as an area of ongoing concern."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/ind-vs-sl-odis-the-future-is-bright-for-sri-lankan-cricket-says-shanaka/article71865176.ece",
-   "time": "2026-12-28T13:42:36+00:00",
-   "orig_title": "IND vs SL ODIs: The future is bright for Sri Lankan cricket, says Shanaka",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Melbourne_Cricket_Ground%2C_west_remote_view_20230219_1.jpg/960px-Melbourne_Cricket_Ground%2C_west_remote_view_20230219_1.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:Melbourne_Cricket_Ground,_west_remote_view_20230219_1.jpg",
-   "credit": "DXR / CC BY-SA 4.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17984803954597",
-   "title": "ఫలితాలపై కాకుండా ప్రక్రియపైనే నా పూర్తి దృష్టి: నేహాల్ వధేరా",
-   "summary": "మెరుగైన ప్రదర్శన అందించడమే తన బాధ్యత అని, అందుకే ఫలితం గురించి ఆందోళన చెందకుండా కేవలం సరైన పద్ధతిపైనే దృష్టి సారించినట్లు నేహాల్ వధేరా తెలిపారు.",
-   "fmt": [
-    "t20",
-    "domestic",
-    "ipl"
-   ],
-   "en": {
-    "title": "Focusing on process rather than outcomes is my responsibility: Nehal Wadhera",
-    "summary": "Nehal Wadhera stated that delivering strong performances is his responsibility, which is why he is focusing strictly on the correct process rather than worrying about the results."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/i-am-focusing-on-the-processes-as-it-is-my-responsibility-to-deliver-nehal-wadhera/article71865368.ece",
-   "time": "2026-12-28T13:27:28+00:00",
-   "orig_title": "I am focusing on the processes as it is my responsibility to deliver: Nehal Wadhera",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/MA_Chidambaram_Stadium_In_the_Night_during_a_CSK_Game.jpg/960px-MA_Chidambaram_Stadium_In_the_Night_during_a_CSK_Game.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:MA_Chidambaram_Stadium_In_the_Night_during_a_CSK_Game.jpg",
-   "credit": "BCCI/Sportzpics / CC BY-SA 3.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17985010110864",
-   "title": "విజయ్ హజారే ట్రోఫీ గ్రూప్ ఎ లో రెండు బెర్త్‌ల కోసం నాలుగు జట్ల మధ్య హోరాహోరీ పోరు.",
-   "summary": "విజయ్ హజారే ట్రోఫీ గ్రూప్ ఎ లీగ్ దశ చివరి రోజున విదర్భ, తమిళనాడు జట్లు తలపడుతుండగా, బరోడా జట్టు ఆంధ్రతో పోటీ పడనుంది. నెట్ రన్ రేట్ ఆధారంగా హర్ష్ సారథ్యంలోని డిఫెండింగ్ ఛాంపియన్ జట్టు పట్టికలో అగ్రస్థానంలో కొనసాగుతోంది.",
-   "fmt": [
-    "domestic"
-   ],
-   "en": {
-    "title": "Four teams battle for two qualifying spots in Vijay Hazare Trophy Group A",
-    "summary": "Vidarbha faces Tamil Nadu and Baroda plays Andhra on the final day of the league stage in Group A. The defending champion led by Harsh tops the table based on Net Run Rate."
-   },
-   "src": "The Hindu (Cricket)",
-   "link": "https://www.thehindu.com/sport/cricket/hazare-trophy-four-teams-in-the-race-for-two-qualifying-spots-in-group-a/article71865325.ece",
-   "time": "2026-12-28T13:19:25+00:00",
-   "orig_title": "Hazare Trophy: Four teams in the race for two qualifying spots in Group A",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/AFL_Grand_Final_2010_on_the_Melbourne_Cricket_Ground.jpg/960px-AFL_Grand_Final_2010_on_the_Melbourne_Cricket_Ground.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:AFL_Grand_Final_2010_on_the_Melbourne_Cricket_Ground.jpg",
-   "credit": "Alexander Sheko / CC BY-SA 2.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17985010181195",
-   "title": "ఇంగ్లాండ్ వన్డే సిరీస్‌కు పూర్తి స్థాయి సౌతాఫ్రికా జట్టు ప్రకటన, మిల్లర్ రీఎంట్రీ",
-   "summary": "ఇంగ్లాండ్ వన్డేల కోసం పూర్తి స్థాయి సౌతాఫ్రికా జట్టును ప్రకటించారు. డేవిడ్ మిల్లర్ జట్టులోకి తిరిగి వచ్చాడు. ఫామ్ లేమి కారణంగా డెవాల్డ్ బ్రెవిస్ చోటు కోల్పోగా, లూహాన్-డ్రె ప్రిటోరియస్ వేలి గాయం కారణంగా దూరమయ్యాడు.",
-   "fmt": [
-    "intl",
-    "odi"
-   ],
-   "en": {
-    "title": "Miller returns to full-strength South Africa squad for England ODIs",
-    "summary": "South Africa announced a full-strength squad for the England ODI series, featuring David Miller's return. Dewald Brevis missed out due to form, while Lhuan-dre Pretorius is sidelined with a thumb fracture."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1568664.html?ex_cid=OTC-RSS",
-   "time": "2026-12-28T13:05:13+00:00",
-   "orig_title": "Miller returns to full-strength South Africa squad for England ODIs",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/GandM_Flare_DXM_bat-Purist_156g_ball.jpg/960px-GandM_Flare_DXM_bat-Purist_156g_ball.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:GandM_Flare_DXM_bat-Purist_156g_ball.jpg",
-   "credit": "Marie-Lan Nguyen / CC BY 2.5, Wikimedia Commons"
-  },
-  {
-   "id": "c17985010253056",
-   "title": "హెన్నిగ్, ఫ్రేజర్-మెక్‌గుర్క్, బెయిర్‌స్టో రాణించడంతో హరికేన్స్ జట్టుకు మరో ఓటమి",
-   "summary": "హెన్నిగ్, ఫ్రేజర్-మెక్‌గుర్క్, బెయిర్‌స్టోల ప్రదర్శనతో రెనెగేడ్స్ జట్టు విజయం సాధించింది. హరికేన్స్ తరఫున షై హోప్ 74 పరుగులు చేసినప్పటికీ జట్టు మరోసారి ఓటమిని చవిచూడాల్సి వచ్చింది.",
-   "fmt": [
-    "t20",
-    "domestic"
-   ],
-   "en": {
-    "title": "Hennig, Fraser-McGurk and Bairstow lead Renegades to victory against winless Hurricanes",
-    "summary": "Hennig, Fraser-McGurk and Bairstow helped secure a win for Renegades. Shai Hope scored 74 runs for Hurricanes, but the team suffered another defeat."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1568340.html?ex_cid=OTC-RSS",
-   "time": "2026-12-28T12:34:21+00:00",
-   "orig_title": "Hennig, Fraser-McGurk, Bairstow keep Hurricanes winless",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/A_Modern_Cricket_Bat.jpg/960px-A_Modern_Cricket_Bat.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:A_Modern_Cricket_Bat.jpg",
-   "credit": "Arv94 / CC BY-SA 4.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17984581397050",
-   "title": "సౌతాఫ్రికా జట్టుకు బెడింగ్హామ్ సెంచరీ జోరు",
-   "summary": "బెడింగ్హామ్ అజేయ శతకంతో పాటు కెప్టెన్ బవువాతో కలిసి నెలకొల్పిన అజేయ భాగస్వామ్యంతో సౌతాఫ్రికా పటిష్ట స్థితికి చేరుకుంది. దీంతో ప్రత్యర్థి ఇంగ్లాండ్ జట్టు తీవ్ర పోరాటం చేయాల్సిన పరిస్థితి ఏర్పడింది.",
-   "fmt": [
-    "test",
-    "intl"
-   ],
-   "en": {
-    "title": "Bedingham century puts South Africa in strong position",
-    "summary": "An unbeaten century by Bedingham and his unbroken partnership with captain Bavuma placed South Africa in a commanding spot, leaving England facing a tough fightback."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1568645.html?ex_cid=OTC-RSS",
-   "time": "2026-12-28T10:38:10+00:00",
-   "orig_title": "Bedingham century drives South Africa into commanding position",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Barsapara_Cricket_Stadium_match_under_floodlights.jpg/960px-Barsapara_Cricket_Stadium_match_under_floodlights.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:Barsapara_Cricket_Stadium_match_under_floodlights.jpg",
-   "credit": "Javs1233 / CC BY-SA 4.0, Wikimedia Commons"
   }
  ]
 }
