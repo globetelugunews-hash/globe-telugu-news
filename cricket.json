@@ -1,6 +1,26 @@
 {
- "updated": "2027-01-01T22:48:57+00:00",
+ "updated": "2027-01-02T03:15:45+00:00",
  "items": [
+  {
+   "id": "c17988601267440",
+   "title": "ష్రేయస్ అయ్యర్ షార్ట్ పిచ్ బంతుల బలహీనతను కొట్టిపారేసిన కాన్తికర్",
+   "summary": "భారత బ్యాటింగ్ తాత్కాలిక కోచ్ కాన్తికర్ ష్రేయస్ అయ్యర్ షార్ట్ బాల్ బలహీనత గురించి స్పందించారు. కోహ్లీ, రోహిత్ యువ బ్యాటర్లపై చూపుతున్న ప్రభావంపై కూడా ఆయన మాట్లాడారు.",
+   "fmt": [
+    "intl",
+    "odi"
+   ],
+   "en": {
+    "title": "Kanitkar downplays Shreyas Iyer's short ball vulnerability",
+    "summary": "India's interim batting coach Kanitkar addressed concerns regarding Shreyas Iyer's weakness against short deliveries and praised the impact of Kohli and Rohit on young players."
+   },
+   "src": "The Hindu (Cricket)",
+   "link": "https://www.thehindu.com/sport/cricket/india-vs-zimbabwe-odis-kanitkar-downplays-shreyas-vulnerability-against-short-pitched-deliveries/article71880815.ece",
+   "time": "2027-01-01T17:54:12+00:00",
+   "orig_title": "India vs Zimbabwe ODIs: Kanitkar downplays Shreyas’ ‘vulnerability’ against short-pitched deliveries",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Barsapara_Cricket_Stadium_match_under_floodlights.jpg/960px-Barsapara_Cricket_Stadium_match_under_floodlights.jpg",
+   "img_link": "https://commons.wikimedia.org/wiki/File:Barsapara_Cricket_Stadium_match_under_floodlights.jpg",
+   "credit": "Javs1233 / CC BY-SA 4.0, Wikimedia Commons"
+  },
   {
    "id": "c17988099816270",
    "title": "శ్రీలంక క్రికెట్ బోర్డు సీఈఓ పదవి నుంచి ఆష్లే డి సిల్వా వైదొలిగారు",
@@ -223,26 +243,6 @@
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/A_Modern_Cricket_Bat.jpg/960px-A_Modern_Cricket_Bat.jpg",
    "img_link": "https://commons.wikimedia.org/wiki/File:A_Modern_Cricket_Bat.jpg",
    "credit": "Arv94 / CC BY-SA 4.0, Wikimedia Commons"
-  },
-  {
-   "id": "c17987174378553",
-   "title": "అల్లన్ బోర్డర్ మెడల్ వేడుక ఇకపై సిడ్నీ టెస్ట్ ఐదవ రోజున",
-   "summary": "ఆస్ట్రేలియా క్రికెట్ బోర్డు కీలక నిర్ణయం తీసుకుంది. 2027 నుంచి అల్లన్ బోర్డర్ మెడల్ అవార్డుల ఓటింగ్ విధానాన్ని క్యాలెండర్ ఇయర్‌కు మారుస్తూ, నిజ సమయంలో ప్రకటిస్తామని వెల్లడించింది.",
-   "fmt": [
-    "intl",
-    "test"
-   ],
-   "en": {
-    "title": "Allan Border Medal to be held on day five of Sydney Test",
-    "summary": "Cricket Australia announced a major change. Starting in 2027, award voting will transition to the calendar year and results will be made public in real time."
-   },
-   "src": "ESPNcricinfo",
-   "link": "https://www.cricinfo.com/ci/content/story/1569768.html?ex_cid=OTC-RSS",
-   "time": "2026-12-31T02:42:39+00:00",
-   "orig_title": "Allan Border Medal on fifth day of Sydney Test as CA make award voting changes",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Lord%27s_Cricket_Ground_Grand_Stand.jpg/960px-Lord%27s_Cricket_Ground_Grand_Stand.jpg",
-   "img_link": "https://commons.wikimedia.org/wiki/File:Lord%27s_Cricket_Ground_Grand_Stand.jpg",
-   "credit": "Jguk / CC BY-SA 3.0, Wikimedia Commons"
   }
  ]
 }
